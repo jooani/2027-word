@@ -1,0 +1,5654 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027년 하나님이 내게 주신 말씀 · 송구영신예배</title>
+  <meta name="description" content="2027년 송구영신예배 말씀 뽑기 및 내게 주신 새해 말씀 카드 저장" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="2027년 송구영신예배 · 하나님이 내게 주신 말씀" />
+  <meta property="og:description" content="새해 내게 주신 말씀을 뽑고 6가지 감성 디자인 카드로 휴대폰에 소장하세요." />
+  <!-- 대표 공유 이미지(1200x630)를 저장소에 함께 올릴 경우 아래 주석을 풀고 배포 주소를 입력하세요 -->
+  <!-- <meta property="og:image" content="https://아이디.github.io/저장소이름/og-image.png" /> -->
+  <link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23fdf4eb' stroke='%23c99d66' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-size='32'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E" />
+  <style>
+    @font-face {
+      font-family: 'GmarketSansBold';
+      src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --bg-ivory: #fdf8f2;
+      --ink-dark: #3d2c24;
+      --ink-sub: #954f49;
+      --gold: #c99d66;
+      --gold-soft: #e6cca8;
+      --rose-deep: #d68a84;
+      --card-border: #eadcd0;
+      --picked-bg: #f4ece5;
+      --picked-text: #8c7c6f;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'GmarketSansBold', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif !important;
+      font-weight: 700 !important;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    input, textarea, select {
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 3px solid #c99d66;
+      outline-offset: 2px;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(circle at 18% 15%, #fff5ec 0%, var(--bg-ivory) 45%, #f7ece4 100%);
+      color: var(--ink-dark);
+    }
+
+    body.mobile-card-mode {
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* 관리자 목록용 주제 배지 */
+    .cat-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      border: 1.2px solid transparent;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+    .cat-은혜 { background: #fdf0df; color: #b06c28; border-color: #ebd0ad; }
+    .cat-믿음 { background: #e8f2fb; color: #3a6a96; border-color: #c2d9ee; }
+    .cat-소망 { background: #e7f6ec; color: #377a54; border-color: #bde0ca; }
+    .cat-사랑 { background: #fdeceb; color: #b54e55; border-color: #f1c4c7; }
+
+    /* 상단 파스텔 색동 띠 */
+    .saekdong-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      display: flex;
+      z-index: 30;
+      opacity: 0.9;
+      pointer-events: none;
+    }
+    .saekdong-bar span { flex: 1; }
+    .saekdong-bar span:nth-child(1) { background: #f2b5b0; }
+    .saekdong-bar span:nth-child(2) { background: #f7d99c; }
+    .saekdong-bar span:nth-child(3) { background: #b8dcc5; }
+    .saekdong-bar span:nth-child(4) { background: #b8d3ea; }
+    .saekdong-bar span:nth-child(5) { background: #d8c2e6; }
+    .saekdong-bar span:nth-child(6) { background: #f5cbb8; }
+
+    .bg-decor {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .bg-decor::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(rgba(201, 157, 102, 0.08) 1px, transparent 1px),
+        radial-gradient(rgba(214, 138, 132, 0.06) 1px, transparent 1px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+
+    .plum-left {
+      position: fixed;
+      top: 6px;
+      left: -10px;
+      width: clamp(180px, 19vw, 310px);
+      opacity: 0.45;
+      pointer-events: none;
+      z-index: 2;
+    }
+    .plum-right {
+      position: fixed;
+      bottom: -10px;
+      right: -10px;
+      width: clamp(190px, 20vw, 330px);
+      opacity: 0.4;
+      transform: rotate(180deg);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .cloud-bg {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      width: clamp(140px, 14vw, 240px);
+      opacity: 0.28;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    #particleCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* 우측 상단 컨트롤 바 */
+    .control-bar {
+      position: fixed;
+      top: 16px;
+      right: 22px;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .status-pill {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1.5px solid var(--card-border);
+      color: var(--ink-sub);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 14px;
+      box-shadow: 0 4px 12px rgba(90, 60, 40, 0.06);
+      backdrop-filter: blur(6px);
+      letter-spacing: 0.03em;
+    }
+
+    .ctrl-btn {
+      background: rgba(255, 255, 255, 0.84);
+      border: 1.5px solid var(--card-border);
+      color: #6b5346;
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 12px rgba(90, 60, 40, 0.05);
+      backdrop-filter: blur(6px);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .ctrl-btn:hover {
+      background: #fff;
+      border-color: var(--gold);
+      color: var(--ink-dark);
+      transform: translateY(-1px);
+    }
+    .ctrl-btn.danger:hover {
+      border-color: #d97c74;
+      color: #b84b42;
+      background: #fff5f4;
+    }
+
+    /* 좌측 하단 랜덤 번호 선택 바 */
+    .bottom-left-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 22px;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      pointer-events: auto;
+    }
+
+    .random-pick-btn {
+      background: linear-gradient(135deg, #df938c 0%, #d4826e 100%);
+      border: 1.8px solid #f4d6b8;
+      color: #fffdf9;
+      padding: 9px 20px;
+      border-radius: 999px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 6px 18px rgba(208, 120, 113, 0.32);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      letter-spacing: 0.03em;
+    }
+    .random-pick-btn:hover:not(:disabled) {
+      background: linear-gradient(135deg, #d78179 0%, #c8705c 100%);
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 9px 22px rgba(208, 120, 113, 0.42);
+    }
+    .random-pick-btn:active:not(:disabled) { transform: scale(0.97); }
+    .random-pick-btn:disabled { opacity: 0.72; cursor: wait; transform: none; }
+
+    .num-cell.roulette-active {
+      background: linear-gradient(135deg, #ffe7d6 0%, #ffd5cc 100%) !important;
+      border-color: #d67e77 !important;
+      color: #a6413a !important;
+      transform: scale(1.09);
+      box-shadow: 0 0 0 3px rgba(214, 126, 119, 0.3), 0 8px 18px rgba(214, 126, 119, 0.35);
+      z-index: 5;
+    }
+
+    .num-cell.roulette-winner {
+      background: linear-gradient(135deg, #df8b83 0%, #d9a05b 100%) !important;
+      border-color: #fff6e6 !important;
+      color: #ffffff !important;
+      transform: scale(1.16);
+      box-shadow: 0 0 0 5px rgba(230, 184, 118, 0.48), 0 10px 26px rgba(208, 120, 113, 0.5);
+      z-index: 8;
+      animation: winnerPulse 0.35s ease;
+    }
+
+    @keyframes winnerPulse {
+      0% { transform: scale(1.05); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1.16); }
+    }
+
+    /* 우측 하단 컨트롤 바 */
+    .bottom-right-bar {
+      position: fixed;
+      bottom: 14px;
+      right: 22px;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      pointer-events: auto;
+    }
+
+    .count-selector {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid var(--card-border);
+      border-radius: 999px;
+      padding: 4px 6px 4px 13px;
+      box-shadow: 0 4px 14px rgba(90, 60, 40, 0.07);
+      backdrop-filter: blur(8px);
+    }
+
+    .count-label {
+      font-size: 12.5px;
+      color: #8c7060;
+      margin-right: 4px;
+    }
+
+    .count-opt-btn {
+      border: none;
+      background: transparent;
+      color: #7a6052;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .count-opt-btn:hover { background: #faeee6; color: var(--ink-dark); }
+    .count-opt-btn.active {
+      background: linear-gradient(135deg, #df938c, #d07871);
+      color: #fff;
+      box-shadow: 0 3px 8px rgba(208, 120, 113, 0.32);
+    }
+
+    .verse-list-btn {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid var(--gold-soft);
+      color: var(--ink-dark);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 14px rgba(90, 60, 40, 0.08);
+      backdrop-filter: blur(8px);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .verse-list-btn:hover {
+      background: #fff9f2;
+      border-color: var(--gold);
+      color: #a6544e;
+      transform: translateY(-1px);
+    }
+
+    /* 메인 레이아웃 */
+    .app-container {
+      position: relative;
+      z-index: 10;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 26px 20px 58px;
+    }
+
+    .header {
+      text-align: center;
+      margin-top: clamp(14px, 2.4vh, 30px);
+      margin-bottom: clamp(10px, 1.5vh, 18px);
+      flex-shrink: 0;
+    }
+
+    .main-title {
+      font-size: clamp(2.2rem, 4.4vw, 4.2rem);
+      color: var(--ink-dark);
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+      text-shadow: 0 3px 12px rgba(201, 157, 102, 0.18);
+    }
+
+    .title-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 7px auto 7px;
+    }
+    .title-divider .line {
+      width: clamp(64px, 8vw, 120px);
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .title-divider .diamond {
+      width: 9px;
+      height: 9px;
+      background: var(--rose-deep);
+      transform: rotate(45deg);
+      border-radius: 1px;
+    }
+
+    .sub-title {
+      font-size: clamp(1rem, 1.5vw, 1.48rem);
+      color: var(--ink-sub);
+      letter-spacing: 0.14em;
+    }
+
+    /* 번호판 컨테이너 */
+    .board-wrapper {
+      width: min(95vw, 1620px);
+      height: min(71vh, 740px);
+      background: rgba(255, 253, 250, 0.87);
+      border: 2px solid rgba(230, 204, 168, 0.72);
+      border-radius: 26px;
+      padding: clamp(10px, 1.4vh, 18px) clamp(12px, 1.4vw, 22px);
+      box-shadow:
+        0 18px 42px rgba(130, 92, 62, 0.09),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .number-grid {
+      flex: 1;
+      display: grid;
+      width: 100%;
+      height: 100%;
+    }
+
+    .number-grid.grid-50 {
+      grid-template-columns: repeat(10, 1fr);
+      grid-template-rows: repeat(5, 1fr);
+      gap: clamp(9px, 1.25vh, 16px) clamp(9px, 1vw, 15px);
+    }
+    .number-grid.grid-50 .num-cell {
+      font-size: clamp(1.35rem, 2.55vw, 2.5rem);
+      border-radius: 16px;
+    }
+
+    .number-grid.grid-100 {
+      grid-template-columns: repeat(10, 1fr);
+      grid-template-rows: repeat(10, 1fr);
+      gap: clamp(6px, 0.8vh, 11px) clamp(7px, 0.8vw, 12px);
+    }
+    .number-grid.grid-100 .num-cell {
+      font-size: clamp(1.05rem, 1.85vw, 1.85rem);
+      border-radius: 13px;
+    }
+
+    .number-grid.grid-200 {
+      grid-template-columns: repeat(20, 1fr);
+      grid-template-rows: repeat(10, 1fr);
+      gap: clamp(4px, 0.65vh, 8px) clamp(4px, 0.45vw, 7px);
+    }
+    .number-grid.grid-200 .num-cell {
+      font-size: clamp(0.82rem, 1.28vw, 1.35rem);
+      border-radius: 9px;
+      border-width: 1.5px;
+    }
+    .number-grid.grid-200 .num-cell.picked::after {
+      top: 2px;
+      right: 2px;
+      width: clamp(12px, 1vw, 16px);
+      height: clamp(12px, 1vw, 16px);
+      font-size: clamp(7.5px, 0.55vw, 9px);
+    }
+
+    .num-cell {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #ffffff 0%, #fffbf7 100%);
+      border: 1.8px solid #eadcd0;
+      color: var(--ink-dark);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+      box-shadow: 0 3px 7px rgba(120, 88, 60, 0.06);
+      outline: none;
+      min-width: 0;
+      min-height: 0;
+    }
+
+    .num-cell:hover:not(.picked) {
+      transform: translateY(-2px) scale(1.04);
+      border-color: var(--rose-deep);
+      background: linear-gradient(180deg, #fffdfb 0%, #fff0ea 100%);
+      box-shadow: 0 8px 18px rgba(214, 138, 132, 0.25);
+      color: #a94f49;
+      z-index: 3;
+    }
+    .num-cell:active:not(.picked) { transform: scale(0.96); }
+
+    .num-cell.picked {
+      background: var(--picked-bg);
+      border-color: #ece3da;
+      color: var(--picked-text);
+      box-shadow: none;
+      cursor: context-menu;
+    }
+
+    .num-cell.picked::after {
+      content: "완";
+      position: absolute;
+      top: 4px;
+      right: 5px;
+      width: clamp(15px, 1.35vw, 21px);
+      height: clamp(15px, 1.35vw, 21px);
+      border-radius: 50%;
+      background: rgba(243, 196, 192, 0.45);
+      border: 1.2px solid rgba(214, 138, 132, 0.55);
+      color: #c27770;
+      font-size: clamp(8.5px, 0.68vw, 11px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .num-cell.shake { animation: gentleShake 0.35s ease; }
+
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-4px); }
+      75% { transform: translateX(4px); }
+    }
+
+    /* =====================================================================
+       말씀 공개 모달 (자동 높이 확장으로 긴 말씀에서도 QR 절대 안 잘림)
+       ===================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(45, 32, 24, 0.52);
+      backdrop-filter: blur(10px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.32s ease, visibility 0.32s ease;
+      padding: 18px 24px 16px;
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .light-burst {
+      position: absolute;
+      width: min(72vw, 820px);
+      height: min(72vw, 820px);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 245, 224, 0.92) 0%, rgba(248, 212, 198, 0.45) 36%, rgba(255, 255, 255, 0) 70%);
+      opacity: 0;
+      transform: scale(0.4);
+      pointer-events: none;
+    }
+
+    .modal-overlay.active.anim-glow .light-burst {
+      animation: burstGlow 1.15s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    }
+
+    @keyframes burstGlow {
+      0% { opacity: 0; transform: scale(0.35); }
+      40% { opacity: 0.95; transform: scale(1.08); }
+      100% { opacity: 0.45; transform: scale(1.18); }
+    }
+
+    .card-scene {
+      position: relative;
+      width: min(90vw, 1140px);
+      max-height: calc(100vh - 102px);
+      max-height: calc(100dvh - 102px);
+      perspective: 1800px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 1;
+      min-height: 0;
+    }
+
+    .card-flipper {
+      position: relative;
+      width: 100%;
+      max-height: calc(100vh - 102px);
+      max-height: calc(100dvh - 102px);
+      transform-style: preserve-3d;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+    }
+
+    .modal-overlay.anim-glow .card-back { display: none; }
+    .modal-overlay.anim-glow .card-front {
+      position: relative;
+      width: 100%;
+      max-height: calc(100vh - 102px);
+      max-height: calc(100dvh - 102px);
+      transform: scale(0.92) translateY(20px);
+      opacity: 0;
+      transition: transform 0.65s cubic-bezier(0.2, 0.85, 0.25, 1), opacity 0.65s ease;
+    }
+    .modal-overlay.active.anim-glow .card-front {
+      transform: scale(1) translateY(0);
+      opacity: 1;
+    }
+
+    .modal-overlay.anim-flip .card-flipper {
+      transform: rotateY(0deg) scale(0.84);
+      transition: transform 0.88s cubic-bezier(0.22, 0.85, 0.25, 1);
+    }
+    .modal-overlay.active.anim-flip .card-flipper.flipped {
+      transform: rotateY(180deg) scale(1);
+    }
+    .modal-overlay.anim-flip .card-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .modal-overlay.anim-flip .card-back {
+      position: absolute;
+      inset: 0;
+    }
+    .modal-overlay.anim-flip .card-front {
+      position: relative;
+      width: 100%;
+      max-height: calc(100vh - 102px);
+      max-height: calc(100dvh - 102px);
+      transform: rotateY(180deg);
+    }
+
+    .card-face {
+      border-radius: 30px;
+      background: linear-gradient(145deg, #fffdf9 0%, #fdf4eb 55%, #faeee6 100%);
+      box-shadow:
+        0 28px 70px rgba(48, 30, 18, 0.34),
+        0 0 0 1px rgba(255, 255, 255, 0.9);
+      padding: clamp(14px, 1.8vw, 24px);
+      display: flex;
+      align-items: stretch;
+      justify-content: stretch;
+      overflow: hidden;
+    }
+
+    .card-back {
+      background: linear-gradient(145deg, #fbe8e2 0%, #f8ebd7 50%, #e7f2ea 100%);
+    }
+    .card-back-inner {
+      flex: 1;
+      border: 3px solid var(--gold);
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      background: rgba(255, 253, 249, 0.68);
+    }
+    .card-back-num {
+      font-size: clamp(4.5rem, 9vw, 8rem);
+      color: var(--ink-dark);
+      line-height: 1;
+    }
+    .card-back-label {
+      font-size: clamp(1.15rem, 1.9vw, 1.7rem);
+      color: var(--ink-sub);
+      letter-spacing: 0.1em;
+    }
+
+    .verse-frame-outer {
+      flex: 1;
+      border: 2.5px solid var(--gold);
+      border-radius: 22px;
+      padding: 8px;
+      display: flex;
+      position: relative;
+      min-height: min(52vh, 480px);
+      max-height: calc(100vh - 138px);
+      max-height: calc(100dvh - 138px);
+    }
+
+    .verse-frame-inner {
+      flex: 1;
+      border: 1.5px solid rgba(214, 138, 132, 0.45);
+      border-radius: 15px;
+      padding: clamp(20px, 3vh, 36px) clamp(24px, 4.2vw, 60px) clamp(16px, 2.2vh, 26px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      position: relative;
+      background: radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.94), rgba(255, 249, 243, 0.68));
+      overflow: hidden;
+    }
+
+    .card-theme-decor {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .corner-dot {
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border: 2.5px solid var(--gold);
+      opacity: 0.85;
+      z-index: 2;
+    }
+    .corner-dot.tl { top: 12px; left: 12px; border-right: none; border-bottom: none; border-top-left-radius: 5px; }
+    .corner-dot.tr { top: 12px; right: 12px; border-left: none; border-bottom: none; border-top-right-radius: 5px; }
+    .corner-dot.bl { bottom: 12px; left: 12px; border-right: none; border-top: none; border-bottom-left-radius: 5px; }
+    .corner-dot.br { bottom: 12px; right: 12px; border-left: none; border-top: none; border-bottom-right-radius: 5px; }
+
+    .verse-card-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      z-index: 3;
+      width: 100%;
+      flex-shrink: 0;
+    }
+
+    .verse-top-title {
+      font-size: clamp(1.12rem, 1.9vw, 1.78rem);
+      color: #8f5646;
+      letter-spacing: 0.08em;
+      line-height: 1.25;
+    }
+
+    .verse-gold-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+    }
+    .verse-gold-divider .gline {
+      width: clamp(56px, 8vw, 118px);
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .verse-gold-divider .gdiamond {
+      width: 7px;
+      height: 7px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      border-radius: 1px;
+    }
+
+    .verse-body-wrap {
+      flex: 1 1 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(10px, 1.8vh, 22px) 0;
+      z-index: 3;
+      width: 100%;
+      min-height: 0;
+      overflow-y: auto;
+    }
+
+    .verse-text {
+      color: #2f211a;
+      line-height: 1.52;
+      word-break: keep-all;
+      letter-spacing: -0.01em;
+      max-width: 96%;
+    }
+
+    .verse-text.len-short { font-size: clamp(1.8rem, 3.3vw, 3rem); }
+    .verse-text.len-med   { font-size: clamp(1.5rem, 2.65vw, 2.45rem); }
+    .verse-text.len-long  { font-size: clamp(1.22rem, 2.05vw, 1.9rem); line-height: 1.46; }
+    .verse-text.len-xlong { font-size: clamp(1.08rem, 1.72vw, 1.62rem); line-height: 1.42; }
+
+    .verse-footer-row {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: end;
+      gap: 14px;
+      z-index: 3;
+      padding-top: 8px;
+      flex-shrink: 0;
+    }
+
+    .verse-footer-spacer { min-width: 0; }
+
+    .verse-footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding-bottom: 8px;
+    }
+
+    .verse-ref {
+      font-size: clamp(1.2rem, 2.05vw, 1.92rem);
+      color: #a6544e;
+      letter-spacing: 0.05em;
+    }
+
+    .verse-version {
+      font-size: clamp(0.75rem, 0.94vw, 0.9rem);
+      color: #786557;
+      letter-spacing: 0.14em;
+    }
+
+    .verse-qr-box {
+      justify-self: end;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      background: #ffffff;
+      border: 1.5px solid #e7d4be;
+      border-radius: 13px;
+      padding: 7px 7px 5px;
+      box-shadow: 0 6px 18px rgba(100, 70, 45, 0.12);
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .verse-qr-box:hover {
+      transform: translateY(-2px) scale(1.04);
+      border-color: var(--gold);
+      box-shadow: 0 10px 24px rgba(100, 70, 45, 0.2);
+    }
+
+    #modalQrCanvas {
+      width: clamp(78px, 8.6vw, 106px);
+      height: clamp(78px, 8.6vw, 106px);
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .verse-qr-caption {
+      font-size: clamp(0.64rem, 0.74vw, 0.74rem);
+      color: #846452;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    /* 모달 하단 보조 조작 (수직 플로우 배치로 카드 겹침 원천 방지) */
+    .modal-actions {
+      position: relative;
+      width: min(90vw, 1140px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+      pointer-events: none;
+      z-index: 110;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .modal-hint {
+      color: rgba(255, 248, 240, 0.88);
+      font-size: 12.5px;
+      letter-spacing: 0.02em;
+      background: rgba(45, 32, 24, 0.5);
+      padding: 7px 14px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-btn-group {
+      display: flex;
+      gap: 8px;
+      pointer-events: none;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .modal-overlay.active .modal-btn-group { pointer-events: auto; }
+
+    .modal-sub-btn {
+      background: rgba(255, 250, 246, 0.24);
+      color: #fff6ee;
+      border: 1.5px solid rgba(255, 240, 228, 0.48);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: all 0.2s ease;
+    }
+    .modal-sub-btn:hover { background: rgba(255, 250, 246, 0.4); transform: translateY(-1px); }
+
+    .modal-sub-btn.highlight {
+      background: rgba(217, 146, 118, 0.88);
+      border-color: rgba(255, 232, 214, 0.82);
+      color: #fff;
+    }
+    .modal-sub-btn.highlight:hover { background: rgba(206, 126, 98, 0.96); }
+
+    .modal-sub-btn.undo:hover {
+      background: rgba(214, 98, 90, 0.82);
+      border-color: rgba(255, 210, 205, 0.75);
+    }
+
+    /* =====================================================================
+       QR 확대 모달 (1차 클릭 시 화면의 약 1/3 크기로 선명하게 확대)
+       ===================================================================== */
+    .qr-zoom-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 140;
+      background: rgba(32, 22, 16, 0.64);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.24s ease, visibility 0.24s ease;
+      padding: 20px;
+    }
+
+    .qr-zoom-overlay.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .qr-zoom-card {
+      background: #fffdf9;
+      border: 2.5px solid var(--gold);
+      border-radius: 28px;
+      padding: 22px 26px 20px;
+      box-shadow: 0 32px 76px rgba(20, 12, 6, 0.46);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      transform: scale(0.88);
+      transition: transform 0.26s cubic-bezier(0.2, 0.85, 0.25, 1);
+      max-width: 92vw;
+    }
+
+    .qr-zoom-overlay.open .qr-zoom-card {
+      transform: scale(1);
+    }
+
+    .qr-zoom-header {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .qr-zoom-ref {
+      font-size: clamp(1rem, 1.45vw, 1.32rem);
+      color: #a6544e;
+    }
+
+    .qr-zoom-close-btn {
+      background: #f9f2eb;
+      border: 1.5px solid #e7d7c8;
+      color: #6b5346;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .qr-zoom-close-btn:hover {
+      background: #fff;
+      border-color: var(--rose-deep);
+      color: #b84b42;
+    }
+
+    .qr-zoom-canvas-wrap {
+      background: #ffffff;
+      border: 2px solid #ecdcc9;
+      border-radius: 20px;
+      padding: 14px;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      box-shadow: 0 8px 24px rgba(90, 62, 42, 0.1);
+    }
+
+    .qr-zoom-canvas-wrap:hover {
+      transform: scale(1.02);
+      border-color: var(--gold);
+      box-shadow: 0 12px 30px rgba(90, 62, 42, 0.18);
+    }
+
+    /* 화면의 약 1/3 크기(가로 기준 33vw / 세로 최대 52vh)로 정사각형 유지 */
+    #zoomQrCanvas {
+      width: clamp(240px, 33vw, 450px);
+      height: clamp(240px, 33vw, 450px);
+      max-width: 72vw;
+      max-height: 52vh;
+      aspect-ratio: 1 / 1;
+      display: block;
+      image-rendering: pixelated;
+    }
+
+    .qr-zoom-guide {
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .qr-zoom-guide-main {
+      font-size: clamp(0.95rem, 1.25vw, 1.12rem);
+      color: var(--ink-dark);
+    }
+
+    .qr-zoom-guide-sub {
+      font-size: clamp(0.76rem, 0.95vw, 0.86rem);
+      color: #8c7060;
+      margin-top: 3px;
+    }
+
+    /* =====================================================================
+       휴대폰 전용 말씀 카드 이미지 저장 화면 (+ 사용자용 6종 디자인 선택)
+       ===================================================================== */
+    .phone-card-screen {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 170;
+      background: radial-gradient(circle at 50% 10%, #fff7ee 0%, #f7ebe0 60%, #efe0d3 100%);
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 18px 16px 38px;
+    }
+    .phone-card-screen.open {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .phone-card-shell {
+      width: min(100%, 430px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 13px;
+      margin: auto 0;
+    }
+
+    .phone-top-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .phone-top-label {
+      font-size: 0.9rem;
+      color: #8c6354;
+    }
+
+    .phone-close-btn {
+      background: #fff;
+      border: 1.5px solid #e6d4c4;
+      color: #6b5346;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .phone-image-frame {
+      position: relative;
+      width: min(100%, 330px);
+      aspect-ratio: 9 / 16;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(72, 46, 30, 0.22);
+      border: 2px solid #e7d1ba;
+      background: #fdf8f2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .phone-img-loading {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+      text-align: center;
+      color: #8c6a58;
+      font-size: 0.9rem;
+      background: radial-gradient(circle at 50% 45%, #fffdf9, #f9efe5);
+      z-index: 2;
+      transition: opacity 0.2s ease, visibility 0.2s ease;
+    }
+    .phone-img-loading.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    #phoneCardImg {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      user-select: auto;
+      -webkit-user-select: auto;
+      -webkit-touch-callout: default;
+      transition: opacity 0.18s ease;
+    }
+
+    /* 사용자 휴대폰 화면 내 6종 카드 디자인 선택기 */
+    .phone-theme-section {
+      width: 100%;
+      background: rgba(255, 253, 250, 0.86);
+      border: 1.5px solid #e8d8c8;
+      border-radius: 18px;
+      padding: 12px 12px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .phone-theme-title {
+      font-size: 0.86rem;
+      color: #6f5242;
+      text-align: center;
+    }
+
+    .phone-theme-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .phone-theme-btn {
+      background: #fff;
+      border: 2px solid #eadcd0;
+      border-radius: 13px;
+      padding: 6px 5px 7px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.16s ease;
+    }
+
+    .phone-theme-btn:hover {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .phone-theme-btn.selected {
+      border-color: #d07871;
+      background: #fff6f4;
+      box-shadow: 0 0 0 2.5px rgba(208, 120, 113, 0.22);
+    }
+
+    .phone-theme-swatch {
+      width: 100%;
+      height: 44px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .phone-theme-name {
+      font-size: 0.74rem;
+      color: var(--ink-dark);
+      white-space: nowrap;
+    }
+
+    .phone-save-tip {
+      font-size: 0.78rem;
+      color: #826657;
+      text-align: center;
+      line-height: 1.5;
+      background: rgba(255, 255, 255, 0.74);
+      padding: 8px 13px;
+      border-radius: 13px;
+      border: 1px solid #eadcd0;
+      width: 100%;
+      word-break: keep-all;
+    }
+
+    .phone-btn-stack {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .phone-primary-btn {
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 16px;
+      border: none;
+      background: linear-gradient(135deg, #df938c 0%, #cf7b6a 100%);
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(207, 123, 106, 0.34);
+    }
+    .phone-primary-btn:active { transform: scale(0.98); }
+
+    .phone-secondary-row {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .phone-secondary-btn {
+      flex: 1;
+      min-height: 46px;
+      padding: 11px 12px;
+      border-radius: 14px;
+      border: 1.5px solid #e4d2c2;
+      background: #fff;
+      color: #6b5346;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .phone-secondary-btn:hover { background: #fff9f2; }
+
+    /* =====================================================================
+       QR 설정 / 말씀 목록 / 피커 / 다이얼로그
+       ===================================================================== */
+    .qr-settings-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 190;
+      background: rgba(45, 32, 24, 0.56);
+      backdrop-filter: blur(7px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .qr-settings-overlay.open { display: flex; }
+
+    .qr-settings-box {
+      width: min(94vw, 560px);
+      background: #fffdf9;
+      border: 2px solid var(--gold-soft);
+      border-radius: 24px;
+      padding: 24px 28px;
+      box-shadow: 0 26px 60px rgba(45, 28, 18, 0.34);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .qr-settings-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .qr-settings-title { font-size: 1.18rem; color: var(--ink-dark); }
+
+    .qr-status-box {
+      padding: 12px 15px;
+      border-radius: 14px;
+      font-size: 0.84rem;
+      line-height: 1.55;
+      word-break: keep-all;
+    }
+    .qr-status-box.ok { background: #edf7f0; border: 1.5px solid #c4e2cd; color: #2f6b47; }
+    .qr-status-box.local { background: #fdf4ea; border: 1.5px solid #ebd4bb; color: #7d5738; }
+
+    .qr-url-label { font-size: 0.85rem; color: #6b5346; margin-bottom: 5px; display: block; }
+    .qr-url-input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1.5px solid #e4d4c6;
+      background: #fff;
+      color: var(--ink-dark);
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .qr-url-input:focus { border-color: var(--rose-deep); }
+
+    .qr-guide-steps {
+      background: #fcf7f2;
+      border: 1px solid #efe2d6;
+      border-radius: 14px;
+      padding: 13px 16px;
+      font-size: 0.82rem;
+      color: #6d5547;
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    .qr-settings-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .manager-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 150;
+      background: rgba(45, 32, 24, 0.56);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .manager-overlay.open { display: flex; }
+
+    .manager-panel {
+      width: min(94vw, 1180px);
+      height: min(88vh, 840px);
+      background: #fffdf9;
+      border: 2px solid var(--gold-soft);
+      border-radius: 26px;
+      box-shadow: 0 28px 64px rgba(45, 28, 18, 0.34);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .manager-header {
+      padding: 16px 26px;
+      background: linear-gradient(90deg, #fdf3ea 0%, #fffaf4 60%, #f5f9f6 100%);
+      border-bottom: 1.5px solid #efe2d6;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .manager-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .manager-title { font-size: 1.28rem; color: var(--ink-dark); }
+
+    .manager-badge {
+      font-size: 0.82rem;
+      color: var(--ink-sub);
+      background: #fcebe6;
+      border: 1px solid #ecc6bc;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .save-indicator {
+      font-size: 0.78rem;
+      color: #5b8c6b;
+      background: #e9f5ed;
+      padding: 4px 10px;
+      border-radius: 999px;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .save-indicator.visible { opacity: 1; }
+
+    .manager-close-btn {
+      background: #fff;
+      border: 1.5px solid var(--card-border);
+      color: #6b5346;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.16s ease;
+      flex-shrink: 0;
+    }
+    .manager-close-btn:hover {
+      background: #fff2f0;
+      border-color: var(--rose-deep);
+      color: #b84b42;
+    }
+
+    .manager-toolbar {
+      padding: 12px 26px;
+      background: #fdf9f4;
+      border-bottom: 1px solid #f0e4d9;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .toolbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cat-filter-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .cat-filter-tab {
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1.5px solid #e4d4c6;
+      background: #fff;
+      color: #786052;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .cat-filter-tab:hover { border-color: var(--gold); color: var(--ink-dark); }
+    .cat-filter-tab.active {
+      background: var(--ink-dark);
+      border-color: var(--ink-dark);
+      color: #fff;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      max-width: 380px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1.5px solid #e4d4c6;
+      background: #fff;
+      color: var(--ink-dark);
+      font-size: 0.86rem;
+      outline: none;
+      transition: border-color 0.16s ease;
+    }
+    .search-input:focus { border-color: var(--rose-deep); }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1.5px solid #e4d4c6;
+      background: #fff;
+      color: #6b5346;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tool-btn:hover { border-color: var(--gold); background: #fff9f2; color: var(--ink-dark); }
+    .tool-btn.primary {
+      background: linear-gradient(135deg, #df938c, #d07871);
+      border-color: #d07871;
+      color: #fff;
+    }
+    .tool-btn.primary:hover {
+      background: linear-gradient(135deg, #d4827a, #c26760);
+      color: #fff;
+    }
+
+    .manager-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px 26px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: #fcf8f3;
+    }
+
+    .verse-row {
+      display: grid;
+      grid-template-columns: 64px 86px 175px 1fr 116px;
+      gap: 9px;
+      align-items: start;
+      background: #fff;
+      border: 1.5px solid #eee2d7;
+      border-radius: 15px;
+      padding: 11px 14px;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .verse-row:hover {
+      border-color: var(--gold-soft);
+      box-shadow: 0 4px 12px rgba(120, 88, 60, 0.06);
+    }
+
+    .verse-row-num {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding-top: 4px;
+    }
+
+    .row-num-badge {
+      background: #faeee6;
+      color: var(--ink-dark);
+      border: 1px solid #ead4c5;
+      border-radius: 10px;
+      padding: 5px 8px;
+      font-size: 0.86rem;
+      width: 100%;
+      text-align: center;
+    }
+
+    .row-picked-tag {
+      font-size: 0.68rem;
+      color: #c27770;
+      background: #fcebe9;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .row-cat-select {
+      width: 100%;
+      border-radius: 10px;
+      padding: 8px 6px;
+      font-size: 0.84rem;
+      outline: none;
+      cursor: pointer;
+      text-align: center;
+      border-width: 1.5px;
+      border-style: solid;
+    }
+
+    .row-ref-input, .row-text-input {
+      width: 100%;
+      border: 1.5px solid #ece0d5;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.86rem;
+      color: var(--ink-dark);
+      background: #fffdfb;
+      outline: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .row-ref-input { color: #a6544e; }
+    .row-text-input { resize: vertical; min-height: 40px; line-height: 1.5; }
+    .row-ref-input:focus, .row-text-input:focus { border-color: var(--rose-deep); background: #fff; }
+
+    .row-pick-btn {
+      background: #fdf6ef;
+      border: 1.5px solid #e6d1be;
+      color: #7a5c4b;
+      padding: 9px 8px;
+      border-radius: 10px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+      line-height: 1.25;
+    }
+    .row-pick-btn:hover { background: #fcece7; border-color: var(--rose-deep); color: #a64d47; }
+
+    .empty-search-msg {
+      text-align: center;
+      padding: 48px 20px;
+      color: #9e887a;
+      font-size: 0.98rem;
+    }
+
+    .picker-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 180;
+      background: rgba(45, 32, 24, 0.55);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .picker-overlay.open { display: flex; }
+
+    .picker-panel {
+      width: min(92vw, 860px);
+      height: min(82vh, 740px);
+      background: #fffdf9;
+      border: 2px solid var(--gold);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(40, 24, 15, 0.36);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .picker-header {
+      padding: 16px 22px;
+      background: #fdf3ea;
+      border-bottom: 1.5px solid #efe2d6;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .picker-title { font-size: 1.12rem; color: var(--ink-dark); }
+
+    .picker-toolbar {
+      padding: 10px 22px;
+      background: #fcf7f2;
+      border-bottom: 1px solid #f0e4d9;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .picker-tab {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid #e4d4c6;
+      background: #fff;
+      color: #786052;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+    .picker-tab.active { background: var(--ink-dark); border-color: var(--ink-dark); color: #fff; }
+
+    .picker-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 12px 22px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .picker-item {
+      text-align: left;
+      background: #fff;
+      border: 1.5px solid #eee2d7;
+      border-radius: 13px;
+      padding: 12px 15px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .picker-item:hover { border-color: var(--rose-deep); background: #fff7f4; transform: translateY(-1px); }
+
+    .picker-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .picker-item-left { display: inline-flex; align-items: center; gap: 8px; }
+    .picker-item-ref { font-size: 0.9rem; color: #a6544e; }
+    .picker-used-tag {
+      font-size: 0.72rem;
+      color: #8c7060;
+      background: #f5ebe2;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .picker-item-text { font-size: 0.86rem; color: var(--ink-dark); line-height: 1.48; word-break: keep-all; }
+
+    .dialog-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 220;
+      background: rgba(45, 32, 24, 0.5);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .dialog-overlay.open { display: flex; }
+
+    .dialog-box {
+      background: #fffdf9;
+      border: 2px solid var(--gold-soft);
+      border-radius: 22px;
+      padding: 28px 32px;
+      width: min(92vw, 430px);
+      text-align: center;
+      box-shadow: 0 22px 48px rgba(48, 30, 18, 0.28);
+    }
+
+    .dialog-title { font-size: 1.25rem; color: var(--ink-dark); margin-bottom: 10px; }
+    .dialog-msg { font-size: 0.95rem; color: #786154; line-height: 1.55; margin-bottom: 24px; word-break: keep-all; }
+    .dialog-btns { display: flex; justify-content: center; gap: 10px; }
+
+    .dialog-btn {
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1.5px solid var(--card-border);
+      background: #fff;
+      color: #6b5346;
+      font-size: 0.94rem;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .dialog-btn:hover { background: #f8f2ec; }
+    .dialog-btn.confirm { background: #d67e77; border-color: #d67e77; color: #fff; }
+    .dialog-btn.confirm:hover { background: #c46861; }
+
+    .toast {
+      position: fixed;
+      bottom: 62px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(61, 44, 36, 0.92);
+      color: #fff8f0;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.26s ease;
+      z-index: 260;
+      box-shadow: 0 8px 24px rgba(48, 30, 18, 0.24);
+      white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 1080px) {
+      .board-wrapper { overflow-y: auto; }
+      .number-grid.grid-200 {
+        grid-template-columns: repeat(10, 1fr);
+        grid-template-rows: repeat(20, minmax(36px, 1fr));
+      }
+      .verse-row { grid-template-columns: 64px 1fr; }
+      .row-cat-select, .row-ref-input, .row-text-input, .row-pick-btn { grid-column: 2; }
+    }
+
+    @media (max-width: 760px) {
+      .control-bar { top: 10px; right: 10px; gap: 5px; }
+      .bottom-left-bar { bottom: 8px; left: 10px; }
+      .random-pick-btn { font-size: 11px; padding: 6px 11px; }
+      .bottom-right-bar { bottom: 8px; right: 10px; gap: 5px; }
+      .ctrl-btn, .status-pill, .verse-list-btn { font-size: 11px; padding: 6px 9px; }
+      .count-opt-btn { font-size: 11px; padding: 4px 8px; }
+      .app-container { padding: 48px 10px 58px; }
+      .board-wrapper { width: 97vw; height: 70vh; border-radius: 18px; }
+      .verse-footer-row { grid-template-columns: 1fr; justify-items: center; }
+      .verse-footer-spacer { display: none; }
+      .verse-qr-box { justify-self: center; }
+      .modal-actions { flex-direction: column; gap: 6px; width: 96vw; }
+    }
+  </style>
+</head>
+<body>
+  <!-- 상단 파스텔 색동 띠 -->
+  <div class="saekdong-bar" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- 한지 질감 및 전통 장식 -->
+  <div class="bg-decor" aria-hidden="true"></div>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <!-- 좌상단 매화 가지 SVG -->
+  <svg class="plum-left" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M-10 30 C 60 40, 120 75, 195 120 C 235 144, 265 152, 298 148" stroke="#b9967e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M95 66 C 125 45, 165 38, 215 44" stroke="#b9967e" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M148 94 C 142 132, 126 165, 108 192" stroke="#b9967e" stroke-width="2.4" stroke-linecap="round"/>
+    <g fill="#f3b8b5">
+      <circle cx="96" cy="64" r="9"/><circle cx="107" cy="56" r="8"/><circle cx="109" cy="70" r="8"/><circle cx="96" cy="76" r="8"/><circle cx="87" cy="68" r="8"/>
+      <circle cx="99" cy="66" r="4.5" fill="#f7d58b"/>
+    </g>
+    <g fill="#f7cbc7">
+      <circle cx="195" cy="42" r="8"/><circle cx="205" cy="36" r="7"/><circle cx="207" cy="48" r="7"/><circle cx="195" cy="53" r="7"/><circle cx="187" cy="46" r="7"/>
+      <circle cx="198" cy="44" r="4" fill="#f7d58b"/>
+    </g>
+    <g fill="#f4beb9">
+      <circle cx="222" cy="130" r="10"/><circle cx="234" cy="122" r="9"/><circle cx="236" cy="137" r="9"/><circle cx="222" cy="143" r="9"/><circle cx="212" cy="134" r="9"/>
+      <circle cx="225" cy="133" r="5" fill="#f7d58b"/>
+    </g>
+    <g fill="#f9d8d3">
+      <circle cx="122" cy="168" r="7"/><circle cx="131" cy="162" r="6"/><circle cx="132" cy="173" r="6"/><circle cx="122" cy="177" r="6"/><circle cx="115" cy="171" r="6"/>
+      <circle cx="124" cy="170" r="3.5" fill="#f7d58b"/>
+    </g>
+    <circle cx="272" cy="146" r="6" fill="#f2b5b0"/>
+    <circle cx="164" cy="43" r="5" fill="#f5c6c0"/>
+  </svg>
+
+  <!-- 우하단 매화 가지 SVG -->
+  <svg class="plum-right" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M-10 30 C 60 40, 120 75, 195 120 C 235 144, 265 152, 298 148" stroke="#b9967e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M95 66 C 125 45, 165 38, 215 44" stroke="#b9967e" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M148 94 C 142 132, 126 165, 108 192" stroke="#b9967e" stroke-width="2.4" stroke-linecap="round"/>
+    <g fill="#f3b8b5">
+      <circle cx="96" cy="64" r="9"/><circle cx="107" cy="56" r="8"/><circle cx="109" cy="70" r="8"/><circle cx="96" cy="76" r="8"/><circle cx="87" cy="68" r="8"/>
+      <circle cx="99" cy="66" r="4.5" fill="#f7d58b"/>
+    </g>
+    <g fill="#f7cbc7">
+      <circle cx="195" cy="42" r="8"/><circle cx="205" cy="36" r="7"/><circle cx="207" cy="48" r="7"/><circle cx="195" cy="53" r="7"/><circle cx="187" cy="46" r="7"/>
+      <circle cx="198" cy="44" r="4" fill="#f7d58b"/>
+    </g>
+    <g fill="#f4beb9">
+      <circle cx="222" cy="130" r="10"/><circle cx="234" cy="122" r="9"/><circle cx="236" cy="137" r="9"/><circle cx="222" cy="143" r="9"/><circle cx="212" cy="134" r="9"/>
+      <circle cx="225" cy="133" r="5" fill="#f7d58b"/>
+    </g>
+  </svg>
+
+  <!-- 좌하단 전통 구름 문양 -->
+  <svg class="cloud-bg" viewBox="0 0 260 110" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M22 76 C 22 60, 42 52, 58 58 C 66 36, 98 30, 118 46 C 134 26, 174 28, 188 52 C 210 48, 236 58, 236 76 C 236 90, 222 96, 206 96 L 46 96 C 30 96, 22 88, 22 76 Z" fill="#ebd9c8"/>
+    <path d="M52 74 C 68 62, 92 64, 108 74 C 128 60, 160 62, 178 76" stroke="#d9bc9c" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+
+  <!-- 우측 상단 방송실 제어 바 -->
+  <div class="control-bar" id="controlBar">
+    <button id="animToggleBtn" class="ctrl-btn" title="말씀 공개 연출 전환">✨ 빛 번짐</button>
+    <button id="soundToggleBtn" class="ctrl-btn" title="효과음 켜기/끄기">🔊 소리 켜짐</button>
+    <button id="fullscreenBtn" class="ctrl-btn" title="전체화면 전환 (F11)">⛶ 전체화면</button>
+    <button id="resetBtn" class="ctrl-btn danger" title="모든 뽑힌 기록 초기화">↺ 초기화</button>
+    <div id="statusPill" class="status-pill">0 / 200</div>
+  </div>
+
+  <!-- 메인 화면 -->
+  <main class="app-container" id="mainAppContainer">
+    <header class="header">
+      <h1 class="main-title">2027년 송구영신예배</h1>
+      <div class="title-divider" aria-hidden="true">
+        <span class="line"></span>
+        <span class="diamond"></span>
+        <span class="line"></span>
+      </div>
+      <p class="sub-title">2027년 하나님이 내게 주신 말씀</p>
+    </header>
+
+    <section class="board-wrapper" aria-label="말씀 번호판">
+      <div id="numberGrid" class="number-grid grid-200"></div>
+    </section>
+  </main>
+
+  <!-- 좌측 하단 랜덤 번호 선택 버튼 -->
+  <div class="bottom-left-bar" id="bottomLeftBar">
+    <button type="button" id="randomPickBtn" class="random-pick-btn" title="남은 번호 중 무작위로 하나를 뽑습니다 (단축키: R)">
+      🎲 랜덤 번호 뽑기
+    </button>
+  </div>
+
+  <!-- 우측 하단 개수 선택 + QR 설정 + 말씀 목록·수정 버튼 (디자인 선택 칸은 모바일 QR 화면으로 이동) -->
+  <div class="bottom-right-bar" id="bottomRightBar">
+    <div class="count-selector" role="group" aria-label="말씀 개수 선택">
+      <span class="count-label">개수</span>
+      <button type="button" class="count-opt-btn" data-count="50">50</button>
+      <button type="button" class="count-opt-btn" data-count="100">100</button>
+      <button type="button" class="count-opt-btn active" data-count="200">200</button>
+    </div>
+    <button type="button" id="openQrSettingsBtn" class="verse-list-btn" title="성도가 QR 스캔 시 휴대폰 갤러리에 바로 사진을 저장할 수 있도록 연동 설정합니다">
+      📱 QR 저장 설정
+    </button>
+    <button type="button" id="openManagerBtn" class="verse-list-btn" title="1번부터 선택한 개수까지의 말씀을 확인하고 수정합니다">
+      📖 말씀 목록 · 수정 (1~200)
+    </button>
+  </div>
+
+  <!-- 말씀 공개 모달 -->
+  <div id="verseModal" class="modal-overlay anim-glow" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="light-burst" aria-hidden="true"></div>
+    <div class="card-scene" id="cardScene">
+      <div class="card-flipper" id="cardFlipper">
+        <div class="card-face card-back">
+          <div class="card-back-inner">
+            <div class="card-back-label">2027년 송구영신예배</div>
+            <div class="card-back-num" id="cardBackNum">1</div>
+            <div class="card-back-label">하나님이 내게 주신 말씀</div>
+          </div>
+        </div>
+        <div class="card-face card-front" id="cardFrontFace">
+          <div class="verse-frame-outer">
+            <div class="verse-frame-inner">
+              <!-- 은은한 매화 가지 일러스트 배경 -->
+              <div class="card-theme-decor" aria-hidden="true">
+                <svg viewBox="0 0 800 500" preserveAspectRatio="none" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                  <g opacity="0.3">
+                    <path d="M-10 35 C 75 50, 140 85, 225 130" stroke="#b9967e" stroke-width="4" stroke-linecap="round" fill="none"/>
+                    <path d="M110 72 C 155 48, 205 42, 260 50" stroke="#b9967e" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                    <circle cx="112" cy="70" r="10" fill="#f2b8b5"/><circle cx="122" cy="64" r="9" fill="#f6cbc7"/><circle cx="114" cy="71" r="4.5" fill="#f5d284"/>
+                    <circle cx="220" cy="48" r="9" fill="#f3beb9"/><circle cx="230" cy="43" r="8" fill="#f8d5d0"/><circle cx="222" cy="49" r="4" fill="#f5d284"/>
+                    <circle cx="205" cy="122" r="11" fill="#f2b8b5"/><circle cx="216" cy="116" r="9" fill="#f6cbc7"/><circle cx="207" cy="123" r="5" fill="#f5d284"/>
+                  </g>
+                </svg>
+              </div>
+
+              <span class="corner-dot tl"></span>
+              <span class="corner-dot tr"></span>
+              <span class="corner-dot bl"></span>
+              <span class="corner-dot br"></span>
+
+              <div class="verse-card-top">
+                <div class="verse-top-title">2027년 하나님이 내게 주신 말씀</div>
+                <div class="verse-gold-divider" aria-hidden="true">
+                  <span class="gline"></span>
+                  <span class="gdiamond"></span>
+                  <span class="gline"></span>
+                </div>
+              </div>
+
+              <div class="verse-body-wrap">
+                <p class="verse-text len-med" id="modalVerseText"></p>
+              </div>
+
+              <div class="verse-footer-row">
+                <div class="verse-footer-spacer" aria-hidden="true"></div>
+                <div class="verse-footer">
+                  <div class="verse-ref" id="modalVerseRef"></div>
+                  <div class="verse-version">성경전서 개역개정판 · 대한성서공회</div>
+                </div>
+                <button type="button" class="verse-qr-box" id="modalQrBox" aria-label="QR 코드 크게 보기" title="클릭하면 스캔하기 좋게 QR이 화면의 1/3 크기로 커집니다">
+                  <canvas id="modalQrCanvas" width="240" height="240" aria-hidden="true"></canvas>
+                  <span class="verse-qr-caption" id="modalQrCaption">🔍 클릭하여 QR 확대</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <div class="modal-hint">QR 클릭: 스캔용 확대 · 바깥 클릭 또는 ESC / Space로 닫기</div>
+      <div class="modal-btn-group">
+        <button id="previewPhoneCardBtn" class="modal-sub-btn highlight">🖼️ 폰 저장 화면 미리보기</button>
+        <button id="undoCurrentBtn" class="modal-sub-btn undo">↩ 이 번호 선택 취소</button>
+        <button id="closeModalBtn" class="modal-sub-btn">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- QR 1/3 확대 오버레이 (1차 클릭 시 표시 / 확대된 QR 클릭 시 저장 화면 이동) -->
+  <div id="qrZoomOverlay" class="qr-zoom-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="qr-zoom-card" id="qrZoomCard">
+      <div class="qr-zoom-header">
+        <span class="qr-zoom-ref" id="zoomQrRef">2027년 새해 말씀</span>
+        <button type="button" id="closeQrZoomBtn" class="qr-zoom-close-btn">✕ 축소</button>
+      </div>
+      <button type="button" class="qr-zoom-canvas-wrap" id="qrZoomCanvasWrap" aria-label="휴대폰 말씀 카드 저장 화면으로 이동" title="한 번 더 클릭하면 말씀 카드 저장 화면으로 이동합니다">
+        <canvas id="zoomQrCanvas" width="520" height="520" aria-hidden="true"></canvas>
+      </button>
+      <div class="qr-zoom-guide">
+        <div class="qr-zoom-guide-main">📱 휴대폰 카메라로 QR 코드를 스캔하세요</div>
+        <div class="qr-zoom-guide-sub">QR을 한 번 더 클릭하면 저장 화면으로 이동합니다</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 휴대폰 전용 말씀 카드 저장 화면 (QR 스캔 시 진입 · 사용자가 6종 디자인 직접 선택 가능) -->
+  <div id="phoneCardScreen" class="phone-card-screen" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="phone-card-shell">
+      <div class="phone-top-bar" id="phoneTopBar">
+        <span class="phone-top-label">📱 휴대폰 갤러리 저장용 말씀 카드</span>
+        <button type="button" id="closePhoneCardBtn" class="phone-close-btn">✕ 닫기</button>
+      </div>
+
+      <div class="phone-image-frame">
+        <div id="phoneImgLoading" class="phone-img-loading" role="status" aria-live="polite">
+          <span>✨ 말씀 카드를 준비하고 있습니다...</span>
+        </div>
+        <img id="phoneCardImg" alt="2027년 하나님이 내게 주신 말씀 카드" />
+      </div>
+
+      <!-- 성도가 직접 선택하는 6종 감성 카드 디자인 -->
+      <div class="phone-theme-section">
+        <div class="phone-theme-title">🎨 마음에 드는 카드 디자인을 선택하세요</div>
+        <div class="phone-theme-grid" id="phoneThemeGrid"></div>
+      </div>
+
+      <div class="phone-save-tip">
+        💡 아래 <strong>사진 저장</strong> 버튼을 누르거나,<br/>
+        위 말씀 카드 이미지를 <strong>길게 눌러 '사진에 저장'</strong>하세요!
+      </div>
+
+      <div class="phone-btn-stack">
+        <button type="button" id="downloadPhoneImgBtn" class="phone-primary-btn">📥 갤러리에 사진 저장 (고화질 PNG)</button>
+        <div class="phone-secondary-row">
+          <button type="button" id="sharePhoneImgBtn" class="phone-secondary-btn">📤 공유 / 저장하기</button>
+          <button type="button" id="copyVerseTextBtn" class="phone-secondary-btn">📋 말씀 글자 복사</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QR 설정 안내 모달 -->
+  <div id="qrSettingsModal" class="qr-settings-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="qr-settings-box">
+      <div class="qr-settings-head">
+        <h2 class="qr-settings-title">📱 QR 휴대폰 사진 저장 연동 설정</h2>
+        <button type="button" id="closeQrSettingsBtn" class="manager-close-btn" title="닫기">✕</button>
+      </div>
+
+      <div id="qrStatusBox" class="qr-status-box local"></div>
+
+      <div>
+        <label class="qr-url-label" for="qrBaseUrlInput">웹에 올린 페이지 주소 (https://...)</label>
+        <input type="url" id="qrBaseUrlInput" class="qr-url-input" placeholder="예: https://my-church-2027.netlify.app/" />
+      </div>
+
+      <div class="qr-guide-steps">
+        <strong>✨ 성도가 QR 스캔 → 폰에서 디자인 선택 & 갤러리 저장하는 30초 방법</strong><br/>
+        1. 이 HTML 파일 이름을 <strong>index.html</strong>로 폴더에 넣어 <strong>app.netlify.com/drop</strong>(무료, 로그인 권장) 또는 GitHub Pages에 올립니다.<br/>
+        2. 생성된 <strong>https://...</strong> 주소를 방송실 브라우저에서 그대로 열어 진행하거나, 위 입력칸에 붙여넣고 저장하세요.<br/>
+        3. 이제 성도가 QR을 스캔하면 <strong>휴대폰에서 6가지 카드 디자인을 직접 골라 갤러리에 바로 저장</strong>할 수 있습니다!<br/>
+        <span style="color:#9a7b69;">※ 웹에 올리지 않고 오프라인 PC에서만 열면, QR 스캔 시 말씀 전문 텍스트가 휴대폰에 바로 표시됩니다.</span>
+      </div>
+
+      <div class="qr-settings-actions">
+        <button type="button" id="clearQrUrlBtn" class="tool-btn">주소 지우기</button>
+        <button type="button" id="saveQrUrlBtn" class="tool-btn primary">저장 적용</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 말씀 목록 및 수정 모달 -->
+  <div id="verseManagerModal" class="manager-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="manager-panel">
+      <div class="manager-header">
+        <div class="manager-title-wrap">
+          <h2 class="manager-title">📖 말씀 목록 및 수정</h2>
+          <span id="managerRangeBadge" class="manager-badge">1번 ~ 200번</span>
+          <span id="saveIndicator" class="save-indicator">✓ 자동 저장됨</span>
+        </div>
+        <button type="button" id="closeManagerBtn" class="manager-close-btn" title="닫기">✕</button>
+      </div>
+
+      <div class="manager-toolbar">
+        <div class="toolbar-row">
+          <div class="cat-filter-group" id="managerCatTabs">
+            <button type="button" class="cat-filter-tab active" data-cat="전체">전체</button>
+            <button type="button" class="cat-filter-tab" data-cat="은혜">은혜</button>
+            <button type="button" class="cat-filter-tab" data-cat="믿음">믿음</button>
+            <button type="button" class="cat-filter-tab" data-cat="소망">소망</button>
+            <button type="button" class="cat-filter-tab" data-cat="사랑">사랑</button>
+          </div>
+          <div class="toolbar-actions">
+            <button type="button" id="shuffleVersesBtn" class="tool-btn" title="현재 1~N번 말씀 순서를 무작위로 섞습니다">🔀 순서 섞기</button>
+            <button type="button" id="restoreVersesBtn" class="tool-btn" title="기본 200개 개역개정 말씀으로 되돌립니다">↺ 기본 말씀 복원</button>
+            <button type="button" id="exportHtmlBtn" class="tool-btn primary" title="수정된 말씀·개수·QR 주소가 그대로 담긴 새 HTML 파일을 다운로드합니다">💾 수정본 HTML 저장</button>
+          </div>
+        </div>
+        <div class="toolbar-row">
+          <input type="text" id="managerSearchInput" class="search-input" placeholder="번호, 주제, 성경 장절, 말씀 키워드로 검색..." />
+        </div>
+      </div>
+
+      <div id="verseListContainer" class="manager-list"></div>
+    </div>
+  </div>
+
+  <!-- 성경 말씀 선택 피커 -->
+  <div id="versePickerModal" class="picker-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="picker-panel">
+      <div class="picker-header">
+        <h3 id="pickerTitle" class="picker-title">📚 추천 성경 말씀 선택 (1번 교체)</h3>
+        <button type="button" id="closePickerBtn" class="manager-close-btn" title="닫기">✕</button>
+      </div>
+      <div class="picker-toolbar">
+        <input type="text" id="pickerSearchInput" class="search-input" placeholder="성경 이름, 장절, 말씀 내용 검색 (예: 시편, 평강, 사랑)..." />
+        <button type="button" class="picker-tab active" data-cat="전체">전체 (200)</button>
+        <button type="button" class="picker-tab" data-cat="은혜">은혜 (50)</button>
+        <button type="button" class="picker-tab" data-cat="믿음">믿음 (50)</button>
+        <button type="button" class="picker-tab" data-cat="소망">소망 (50)</button>
+        <button type="button" class="picker-tab" data-cat="사랑">사랑 (50)</button>
+      </div>
+      <div id="pickerListContainer" class="picker-list"></div>
+    </div>
+  </div>
+
+  <!-- 확인 대화상자 -->
+  <div id="confirmDialog" class="dialog-overlay" role="alertdialog" aria-modal="true">
+    <div class="dialog-box">
+      <h2 class="dialog-title" id="dialogTitle">확인</h2>
+      <p class="dialog-msg" id="dialogMsg"></p>
+      <div class="dialog-btns">
+        <button id="dialogCancelBtn" class="dialog-btn">취소</button>
+        <button id="dialogConfirmBtn" class="dialog-btn confirm">확인</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 알림 토스트 -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- 내장 데이터 스크립트 -->
+  <script id="verseDataScript">
+window.__DATA_VERSION__ = "2026-12-16T03:11:00Z";
+window.__INITIAL_COUNT__ = 200;
+window.__INITIAL_QR_BASE_URL__ = "";
+window.__INITIAL_VERSES__ = [
+  {
+    "category": "은혜",
+    "ref": "신명기 33장 27절",
+    "text": "영원하신 하나님이 네 처소가 되시니 그의 영원하신 팔이 네 아래에 있도다"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 55편 22절",
+    "text": "네 짐을 여호와께 맡기라 그가 너를 붙드시고 의인의 요동함을 영원히 허락하지 아니하시리로다"
+  },
+  {
+    "category": "소망",
+    "ref": "예레미야 17장 7-8절",
+    "text": "그러나 무릇 여호와를 의지하며 여호와를 의뢰하는 그 사람은 복을 받을 것이라 그는 물 가에 심어진 나무가 그 뿌리를 강변에 뻗치고 더위가 올지라도 두려워하지 아니하며 그 잎이 청청하며 가무는 해에도 걱정이 없고 결실이 그치지 아니함 같으리라"
+  },
+  {
+    "category": "사랑",
+    "ref": "요한일서 4장 7절",
+    "text": "사랑하는 자들아 우리가 서로 사랑하자 사랑은 하나님께 속한 것이니 사랑하는 자마다 하나님으로부터 나서 하나님을 알고"
+  },
+  {
+    "category": "믿음",
+    "ref": "여호수아 1장 9절",
+    "text": "내가 네게 명령한 것이 아니냐 강하고 담대하라 두려워하지 말며 놀라지 말라 네가 어디로 가든지 네 하나님 여호와가 너와 함께 하느니라 하시니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 84편 11절",
+    "text": "여호와 하나님은 해요 방패이시라 여호와께서 은혜와 영화를 주시며 정직하게 행하는 자에게 좋은 것을 아끼지 아니하실 것임이니이다"
+  },
+  {
+    "category": "소망",
+    "ref": "전도서 3장 11절",
+    "text": "하나님이 모든 것을 지으시되 때를 따라 아름답게 하셨고 또 사람들에게는 영원을 사모하는 마음을 주셨느니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 100편 4-5절",
+    "text": "감사함으로 그의 문에 들어가며 찬송함으로 그의 궁정에 들어가서 그에게 감사하며 그의 이름을 송축할지어다 여호와는 선하시니 그의 인자하심이 영원하고 그의 성실하심이 대대에 이르리로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "사무엘하 22장 33절",
+    "text": "하나님은 나의 견고한 요새시며 나를 안전한 곳으로 인도하시며"
+  },
+  {
+    "category": "사랑",
+    "ref": "신명기 7장 9절",
+    "text": "그런즉 너는 알라 오직 네 하나님 여호와는 하나님이시요 신실하신 하나님이시라 그를 사랑하고 그의 계명을 지키는 자에게는 천 대까지 그의 언약을 이행하시며 인애를 베푸시되"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 90편 17절",
+    "text": "주 우리 하나님의 은총을 우리에게 내리게 하사 우리의 손이 행한 일을 우리에게 견고하게 하소서 우리의 손이 행한 일을 견고하게 하소서"
+  },
+  {
+    "category": "소망",
+    "ref": "이사야 60장 1절",
+    "text": "일어나라 빛을 발하라 이는 네 빛이 이르렀고 여호와의 영광이 네 위에 임하였음이니라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 9편 10절",
+    "text": "여호와여 주의 이름을 아는 자는 주를 의지하오리니 이는 주를 찾는 자들을 버리지 아니하심이니이다"
+  },
+  {
+    "category": "사랑",
+    "ref": "갈라디아서 5장 22-23절",
+    "text": "오직 성령의 열매는 사랑과 희락과 화평과 오래 참음과 자비와 양선과 충성과 온유와 절제니 이같은 것을 금지할 법이 없느니라"
+  },
+  {
+    "category": "소망",
+    "ref": "빌립보서 3장 13-14절",
+    "text": "오직 한 일 즉 뒤에 있는 것은 잊어버리고 앞에 있는 것을 잡으려고 푯대를 향하여 그리스도 예수 안에서 하나님이 위에서 부르신 부름의 상을 위하여 달려가노라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 115편 14절",
+    "text": "여호와께서 너희를 곧 너희와 너희의 자손을 더욱 번창하게 하시기를 원하노라"
+  },
+  {
+    "category": "소망",
+    "ref": "이사야 41장 10절",
+    "text": "두려워하지 말라 내가 너와 함께 함이라 놀라지 말라 나는 네 하나님이 됨이라 내가 너를 굳세게 하리라 참으로 너를 도와 주리라 참으로 나의 의로운 오른손으로 너를 붙들리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 23편 2-3절",
+    "text": "그가 나를 푸른 풀밭에 누이시며 쉴 만한 물 가로 인도하시는도다 내 영혼을 소생시키시고 자기 이름을 위하여 의의 길로 인도하시는도다"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 136편 1절",
+    "text": "여호와께 감사하라 그는 선하시며 그 인자하심이 영원함이로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "요한복음 15장 7절",
+    "text": "너희가 내 안에 거하고 내 말이 너희 안에 거하면 무엇이든지 원하는 대로 구하라 그리하면 이루리라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 36편 9절",
+    "text": "진실로 생명의 원천이 주께 있사오니 주의 빛 안에서 우리가 빛을 보리이다"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 121편 1-2절",
+    "text": "내가 산을 향하여 눈을 들리라 나의 도움이 어디서 올까 나의 도움은 천지를 지으신 여호와에게서로다"
+  },
+  {
+    "category": "은혜",
+    "ref": "빌립보서 4장 19절",
+    "text": "나의 하나님이 그리스도 예수 안에서 영광 가운데 그 풍성한 대로 너희 모든 쓸 것을 채우시리라"
+  },
+  {
+    "category": "사랑",
+    "ref": "디모데후서 1장 7절",
+    "text": "하나님이 우리에게 주신 것은 두려워하는 마음이 아니요 오직 능력과 사랑과 절제하는 마음이니"
+  },
+  {
+    "category": "소망",
+    "ref": "학개 2장 9절",
+    "text": "이 성전의 나중 영광이 이전 영광보다 크리라 만군의 여호와의 말이니라 내가 이 곳에 평강을 주리라 만군의 여호와의 말이니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "이사야 43장 1절",
+    "text": "야곱아 너를 창조하신 여호와께서 지금 말씀하시느니라 이스라엘아 너를 지으신 이가 말씀하시느니라 너는 두려워하지 말라 내가 너를 구속하였고 내가 너를 지명하여 불렀나니 너는 내 것이라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 65편 11절",
+    "text": "주의 은택으로 한 해를 관 씌우시니 주의 길에는 기름 방울이 떨어지며"
+  },
+  {
+    "category": "믿음",
+    "ref": "빌립보서 4장 13절",
+    "text": "내게 능력 주시는 자 안에서 내가 모든 것을 할 수 있느니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 91편 11절",
+    "text": "그가 너를 위하여 그의 천사들을 명령하사 네 모든 길에서 너를 지키게 하심이라"
+  },
+  {
+    "category": "믿음",
+    "ref": "역대하 15장 7절",
+    "text": "그런즉 너희는 강하게 하라 너희의 손이 약하지 않게 하라 너희 행위에는 상급이 있음이라 하니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "요한복음 13장 34절",
+    "text": "새 계명을 너희에게 주노니 서로 사랑하라 내가 너희를 사랑한 것 같이 너희도 서로 사랑하라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 27편 14절",
+    "text": "너는 여호와를 기다릴지어다 강하고 담대하며 여호와를 기다릴지어다"
+  },
+  {
+    "category": "은혜",
+    "ref": "야고보서 1장 17절",
+    "text": "온갖 좋은 은사와 온전한 선물이 다 위로부터 빛들의 아버지께로부터 내려오나니 그는 변함도 없으시고 회전하는 그림자도 없으시니라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 62편 5절",
+    "text": "나의 영혼아 잠잠히 하나님만 바라라 무릇 나의 소망이 그로부터 나오는도다"
+  },
+  {
+    "category": "믿음",
+    "ref": "히브리서 11장 1절",
+    "text": "믿음은 바라는 것들의 실상이요 보이지 않는 것들의 증거니"
+  },
+  {
+    "category": "사랑",
+    "ref": "로마서 12장 10절",
+    "text": "형제를 사랑하여 서로 우애하고 존경하기를 서로 먼저 하며"
+  },
+  {
+    "category": "소망",
+    "ref": "히브리서 6장 19절",
+    "text": "우리가 이 소망을 가지고 있는 것은 영혼의 닻 같아서 튼튼하고 견고하여 휘장 안에 들어가나니"
+  },
+  {
+    "category": "사랑",
+    "ref": "마태복음 5장 8절",
+    "text": "마음이 청결한 자는 복이 있나니 그들이 하나님을 볼 것임이요"
+  },
+  {
+    "category": "믿음",
+    "ref": "로마서 12장 2절",
+    "text": "너희는 이 세대를 본받지 말고 오직 마음을 새롭게 함으로 변화를 받아 하나님의 선하시고 기뻐하시고 온전하신 뜻이 무엇인지 분별하도록 하라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 16편 11절",
+    "text": "주께서 생명의 길을 내게 보이시리니 주의 앞에는 충만한 기쁨이 있고 주의 오른쪽에는 영원한 즐거움이 있나이다"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 143편 8절",
+    "text": "아침에 나로 하여금 주의 인자한 말씀을 듣게 하소서 내가 주를 의뢰함이니이다 내가 다닐 길을 알게 하소서 내가 내 영혼을 주께 드림이니이다"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 126편 3절",
+    "text": "여호와께서 우리를 위하여 큰 일을 행하셨으니 우리는 기쁘도다"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 119편 105절",
+    "text": "주의 말씀은 내 발에 등이요 내 길에 빛이니이다"
+  },
+  {
+    "category": "사랑",
+    "ref": "신명기 6장 5절",
+    "text": "너는 마음을 다하고 뜻을 다하고 힘을 다하여 네 하나님 여호와를 사랑하라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 86편 11절",
+    "text": "여호와여 주의 도를 내게 가르치소서 내가 주의 진리에 행하오리니 일심으로 주의 이름을 경외하게 하소서"
+  },
+  {
+    "category": "사랑",
+    "ref": "열왕기상 8장 57절",
+    "text": "우리 하나님 여호와께서 우리 조상들과 함께 계시던 것 같이 우리와 함께 계시옵고 우리를 떠나지 마시오며 버리지 마시옵고"
+  },
+  {
+    "category": "은혜",
+    "ref": "고린도후서 9장 8절",
+    "text": "하나님이 능히 모든 은혜를 너희에게 넘치게 하시나니 이는 너희로 모든 일에 항상 모든 것이 넉넉하여 모든 착한 일을 넘치게 하게 하려 하심이라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 33편 20절",
+    "text": "우리 영혼이 여호와를 바람이여 그는 우리의 도움과 방패시로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "마태복음 19장 26절",
+    "text": "예수께서 그들을 보시며 이르시되 사람으로는 할 수 없으나 하나님으로서는 다 하실 수 있느니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "잠언 3장 3-4절",
+    "text": "인자와 진리가 네게서 떠나지 말게 하고 그것을 네 목에 매며 네 마음판에 새기라 그리하면 네가 하나님과 사람 앞에서 은총과 귀중히 여김을 받으리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 128편 1-2절",
+    "text": "여호와를 경외하며 그의 길을 걷는 자마다 복이 있도다 네가 네 손이 수고한 대로 먹을 것이라 네가 복되고 형통하리로다"
+  },
+  {
+    "category": "소망",
+    "ref": "출애굽기 15장 2절",
+    "text": "여호와는 나의 힘이요 노래시며 나의 구원이시로다 그는 나의 하나님이시니 내가 그를 찬송할 것이요 내 아버지의 하나님이시니 내가 그를 높이리로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 27편 1절",
+    "text": "여호와는 나의 빛이요 나의 구원이시니 내가 누구를 두려워하리요 여호와는 내 생명의 능력이시니 내가 누구를 무서워하리요"
+  },
+  {
+    "category": "소망",
+    "ref": "고린도후서 5장 17절",
+    "text": "그런즉 누구든지 그리스도 안에 있으면 새로운 피조물이라 이전 것은 지나갔으니 보라 새 것이 되었도다"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 86편 15절",
+    "text": "그러나 주여 주는 긍휼히 여기시며 은혜를 베푸시며 노하기를 더디하시며 인자와 진실이 풍성하신 하나님이시오니"
+  },
+  {
+    "category": "은혜",
+    "ref": "이사야 58장 11절",
+    "text": "여호와가 너를 항상 인도하여 메마른 곳에서도 네 영혼을 만족하게 하며 네 뼈를 견고하게 하리니 너는 물 댄 동산 같겠고 물이 끊어지지 아니하는 샘 같을 것이라"
+  },
+  {
+    "category": "사랑",
+    "ref": "이사야 46장 4절",
+    "text": "너희가 노년에 이르기까지 내가 그리하겠고 백발이 되기까지 내가 너희를 품을 것이라 내가 지었은즉 내가 업을 것이요 내가 품고 구하여 내리라"
+  },
+  {
+    "category": "소망",
+    "ref": "잠언 4장 18절",
+    "text": "의인의 길은 돋는 햇살 같아서 크게 빛나 한낮의 광명에 이르거니와"
+  },
+  {
+    "category": "은혜",
+    "ref": "신명기 28장 8절",
+    "text": "여호와께서 명령하사 네 창고와 네 손으로 하는 모든 일에 복을 내리시고 네 하나님 여호와께서 네게 주시는 땅에서 네게 복을 주실 것이며"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 3편 3절",
+    "text": "여호와여 주는 나의 방패시요 나의 영광이시요 나의 머리를 드시는 자이시니이다"
+  },
+  {
+    "category": "사랑",
+    "ref": "에베소서 3장 18-19절",
+    "text": "능히 모든 성도와 함께 지식에 넘치는 그리스도의 사랑을 알고 그 너비와 길이와 높이와 깊이가 어떠함을 깨달아 하나님의 모든 충만하신 것으로 너희에게 충만하게 하시기를 구하노라"
+  },
+  {
+    "category": "믿음",
+    "ref": "여호수아 1장 8절",
+    "text": "이 율법책을 네 입에서 떠나지 말게 하며 주야로 그것을 묵상하여 그 안에 기록된 대로 다 지켜 행하라 그리하면 네 길이 평탄하게 될 것이며 네가 형통하리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "에베소서 1장 3절",
+    "text": "찬송하리로다 하나님 곧 우리 주 예수 그리스도의 아버지께서 그리스도 안에서 하늘에 속한 모든 신령한 복을 우리에게 주시되"
+  },
+  {
+    "category": "소망",
+    "ref": "로마서 15장 13절",
+    "text": "소망의 하나님이 모든 기쁨과 평강을 믿음 안에서 너희에게 충만하게 하사 성령의 능력으로 소망이 넘치게 하시기를 원하노라"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 103편 8절",
+    "text": "여호와는 긍휼이 많으시고 은혜로우시며 노하기를 더디 하시고 인자하심이 풍부하시도다"
+  },
+  {
+    "category": "소망",
+    "ref": "마태복음 5장 16절",
+    "text": "이같이 너희 빛이 사람 앞에 비치게 하여 그들로 너희 착한 행실을 보고 하늘에 계신 너희 아버지께 영광을 돌리게 하라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 18편 1-2절",
+    "text": "나의 힘이신 여호와여 내가 주를 사랑하나이다 여호와는 나의 반석이시요 나의 요새시요 나를 건지시는 이시요 나의 하나님이시요 내가 그 안에 피할 나의 바위시요 나의 방패시요 나의 구원의 뿔이시요 나의 산성이시로다"
+  },
+  {
+    "category": "은혜",
+    "ref": "신명기 28장 6절",
+    "text": "네가 들어와도 복을 받고 나가도 복을 받을 것이니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "골로새서 3장 14절",
+    "text": "이 모든 것 위에 사랑을 더하라 이는 온전하게 매는 띠니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 103편 2절",
+    "text": "내 영혼아 여호와를 송축하며 그의 모든 은택을 잊지 말지어다"
+  },
+  {
+    "category": "소망",
+    "ref": "호세아 6장 3절",
+    "text": "그러므로 우리가 여호와를 알자 힘써 여호와를 알자 그의 나타나심은 새벽 빛 같이 어김없나니 비와 같이, 땅을 적시는 늦은 비와 같이 우리에게 임하시리라 하니라"
+  },
+  {
+    "category": "믿음",
+    "ref": "이사야 12장 2절",
+    "text": "보라 하나님은 나의 구원이시라 내가 신뢰하고 두려움이 없으리니 주 여호와는 나의 힘이시며 나의 노래시며 나의 구원이심이라"
+  },
+  {
+    "category": "은혜",
+    "ref": "창세기 28장 15절",
+    "text": "내가 너와 함께 있어 네가 어디로 가든지 너를 지키며 너를 이끌어 이 땅으로 돌아오게 할지라 내가 네게 허락한 것을 다 이루기까지 너를 떠나지 아니하리라 하신지라"
+  },
+  {
+    "category": "사랑",
+    "ref": "요한일서 4장 19절",
+    "text": "우리가 사랑함은 그가 먼저 우리를 사랑하셨음이라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 51편 10절",
+    "text": "하나님이여 내 속에 정한 마음을 창조하시고 내 안에 정직한 영을 새롭게 하소서"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 92편 14절",
+    "text": "그는 늙어도 여전히 결실하며 진액이 풍족하고 빛이 청청하니"
+  },
+  {
+    "category": "믿음",
+    "ref": "마태복음 7장 7절",
+    "text": "구하라 그리하면 너희에게 주실 것이요 찾으라 그리하면 찾아낼 것이요 문을 두드리라 그리하면 너희에게 열릴 것이니"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 5편 12절",
+    "text": "여호와여 주는 의인에게 복을 주시고 방패로 함 같이 은혜로 그를 호위하시리이다"
+  },
+  {
+    "category": "사랑",
+    "ref": "빌립보서 1장 9절",
+    "text": "내가 기도하노라 너희 사랑을 지식과 모든 총명으로 점점 더 풍성하게 하사"
+  },
+  {
+    "category": "소망",
+    "ref": "하박국 3장 18-19절",
+    "text": "나는 여호와로 말미암아 즐거워하며 나의 구원의 하나님으로 말미암아 기뻐하리로다 주 여호와는 나의 힘이시라 나의 발을 사슴과 같게 하사 나를 나의 높은 곳으로 다니게 하시리로다"
+  },
+  {
+    "category": "은혜",
+    "ref": "에스겔 34장 26절",
+    "text": "내가 그들에게 복을 내리고 내 산 사방에 복을 내리며 때를 따라 소낙비를 내리되 복된 소낙비를 내리리라"
+  },
+  {
+    "category": "소망",
+    "ref": "사도행전 1장 8절",
+    "text": "오직 성령이 너희에게 임하시면 너희가 권능을 받고 예루살렘과 온 유대와 사마리아와 땅 끝까지 이르러 내 증인이 되리라 하시니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 117편 2절",
+    "text": "우리에게 향하신 여호와의 인자하심이 크시고 여호와의 진실하심이 영원함이로다 할렐루야"
+  },
+  {
+    "category": "믿음",
+    "ref": "이사야 26장 3절",
+    "text": "주께서 심지가 견고한 자를 평강하고 평강하도록 지키시리니 이는 그가 주를 신뢰함이니이다"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 67편 1절",
+    "text": "하나님은 우리에게 은혜를 베푸사 복을 주시고 그의 얼굴 빛을 우리에게 비추사"
+  },
+  {
+    "category": "믿음",
+    "ref": "잠언 16장 9절",
+    "text": "사람이 마음으로 자기의 길을 계획할지라도 그의 걸음을 인도하시는 이는 여호와시니라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 31편 24절",
+    "text": "여호와를 바라는 너희들아 강하고 담대하라"
+  },
+  {
+    "category": "사랑",
+    "ref": "요한복음 15장 12절",
+    "text": "내 계명은 곧 내가 너희를 사랑한 것 같이 너희도 서로 사랑하라 하는 이것이니라"
+  },
+  {
+    "category": "믿음",
+    "ref": "역대하 16장 9절",
+    "text": "여호와의 눈은 온 땅을 두루 감찰하사 전심으로 자기에게 향하는 자들을 위하여 능력을 베푸시나니"
+  },
+  {
+    "category": "사랑",
+    "ref": "데살로니가전서 5장 16-18절",
+    "text": "항상 기뻐하라 쉬지 말고 기도하라 범사에 감사하라 이것이 그리스도 예수 안에서 너희를 향하신 하나님의 뜻이니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "고린도후서 13장 13절",
+    "text": "주 예수 그리스도의 은혜와 하나님의 사랑과 성령의 교통하심이 너희 무리와 함께 있을지어다"
+  },
+  {
+    "category": "소망",
+    "ref": "빌립보서 4장 6-7절",
+    "text": "아무 것도 염려하지 말고 다만 모든 일에 기도와 간구로, 너희 구할 것을 감사함으로 하나님께 아뢰라 그리하면 모든 지각에 뛰어난 하나님의 평강이 그리스도 예수 안에서 너희 마음과 생각을 지키시리라"
+  },
+  {
+    "category": "사랑",
+    "ref": "골로새서 3장 15절",
+    "text": "그리스도의 평강이 너희 마음을 주장하게 하라 너희는 평강을 위하여 한 몸으로 부르심을 받았나니 너희는 또한 감사하는 자가 되라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 4편 8절",
+    "text": "내가 평안히 눕고 자기도 하리니 나를 안전히 살게 하시는 이는 오직 여호와이시니이다"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 37편 5절",
+    "text": "네 길을 여호와께 맡기라 그를 의지하면 그가 이루시고"
+  },
+  {
+    "category": "소망",
+    "ref": "신명기 31장 8절",
+    "text": "그리하면 여호와 그가 네 앞에서 가시며 너와 함께 하사 너를 떠나지 아니하시며 버리지 아니하시리니 너는 두려워하지 말라 놀라지 말라"
+  },
+  {
+    "category": "믿음",
+    "ref": "사무엘상 16장 7절",
+    "text": "사람은 외모를 보거니와 나 여호와는 중심을 보느니라 하시더라"
+  },
+  {
+    "category": "소망",
+    "ref": "예레미야 33장 3절",
+    "text": "너는 내게 부르짖으라 내가 네게 응답하겠고 네가 알지 못하는 크고 은밀한 일을 네게 보이리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "신명기 28장 12절",
+    "text": "여호와께서 너를 위하여 하늘의 아름다운 보고를 여시사 네 땅에 때를 따라 비를 내리시고 네 손으로 하는 모든 일에 복을 주시리니"
+  },
+  {
+    "category": "사랑",
+    "ref": "스바냐 3장 17절",
+    "text": "너의 하나님 여호와가 너의 가운데에 계시니 그는 구원을 베푸실 전능자이시라 그가 너로 말미암아 기쁨을 이기지 못하시며 너를 잠잠히 사랑하시며 너로 말미암아 즐거이 부르며 기뻐하시리라 하리라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 145편 18절",
+    "text": "여호와께서는 자기에게 간구하는 모든 자 곧 진실하게 간구하는 모든 자에게 가까이 하시는도다"
+  },
+  {
+    "category": "사랑",
+    "ref": "마태복음 5장 9절",
+    "text": "화평하게 하는 자는 복이 있나니 그들이 하나님의 아들이라 일컬음을 받을 것임이요"
+  },
+  {
+    "category": "소망",
+    "ref": "느헤미야 8장 10절",
+    "text": "근심하지 말라 여호와로 인하여 기뻐하는 것이 너희의 힘이니라 하고"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 29편 11절",
+    "text": "여호와께서 자기 백성에게 힘을 주심이여 여호와께서 자기 백성에게 평강의 복을 주시리로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "마가복음 11장 24절",
+    "text": "그러므로 내가 너희에게 말하노니 무엇이든지 기도하고 구하는 것은 받은 줄로 믿으라 그리하면 너희에게 그대로 되리라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 146편 5절",
+    "text": "야곱의 하나님을 자기의 도움으로 삼으며 여호와 자기 하나님에게 자기의 소망을 두는 자는 복이 있도다"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 103편 5절",
+    "text": "좋은 것으로 네 소원을 만족하게 하사 네 청춘을 독수리 같이 새롭게 하시는도다"
+  },
+  {
+    "category": "사랑",
+    "ref": "에베소서 4장 2절",
+    "text": "모든 겸손과 온유로 하고 오래 참음으로 사랑 가운데서 서로 용납하고"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 62편 1-2절",
+    "text": "나의 영혼이 잠잠히 하나님만 바람이여 나의 구원이 그에게서 나오는도다 오직 그만이 나의 반석이시요 나의 구원이시요 나의 요새이시니 내가 크게 흔들리지 아니하리로다"
+  },
+  {
+    "category": "소망",
+    "ref": "이사야 41장 13절",
+    "text": "이는 나 여호와 너의 하나님이 네 오른손을 붙들고 네게 이르기를 두려워하지 말라 내가 너를 도우리라 할 것임이니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "데살로니가전서 3장 12절",
+    "text": "또 주께서 우리가 너희를 사랑함과 같이 너희도 피차간과 모든 사람에 대한 사랑이 더욱 많아 넘치게 하사"
+  },
+  {
+    "category": "은혜",
+    "ref": "출애굽기 33장 14절",
+    "text": "여호와께서 이르시되 내가 친히 가리라 내가 너를 쉬게 하리라"
+  },
+  {
+    "category": "믿음",
+    "ref": "마태복음 6장 33절",
+    "text": "그런즉 너희는 먼저 그의 나라와 그의 의를 구하라 그리하면 이 모든 것을 너희에게 더하시리라"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 133편 1절",
+    "text": "보라 형제가 연합하여 동거함이 어찌 그리 선하고 아름다운고"
+  },
+  {
+    "category": "소망",
+    "ref": "데살로니가후서 3장 16절",
+    "text": "평강의 주께서 친히 때마다 일마다 너희에게 평강을 주시고 주께서 너희 모든 사람과 함께 하시기를 원하노라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 20편 4절",
+    "text": "네 마음의 소원대로 허락하시고 네 모든 계획을 이루어 주시기를 원하노라"
+  },
+  {
+    "category": "사랑",
+    "ref": "잠언 8장 17절",
+    "text": "나를 사랑하는 자들이 나의 사랑을 입으며 나를 간절히 찾는 자가 나를 만날 것이니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 16편 5절",
+    "text": "여호와는 나의 산업과 나의 잔의 소득이시니 나의 분깃을 지키시나이다"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 32편 8절",
+    "text": "내가 네 갈 길을 가르쳐 보이고 너를 주목하여 훈계하리로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "마가복음 9장 23절",
+    "text": "예수께서 이르시되 할 수 있거든이 무슨 말이냐 믿는 자에게는 능히 하지 못할 일이 없느니라 하시니"
+  },
+  {
+    "category": "사랑",
+    "ref": "예레미야 31장 3절",
+    "text": "내가 영원한 사랑으로 너를 사랑하기에 인자함으로 너를 이끌었다 하였노라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 119편 165절",
+    "text": "주의 법을 사랑하는 자에게는 큰 평안이 있으니 그들에게 장애물이 없으리이다"
+  },
+  {
+    "category": "은혜",
+    "ref": "룻기 2장 12절",
+    "text": "여호와께서 네가 행한 일에 보답하시기를 원하며 이스라엘의 하나님 여호와께서 그의 날개 아래에 보호를 받으러 온 네게 온전한 상 주시기를 원하노라"
+  },
+  {
+    "category": "소망",
+    "ref": "잠언 23장 18절",
+    "text": "정녕히 네 장래가 있겠고 네 소망이 끊어지지 아니하리라"
+  },
+  {
+    "category": "사랑",
+    "ref": "이사야 43장 4절",
+    "text": "네가 내 눈에 보배롭고 존귀하며 내가 너를 사랑하였은즉"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 118편 24절",
+    "text": "이 날은 여호와께서 정하신 것이라 이 날에 우리가 즐거워하고 기뻐하리로다"
+  },
+  {
+    "category": "소망",
+    "ref": "스가랴 4장 6절",
+    "text": "만군의 여호와께서 말씀하시되 이는 힘으로 되지 아니하며 능력으로 되지 아니하고 오직 나의 영으로 되느니라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 91편 1-2절",
+    "text": "지존자의 은밀한 곳에 거주하며 전능자의 그늘 아래에 사는 자여 나는 여호와를 향하여 말하기를 그는 나의 피난처요 나의 요새요 내가 의뢰하는 하나님이라 하리니"
+  },
+  {
+    "category": "소망",
+    "ref": "창세기 26장 24절",
+    "text": "두려워하지 말라 내 종 아브라함을 위하여 내가 너와 함께 있어 네게 복을 주어 네 자손이 번성하게 하리라 하신지라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 28편 7절",
+    "text": "여호와는 나의 힘과 나의 방패이시니 내 마음이 그를 의지하여 도움을 얻었도다 그러므로 내 마음이 크게 기뻐하며 내 노래로 그를 찬송하리로다"
+  },
+  {
+    "category": "사랑",
+    "ref": "마태복음 11장 28절",
+    "text": "수고하고 무거운 짐 진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 139편 14절",
+    "text": "내가 주께 감사하옴은 나를 지으심이 심히 기묘하심이라 주께서 하시는 일이 기이함을 내 영혼이 잘 아나이다"
+  },
+  {
+    "category": "소망",
+    "ref": "이사야 55장 12절",
+    "text": "너희는 기쁨으로 나아가며 평안히 인도함을 받을 것이요 산들과 언덕들이 너희 앞에서 노래를 발하고 들의 모든 나무가 손뼉을 칠 것이며"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 19편 14절",
+    "text": "나의 반석이시요 나의 구속자이신 여호와여 내 입의 말과 마음의 묵상이 주님 앞에 열납되기를 원하나이다"
+  },
+  {
+    "category": "사랑",
+    "ref": "고린도전서 13장 13절",
+    "text": "그런즉 믿음, 소망, 사랑, 이 세 가지는 항상 있을 것인데 그 중의 제일은 사랑이라"
+  },
+  {
+    "category": "은혜",
+    "ref": "요한복음 1장 16절",
+    "text": "우리가 다 그의 충만한 데서 받으니 은혜 위에 은혜러라"
+  },
+  {
+    "category": "믿음",
+    "ref": "야고보서 1장 5절",
+    "text": "너희 중에 누구든지 지혜가 부족하거든 모든 사람에게 후히 주시고 꾸짖지 아니하시는 하나님께 구하라 그리하면 주시리라"
+  },
+  {
+    "category": "사랑",
+    "ref": "에베소서 2장 10절",
+    "text": "우리는 그가 만드신 바라 그리스도 예수 안에서 선한 일을 위하여 지으심을 받은 자니 이 일은 하나님이 전에 예비하사 우리로 그 가운데서 행하게 하려 하심이니라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 71편 5절",
+    "text": "주 여호와여 주는 나의 소망이시요 내가 어릴 때부터 신뢰한 이시라"
+  },
+  {
+    "category": "은혜",
+    "ref": "창세기 39장 2절",
+    "text": "여호와께서 요셉과 함께 하시므로 그가 형통한 자가 되어 그의 주인 애굽 사람의 집에 있으니"
+  },
+  {
+    "category": "믿음",
+    "ref": "여호수아 24장 15절",
+    "text": "오직 나와 내 집은 여호와를 섬기겠노라 하니"
+  },
+  {
+    "category": "사랑",
+    "ref": "이사야 54장 10절",
+    "text": "산들이 떠나며 언덕들은 옮겨질지라도 나의 자비는 네게서 떠나지 아니하며 나의 화평의 언약은 흔들리지 아니하리라 너를 긍휼히 여기시는 여호와께서 말씀하셨느니라"
+  },
+  {
+    "category": "소망",
+    "ref": "말라기 4장 2절",
+    "text": "내 이름을 경외하는 너희에게는 공의로운 해가 떠올라서 치료하는 광선을 비추리니 너희가 나가서 외양간에서 나온 송아지 같이 뛰리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "잠언 10장 22절",
+    "text": "여호와께서 주시는 복은 사람을 부하게 하고 근심을 겸하여 주지 아니하시느니라"
+  },
+  {
+    "category": "소망",
+    "ref": "다니엘 12장 3절",
+    "text": "지혜 있는 자는 궁창의 빛과 같이 빛날 것이요 많은 사람을 옳은 데로 돌아오게 한 자는 별과 같이 영원토록 빛나리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "요한복음 10장 10절",
+    "text": "내가 온 것은 양으로 생명을 얻게 하고 더 풍성히 얻게 하려는 것이라"
+  },
+  {
+    "category": "믿음",
+    "ref": "역대상 16장 11절",
+    "text": "여호와와 그의 능력을 구할지어다 항상 그의 얼굴을 찾을지어다"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 23편 6절",
+    "text": "내 평생에 선하심과 인자하심이 반드시 나를 따르리니 내가 여호와의 집에 영원히 살리로다"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 40편 1절",
+    "text": "내가 여호와를 기다리고 기다렸더니 귀를 기울이사 나의 부르짖음을 들으셨도다"
+  },
+  {
+    "category": "믿음",
+    "ref": "로마서 10장 17절",
+    "text": "그러므로 믿음은 들음에서 나며 들음은 그리스도의 말씀으로 말미암았느니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 121편 8절",
+    "text": "여호와께서 너의 출입을 지금부터 영원까지 지키시리로다"
+  },
+  {
+    "category": "사랑",
+    "ref": "잠언 16장 24절",
+    "text": "선한 말은 꿀송이 같아서 마음에 달고 뼈에 양약이 되느니라"
+  },
+  {
+    "category": "믿음",
+    "ref": "잠언 22장 4절",
+    "text": "겸손과 여호와를 경외함의 보상은 재물과 영광과 생명이니라"
+  },
+  {
+    "category": "소망",
+    "ref": "이사야 43장 19절",
+    "text": "보라 내가 새 일을 행하리니 이제 나타낼 것이라 너희가 그것을 알지 못하겠느냐 반드시 내가 광야에 길을 사막에 강을 내리니"
+  },
+  {
+    "category": "은혜",
+    "ref": "요한삼서 1장 2절",
+    "text": "사랑하는 자여 네 영혼이 잘됨 같이 네가 범사에 잘되고 강건하기를 내가 간구하노라"
+  },
+  {
+    "category": "사랑",
+    "ref": "요한일서 3장 1절",
+    "text": "보라 아버지께서 어떠한 사랑을 우리에게 베푸사 하나님의 자녀라 일컬음을 받게 하셨는가, 우리가 그러하도다"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 23편 1절",
+    "text": "여호와는 나의 목자시니 내게 부족함이 없으리로다"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 92편 12절",
+    "text": "의인은 종려나무 같이 번성하며 레바논의 백향목 같이 성장하리로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "골로새서 3장 23절",
+    "text": "무슨 일을 하든지 마음을 다하여 주께 하듯 하고 사람에게 하듯 하지 말라"
+  },
+  {
+    "category": "사랑",
+    "ref": "미가 6장 8절",
+    "text": "사람아 주께서 선한 것이 무엇임을 네게 보이셨나니 여호와께서 네게 구하시는 것은 오직 정의를 행하며 인자를 사랑하며 겸손하게 네 하나님과 함께 행하는 것이 아니냐"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 1편 3절",
+    "text": "그는 시냇가에 심은 나무가 철을 따라 열매를 맺으며 그 잎사귀가 마르지 아니함 같으니 그가 하는 모든 일이 다 형통하리로다"
+  },
+  {
+    "category": "소망",
+    "ref": "로마서 8장 28절",
+    "text": "우리가 알거니와 하나님을 사랑하는 자 곧 그의 뜻대로 부르심을 입은 자들에게는 모든 것이 합력하여 선을 이루느니라"
+  },
+  {
+    "category": "믿음",
+    "ref": "잠언 3장 5-6절",
+    "text": "너는 마음을 다하여 여호와를 신뢰하고 네 명철을 의지하지 말라 너는 범사에 그를 인정하라 그리하면 네 길을 지도하시리라"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 63편 3절",
+    "text": "주의 인자하심이 생명보다 나으므로 내 입술이 주를 찬양할 것이라"
+  },
+  {
+    "category": "믿음",
+    "ref": "이사야 30장 15절",
+    "text": "주 여호와 이스라엘의 거룩하신 이가 이같이 말씀하시되 너희가 돌이켜 조용히 있어야 구원을 얻을 것이요 잠잠하고 신뢰하여야 힘을 얻을 것이니라"
+  },
+  {
+    "category": "소망",
+    "ref": "마태복음 28장 20절",
+    "text": "내가 너희에게 분부한 모든 것을 가르쳐 지키게 하라 볼지어다 내가 세상 끝날까지 너희와 항상 함께 있으리라 하시니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "고린도전서 16장 14절",
+    "text": "너희 모든 일을 사랑으로 행하라"
+  },
+  {
+    "category": "은혜",
+    "ref": "민수기 6장 24-26절",
+    "text": "여호와는 네게 복을 주시고 너를 지키시기를 원하며 여호와는 그의 얼굴을 네게 비추사 은혜 베푸시기를 원하며 여호와는 그 얼굴을 네게로 향하여 드사 평강 주시기를 원하노라 할지니라 하라"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 103편 11절",
+    "text": "이는 하늘이 땅에서 높음 같이 그를 경외하는 자에게 그의 인자하심이 크심이로다"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 16편 8절",
+    "text": "내가 여호와를 항상 내 앞에 모심이여 그가 나의 오른쪽에 계시므로 내가 흔들리지 아니하리로다"
+  },
+  {
+    "category": "은혜",
+    "ref": "사무엘상 7장 12절",
+    "text": "사무엘이 돌을 취하여 미스바와 센 사이에 세워 이르되 여호와께서 여기까지 우리를 도우셨다 하고 그 이름을 에벤에셀이라 하니라"
+  },
+  {
+    "category": "소망",
+    "ref": "빌립보서 1장 6절",
+    "text": "너희 안에서 착한 일을 시작하신 이가 그리스도 예수의 날까지 이루실 줄을 우리는 확신하노라"
+  },
+  {
+    "category": "사랑",
+    "ref": "요한복음 15장 9절",
+    "text": "아버지께서 나를 사랑하신 것 같이 나도 너희를 사랑하였으니 나의 사랑 안에 거하라"
+  },
+  {
+    "category": "소망",
+    "ref": "시편 37편 4절",
+    "text": "또 여호와를 기뻐하라 그가 네 마음의 소원을 네게 이루어 주시리로다"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 16편 6절",
+    "text": "내게 줄로 재어 준 구역은 아름다운 곳에 있음이여 나의 기업이 실로 아름답도다"
+  },
+  {
+    "category": "믿음",
+    "ref": "잠언 16장 3절",
+    "text": "너의 행사를 여호와께 맡기라 그리하면 네가 경영하는 것이 이루어지리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "히브리서 4장 16절",
+    "text": "그러므로 우리는 긍휼하심을 받고 때를 따라 돕는 은혜를 얻기 위하여 은혜의 보좌 앞에 담대히 나아갈 것이니라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 73편 28절",
+    "text": "하나님께 가까이 함이 내게 복이라 내가 주 여호와를 나의 피난처로 삼아 주의 모든 행적을 전파하리이다"
+  },
+  {
+    "category": "사랑",
+    "ref": "아가 2장 10절",
+    "text": "나의 사랑하는 자가 내게 말하여 이르기를 나의 사랑, 내 어여쁜 자야 일어나서 함께 가자"
+  },
+  {
+    "category": "소망",
+    "ref": "요한복음 14장 27절",
+    "text": "평안을 너희에게 끼치노니 곧 나의 평안을 너희에게 주노라 내가 너희에게 주는 것은 세상이 주는 것과 같지 아니하니라 너희는 마음에 근심하지도 말고 두려워하지도 말라"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 25편 4-5절",
+    "text": "여호와여 주의 도를 내게 보이시고 주의 길을 내게 가르치소서 주의 진리로 나를 지도하시고 교훈하소서 주는 내 구원의 하나님이시니 내가 종일 주를 기다리나이다"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 36편 8절",
+    "text": "그들이 주의 집에 있는 살진 것으로 풍족할 것이라 주께서 주의 복락의 강물을 마시게 하시리이다"
+  },
+  {
+    "category": "소망",
+    "ref": "잠언 16장 20절",
+    "text": "삼가 말씀에 주의하는 자는 좋은 것을 얻나니 여호와를 의지하는 자는 복이 있느니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "고린도전서 13장 4절",
+    "text": "사랑은 오래 참고 사랑은 온유하며 시기하지 아니하며 사랑은 자랑하지 아니하며 교만하지 아니하며"
+  },
+  {
+    "category": "믿음",
+    "ref": "시편 46편 10절",
+    "text": "이르시기를 너희는 가만히 있어 내가 하나님 됨을 알지어다 내가 뭇 나라 중에서 높임을 받으리라 내가 세계 중에서 높임을 받으리라 하시도다"
+  },
+  {
+    "category": "은혜",
+    "ref": "창세기 12장 2절",
+    "text": "내가 너로 큰 민족을 이루고 네게 복을 주어 네 이름을 창대하게 하리니 너는 복이 될지라"
+  },
+  {
+    "category": "소망",
+    "ref": "이사야 40장 31절",
+    "text": "오직 여호와를 앙망하는 자는 새 힘을 얻으리니 독수리가 날개치며 올라감 같을 것이요 달음박질하여도 곤비하지 아니하겠고 걸어가도 피곤하지 아니하리로다"
+  },
+  {
+    "category": "사랑",
+    "ref": "고린도전서 13장 7절",
+    "text": "모든 것을 참으며 모든 것을 믿으며 모든 것을 바라며 모든 것을 견디느니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "에베소서 2장 8절",
+    "text": "너희는 그 은혜에 의하여 믿음으로 말미암아 구원을 받았으니 이것은 너희에게서 난 것이 아니요 하나님의 선물이라"
+  },
+  {
+    "category": "사랑",
+    "ref": "시편 138편 8절",
+    "text": "여호와께서 나를 위하여 보상해 주시리이다 여호와여 주의 인자하심이 영원하오니 주의 손으로 지으신 것을 버리지 마옵소서"
+  },
+  {
+    "category": "믿음",
+    "ref": "잠언 4장 23절",
+    "text": "모든 지킬 만한 것 중에 더욱 네 마음을 지키라 생명의 근원이 이에서 남이니라"
+  },
+  {
+    "category": "소망",
+    "ref": "에베소서 3장 20-21절",
+    "text": "우리 가운데서 역사하시는 능력대로 우리가 구하거나 생각하는 모든 것에 더 넘치도록 능히 하실 이에게 교회 안에서와 그리스도 예수 안에서 영광이 대대로 영원무궁하기를 원하노라 아멘"
+  },
+  {
+    "category": "사랑",
+    "ref": "이사야 49장 16절",
+    "text": "내가 너를 내 손바닥에 새겼고 너의 성벽이 항상 내 앞에 있나니"
+  },
+  {
+    "category": "소망",
+    "ref": "욥기 8장 7절",
+    "text": "네 시작은 미약하였으나 네 나중은 심히 창대하리라"
+  },
+  {
+    "category": "은혜",
+    "ref": "역대상 29장 12절",
+    "text": "부와 귀가 주께로 말미암고 또 주는 만물의 주재가 되사 손에 권세와 능력이 있사오니 모든 사람을 크게 하심과 강하게 하심이 주의 손에 있나이다"
+  },
+  {
+    "category": "믿음",
+    "ref": "잠언 18장 10절",
+    "text": "여호와의 이름은 견고한 망대라 의인은 그리로 달려가서 안전함을 얻느니라"
+  },
+  {
+    "category": "은혜",
+    "ref": "시편 34편 8절",
+    "text": "너희는 여호와의 선하심을 맛보아 알지어다 그에게 피하는 자는 복이 있도다"
+  },
+  {
+    "category": "소망",
+    "ref": "욥기 23장 10절",
+    "text": "그러나 내가 가는 길을 그가 아시나니 그가 나를 단련하신 후에는 내가 순금 같이 되어 나오리라"
+  },
+  {
+    "category": "믿음",
+    "ref": "누가복음 1장 37절",
+    "text": "대저 하나님의 모든 말씀은 능하지 못하심이 없느니라"
+  },
+  {
+    "category": "사랑",
+    "ref": "요한일서 4장 16절",
+    "text": "하나님이 우리를 사랑하시는 사랑을 우리가 알고 믿었노니 하나님은 사랑이시라 사랑 안에 거하는 자는 하나님 안에 거하고 하나님도 그의 안에 거하시느니라"
+  }
+];
+  </script>
+
+  <script>
+    // =========================================================================
+    // 0. 내장 순수 JS QR 코드 생성기 (ISO/IEC 18004, Versions 1~20, EC Level M, 오프라인 100%)
+    // =========================================================================
+    const QRGen = (function () {
+      const RS_TABLE_M = {
+        1:  [10, 1, 16, 0, 0],
+        2:  [16, 1, 28, 0, 0],
+        3:  [26, 1, 44, 0, 0],
+        4:  [18, 2, 32, 0, 0],
+        5:  [24, 2, 43, 0, 0],
+        6:  [16, 4, 27, 0, 0],
+        7:  [18, 4, 31, 0, 0],
+        8:  [22, 2, 38, 2, 39],
+        9:  [22, 3, 36, 2, 37],
+        10: [26, 4, 43, 1, 44],
+        11: [30, 1, 50, 4, 51],
+        12: [22, 6, 36, 2, 37],
+        13: [22, 8, 37, 1, 38],
+        14: [24, 4, 40, 5, 41],
+        15: [24, 5, 41, 5, 42],
+        16: [28, 7, 45, 3, 46],
+        17: [28, 10, 46, 1, 47],
+        18: [26, 9, 43, 4, 44],
+        19: [26, 3, 44, 11, 45],
+        20: [26, 3, 41, 13, 42]
+      };
+
+      const ALIGN_POS = {
+        1: [],
+        2: [6, 18],
+        3: [6, 22],
+        4: [6, 26],
+        5: [6, 30],
+        6: [6, 34],
+        7: [6, 22, 38],
+        8: [6, 24, 42],
+        9: [6, 26, 46],
+        10: [6, 28, 50],
+        11: [6, 30, 54],
+        12: [6, 32, 58],
+        13: [6, 34, 62],
+        14: [6, 26, 46, 66],
+        15: [6, 26, 48, 70],
+        16: [6, 26, 50, 74],
+        17: [6, 30, 54, 78],
+        18: [6, 30, 56, 82],
+        19: [6, 30, 58, 86],
+        20: [6, 34, 62, 90]
+      };
+
+      const GF_EXP = new Uint8Array(512);
+      const GF_LOG = new Uint8Array(256);
+      let x = 1;
+      for (let i = 0; i < 255; i++) {
+        GF_EXP[i] = x;
+        GF_LOG[x] = i;
+        x <<= 1;
+        if (x & 0x100) x ^= 0x11d;
+      }
+      for (let i = 255; i < 512; i++) GF_EXP[i] = GF_EXP[i - 255];
+
+      function gfMul(a, b) {
+        if (a === 0 || b === 0) return 0;
+        return GF_EXP[GF_LOG[a] + GF_LOG[b]];
+      }
+
+      function rsGenPoly(deg) {
+        let poly = [1];
+        for (let i = 0; i < deg; i++) {
+          const nxt = new Array(poly.length + 1).fill(0);
+          const root = GF_EXP[i];
+          for (let j = 0; j < poly.length; j++) {
+            nxt[j] ^= poly[j];
+            nxt[j + 1] ^= gfMul(poly[j], root);
+          }
+          poly = nxt;
+        }
+        return poly;
+      }
+
+      function rsEncode(data, ecLen) {
+        const gen = rsGenPoly(ecLen);
+        const rem = data.concat(new Array(ecLen).fill(0));
+        for (let i = 0; i < data.length; i++) {
+          const coef = rem[i];
+          if (coef !== 0) {
+            for (let j = 1; j < gen.length; j++) {
+              rem[i + j] ^= gfMul(gen[j], coef);
+            }
+          }
+        }
+        return rem.slice(data.length);
+      }
+
+      function getFormatBits(ecBits, mask) {
+        const data = (ecBits << 3) | mask;
+        let rem = data;
+        for (let i = 0; i < 10; i++) {
+          rem = (rem << 1) ^ (((rem >> 9) & 1) * 0x537);
+        }
+        return (((data << 10) | rem) ^ 0x5412);
+      }
+
+      function getVersionBits(ver) {
+        let rem = ver;
+        for (let i = 0; i < 12; i++) {
+          rem = (rem << 1) ^ (((rem >> 11) & 1) * 0x1f25);
+        }
+        return (ver << 12) | rem;
+      }
+
+      function toUtf8Bytes(str) {
+        if (typeof TextEncoder !== 'undefined') {
+          return Array.from(new TextEncoder().encode(str));
+        }
+        const encoded = unescape(encodeURIComponent(str));
+        const bytes = [];
+        for (let i = 0; i < encoded.length; i++) bytes.push(encoded.charCodeAt(i));
+        return bytes;
+      }
+
+      function encode(text) {
+        const utf8 = toUtf8Bytes(text);
+        const n = utf8.length;
+        let ver = null;
+        for (let v = 1; v <= 20; v++) {
+          const [, g1b, g1d, g2b, g2d] = RS_TABLE_M[v];
+          const totalDataCw = g1b * g1d + g2b * g2d;
+          const ccBits = v < 10 ? 8 : 16;
+          if (4 + ccBits + n * 8 <= totalDataCw * 8) {
+            ver = v;
+            break;
+          }
+        }
+        if (ver === null) throw new Error('QR payload exceeds Version 20-M capacity');
+
+        const [ecPer, g1b, g1d, g2b, g2d] = RS_TABLE_M[ver];
+        const totalDataCw = g1b * g1d + g2b * g2d;
+        const ccBits = ver < 10 ? 8 : 16;
+
+        const bits = [];
+        function appendBits(val, len) {
+          for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+        }
+        appendBits(4, 4);
+        appendBits(n, ccBits);
+        for (let i = 0; i < n; i++) appendBits(utf8[i], 8);
+        appendBits(0, Math.min(4, totalDataCw * 8 - bits.length));
+        while (bits.length % 8 !== 0) bits.push(0);
+
+        const codewords = [];
+        for (let i = 0; i < bits.length; i += 8) {
+          let val = 0;
+          for (let j = 0; j < 8; j++) val = (val << 1) | bits[i + j];
+          codewords.push(val);
+        }
+        const pad = [0xEC, 0x11];
+        let pi = 0;
+        while (codewords.length < totalDataCw) {
+          codewords.push(pad[pi]);
+          pi ^= 1;
+        }
+
+        const dataBlocks = [];
+        const ecBlocks = [];
+        let idx = 0;
+        for (let i = 0; i < g1b; i++) {
+          const blk = codewords.slice(idx, idx + g1d);
+          idx += g1d;
+          dataBlocks.push(blk);
+          ecBlocks.push(rsEncode(blk, ecPer));
+        }
+        for (let i = 0; i < g2b; i++) {
+          const blk = codewords.slice(idx, idx + g2d);
+          idx += g2d;
+          dataBlocks.push(blk);
+          ecBlocks.push(rsEncode(blk, ecPer));
+        }
+
+        const interleaved = [];
+        const maxD = Math.max(...dataBlocks.map(b => b.length));
+        for (let i = 0; i < maxD; i++) {
+          for (let b = 0; b < dataBlocks.length; b++) {
+            if (i < dataBlocks[b].length) interleaved.push(dataBlocks[b][i]);
+          }
+        }
+        for (let i = 0; i < ecPer; i++) {
+          for (let b = 0; b < ecBlocks.length; b++) interleaved.push(ecBlocks[b][i]);
+        }
+
+        const size = ver * 4 + 17;
+        const modules = Array.from({ length: size }, () => new Uint8Array(size));
+        const isFunc = Array.from({ length: size }, () => new Uint8Array(size));
+
+        function setFunc(r, c, dark) {
+          modules[r][c] = dark ? 1 : 0;
+          isFunc[r][c] = 1;
+        }
+
+        function drawFinder(r0, c0) {
+          for (let dr = -1; dr <= 7; dr++) {
+            for (let dc = -1; dc <= 7; dc++) {
+              const r = r0 + dr, c = c0 + dc;
+              if (r >= 0 && r < size && c >= 0 && c < size) {
+                const dark = (dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6) &&
+                  (dr === 0 || dr === 6 || dc === 0 || dc === 6 || (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4));
+                setFunc(r, c, dark);
+              }
+            }
+          }
+        }
+        drawFinder(0, 0);
+        drawFinder(0, size - 7);
+        drawFinder(size - 7, 0);
+
+        const pos = ALIGN_POS[ver];
+        for (let i = 0; i < pos.length; i++) {
+          for (let j = 0; j < pos.length; j++) {
+            if ((i === 0 && j === 0) || (i === 0 && j === pos.length - 1) || (i === pos.length - 1 && j === 0)) continue;
+            const r0 = pos[i], c0 = pos[j];
+            for (let dr = -2; dr <= 2; dr++) {
+              for (let dc = -2; dc <= 2; dc++) {
+                setFunc(r0 + dr, c0 + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
+              }
+            }
+          }
+        }
+
+        for (let i = 8; i < size - 8; i++) {
+          if (!isFunc[6][i]) setFunc(6, i, i % 2 === 0);
+          if (!isFunc[i][6]) setFunc(i, 6, i % 2 === 0);
+        }
+
+        for (let i = 0; i < 9; i++) {
+          if (i !== 6) { setFunc(8, i, false); setFunc(i, 8, false); }
+        }
+        for (let i = 0; i < 8; i++) {
+          setFunc(8, size - 1 - i, false);
+          setFunc(size - 1 - i, 8, false);
+        }
+        setFunc(size - 8, 8, true);
+
+        if (ver >= 7) {
+          const vbits = getVersionBits(ver);
+          for (let i = 0; i < 18; i++) {
+            const bit = ((vbits >> i) & 1) === 1;
+            const r = Math.floor(i / 3);
+            const c = size - 11 + (i % 3);
+            setFunc(r, c, bit);
+            setFunc(c, r, bit);
+          }
+        }
+
+        const dataBits = [];
+        for (let i = 0; i < interleaved.length; i++) {
+          for (let b = 7; b >= 0; b--) dataBits.push((interleaved[i] >> b) & 1);
+        }
+
+        let bi = 0;
+        let upward = true;
+        for (let col = size - 1; col >= 1; col -= 2) {
+          if (col === 6) col--;
+          for (let step = 0; step < size; step++) {
+            const r = upward ? (size - 1 - step) : step;
+            for (let dc = 0; dc >= -1; dc--) {
+              const c = col + dc;
+              if (!isFunc[r][c]) {
+                modules[r][c] = bi < dataBits.length ? dataBits[bi] : 0;
+                bi++;
+              }
+            }
+          }
+          upward = !upward;
+        }
+
+        function maskCond(m, r, c) {
+          switch (m) {
+            case 0: return (r + c) % 2 === 0;
+            case 1: return r % 2 === 0;
+            case 2: return c % 3 === 0;
+            case 3: return (r + c) % 3 === 0;
+            case 4: return (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0;
+            case 5: return ((r * c) % 2) + ((r * c) % 3) === 0;
+            case 6: return (((r * c) % 2) + ((r * c) % 3)) % 2 === 0;
+            default: return (((r + c) % 2) + ((r * c) % 3)) % 2 === 0;
+          }
+        }
+
+        function drawFormat(mat, mask) {
+          const fbits = getFormatBits(0, mask);
+          for (let i = 0; i < 6; i++) mat[8][i] = (fbits >> (14 - i)) & 1;
+          mat[8][7] = (fbits >> 8) & 1;
+          mat[8][8] = (fbits >> 7) & 1;
+          mat[7][8] = (fbits >> 6) & 1;
+          for (let i = 0; i < 6; i++) mat[5 - i][8] = (fbits >> (5 - i)) & 1;
+          for (let i = 0; i < 7; i++) mat[size - 1 - i][8] = (fbits >> (14 - i)) & 1;
+          for (let i = 0; i < 8; i++) mat[8][size - 8 + i] = (fbits >> (7 - i)) & 1;
+        }
+
+        function calcPenalty(mat) {
+          let pen = 0;
+          for (let r = 0; r < size; r++) {
+            let rc = mat[r][0], rl = 1;
+            for (let c = 1; c < size; c++) {
+              if (mat[r][c] === rc) rl++;
+              else { if (rl >= 5) pen += 3 + (rl - 5); rc = mat[r][c]; rl = 1; }
+            }
+            if (rl >= 5) pen += 3 + (rl - 5);
+          }
+          for (let c = 0; c < size; c++) {
+            let rc = mat[0][c], rl = 1;
+            for (let r = 1; r < size; r++) {
+              if (mat[r][c] === rc) rl++;
+              else { if (rl >= 5) pen += 3 + (rl - 5); rc = mat[r][c]; rl = 1; }
+            }
+            if (rl >= 5) pen += 3 + (rl - 5);
+          }
+          for (let r = 0; r < size - 1; r++) {
+            for (let c = 0; c < size - 1; c++) {
+              const v = mat[r][c];
+              if (v === mat[r][c + 1] && v === mat[r + 1][c] && v === mat[r + 1][c + 1]) pen += 3;
+            }
+          }
+          return pen;
+        }
+
+        let bestMat = null;
+        let bestPen = 1e9;
+        for (let mask = 0; mask < 8; mask++) {
+          const cand = modules.map(row => new Uint8Array(row));
+          for (let r = 0; r < size; r++) {
+            for (let c = 0; c < size; c++) {
+              if (!isFunc[r][c] && maskCond(mask, r, c)) cand[r][c] ^= 1;
+            }
+          }
+          drawFormat(cand, mask);
+          const p = calcPenalty(cand);
+          if (p < bestPen) { bestPen = p; bestMat = cand; }
+        }
+        return bestMat;
+      }
+
+      function renderToCanvas(canvas, text, fgColor = '#2f211a', bgColor = '#ffffff', targetDim = 260) {
+        const mat = encode(text);
+        const size = mat.length;
+        const quiet = 3;
+        const totalModules = size + quiet * 2;
+        const pxPerMod = Math.max(2, Math.floor(targetDim / totalModules));
+        const dim = totalModules * pxPerMod;
+        canvas.width = dim;
+        canvas.height = dim;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = bgColor;
+        ctx.fillRect(0, 0, dim, dim);
+        ctx.fillStyle = fgColor;
+        for (let r = 0; r < size; r++) {
+          for (let c = 0; c < size; c++) {
+            if (mat[r][c]) {
+              ctx.fillRect((c + quiet) * pxPerMod, (r + quiet) * pxPerMod, pxPerMod, pxPerMod);
+            }
+          }
+        }
+      }
+
+      return { encode, renderToCanvas };
+    })();
+
+    // =========================================================================
+    // 1. 휴대폰 저장 화면용 6가지 오리지널 감성 말씀 카드 디자인 정의
+    // =========================================================================
+    const CARD_THEMES = [
+      {
+        id: 'hanji',
+        name: '한지 금테',
+        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" fill="#fdf5ec"/>
+          <rect x="6" y="6" width="108" height="48" rx="6" fill="none" stroke="#c99d66" stroke-width="2"/>
+          <path d="M8 15 C 24 18, 36 24, 48 32" stroke="#b9967e" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+          <circle cx="30" cy="22" r="4" fill="#f2b8b5"/><circle cx="30" cy="22" r="1.6" fill="#f5d284"/>
+        </svg>`
+      },
+      {
+        id: 'meadow',
+        name: '연두 붓터치',
+        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" fill="#eef6df"/>
+          <path d="M-10 58 L 65 -8 L 88 6 L 14 70 Z" fill="#cbe0a8"/>
+          <path d="M34 68 L 106 -6 L 128 8 L 56 76 Z" fill="#bed894"/>
+        </svg>`
+      },
+      {
+        id: 'starlight',
+        name: '베들레헴 별빛',
+        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" fill="#f9f4ea"/>
+          <path d="M26 10 L 28.5 21 L 39.5 23.5 L 28.5 26 L 26 37 L 23.5 26 L 12.5 23.5 L 23.5 21 Z" fill="#d9b066"/>
+          <path d="M96 30 L 97.8 38 L 105.8 39.8 L 97.8 41.6 L 96 49.6 L 94.2 41.6 L 86.2 39.8 L 94.2 38 Z" fill="#dfb973"/>
+        </svg>`
+      },
+      {
+        id: 'bible',
+        name: '오픈 바이블',
+        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" fill="#faf8f5"/>
+          <g transform="translate(32, 22)">
+            <path d="M0 22 C 12 15, 22 15, 28 22 C 34 15, 44 15, 56 22 L 52 28 C 42 22, 34 22, 28 28 C 22 22, 14 22, 4 28 Z" fill="#c97a72"/>
+            <path d="M4 19 C 14 12, 22 12, 28 19 L 28 5 C 22 1, 14 1, 4 6 Z" fill="#fff" stroke="#8f7a68" stroke-width="1.2"/>
+            <path d="M52 19 C 42 12, 34 12, 28 19 L 28 5 C 34 1, 42 1, 52 6 Z" fill="#faf6f0" stroke="#8f7a68" stroke-width="1.2"/>
+          </g>
+        </svg>`
+      },
+      {
+        id: 'olive',
+        name: '은혜의 들판',
+        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" fill="#52663d"/>
+          <path d="M0 44 Q 36 36 72 44 T 120 40 L 120 60 L 0 60 Z" fill="#324022"/>
+          <circle cx="24" cy="49" r="1.5" fill="#fff8d6"/><circle cx="62" cy="46" r="1.5" fill="#fff8d6"/><circle cx="96" cy="48" r="1.5" fill="#fff8d6"/>
+        </svg>`
+      },
+      {
+        id: 'blossom',
+        name: '햇살과 꽃밭',
+        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="120" height="60" fill="#fdf7e4"/>
+          <g stroke="#9eb88c" stroke-width="1.4">
+            <line x1="22" y1="58" x2="22" y2="38"/><line x1="46" y1="58" x2="46" y2="33"/>
+            <line x1="74" y1="58" x2="74" y2="34"/><line x1="98" y1="58" x2="98" y2="39"/>
+          </g>
+          <circle cx="22" cy="36" r="4.5" fill="#f3b2bc"/><circle cx="46" cy="31" r="5" fill="#f7c6ce"/>
+          <circle cx="74" cy="32" r="5" fill="#f2a9b4"/><circle cx="98" cy="37" r="4.5" fill="#f8d0d6"/>
+        </svg>`
+      }
+    ];
+
+    // =========================================================================
+    // 2. 기본 말씀 풀 (은혜·믿음·소망·사랑 200개, 랜덤 배치)
+    // =========================================================================
+    const DEFAULT_VERSES_POOL = Array.isArray(window.__INITIAL_VERSES__)
+      ? window.__INITIAL_VERSES__.map(v => ({
+          category: String(v.category || '은혜'),
+          ref: String(v.ref || ''),
+          text: String(v.text || '')
+        }))
+      : [];
+    const CATEGORIES = ['은혜', '믿음', '소망', '사랑'];
+
+    function normalizeCategory(cat) {
+      return CATEGORIES.includes(cat) ? cat : '은혜';
+    }
+
+    function cloneVerses(list) {
+      return list.map(v => ({
+        category: normalizeCategory(v.category),
+        ref: String(v.ref || ''),
+        text: String(v.text || '')
+      }));
+    }
+
+    // =========================================================================
+    // 3. 상태 및 localStorage 자동 저장
+    // =========================================================================
+    const STORAGE_KEY = 'newyear_worship_2027_state_v8';
+    const ALLOWED_COUNTS = [50, 100, 200];
+
+    let state = {
+      totalCount: ALLOWED_COUNTS.includes(window.__INITIAL_COUNT__) ? window.__INITIAL_COUNT__ : 200,
+      picked: [],
+      animMode: 'glow',
+      soundOn: true,
+      qrBaseUrl: typeof window.__INITIAL_QR_BASE_URL__ === 'string' ? window.__INITIAL_QR_BASE_URL__.trim() : '',
+      verses: cloneVerses(Array.isArray(window.__INITIAL_VERSES__) && window.__INITIAL_VERSES__.length === 200
+        ? window.__INITIAL_VERSES__
+        : DEFAULT_VERSES_POOL)
+    };
+
+    let currentOpenNum = null;
+    let isModalOpen = false;
+    let isRandomizing = false;
+    let flipTimer = null;
+    let saveDebounceTimer = null;
+    let lastFocusedBeforeModal = null;
+    let lastFocusedBeforeSubModal = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+
+        // 재배포된 새 HTML 파일(__DATA_VERSION__ 변경)이라면 구버전 캐시 말씀·개수로 덮어쓰지 않음
+        const isSameDataVersion = parsed.dataVersion === window.__DATA_VERSION__;
+        if (isSameDataVersion) {
+          if (ALLOWED_COUNTS.includes(parsed.totalCount)) {
+            state.totalCount = parsed.totalCount;
+          }
+          if (typeof parsed.qrBaseUrl === 'string') {
+            state.qrBaseUrl = parsed.qrBaseUrl.trim();
+          }
+          if (Array.isArray(parsed.verses) && parsed.verses.length === 200) {
+            state.verses = cloneVerses(parsed.verses);
+          }
+        }
+        if (Array.isArray(parsed.picked)) {
+          state.picked = parsed.picked.filter(n => Number.isInteger(n) && n >= 1 && n <= 200);
+        }
+        if (parsed.animMode === 'glow' || parsed.animMode === 'flip') {
+          state.animMode = parsed.animMode;
+        }
+        if (typeof parsed.soundOn === 'boolean') {
+          state.soundOn = parsed.soundOn;
+        }
+      } catch (e) {
+        console.warn('저장된 상태를 불러오지 못했습니다:', e);
+      }
+    }
+
+    function saveState() {
+      clearTimeout(saveDebounceTimer);
+      saveDebounceTimer = null;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          ...state,
+          dataVersion: window.__DATA_VERSION__ || ''
+        }));
+      } catch (e) {
+        console.warn('상태 자동 저장 실패:', e);
+      }
+    }
+
+    function debouncedSaveState() {
+      clearTimeout(saveDebounceTimer);
+      saveDebounceTimer = setTimeout(saveState, 300);
+    }
+
+    // =========================================================================
+    // 4. 스마트폰 고화질 말씀 카드 이미지(1080×1920 PNG) 생성기 (6종 디자인 지원)
+    // =========================================================================
+    function wrapKoreanLines(ctx, text, maxWidth) {
+      const words = text.split(/\s+/).filter(Boolean);
+      const lines = [];
+      let current = '';
+
+      for (const word of words) {
+        const test = current ? (current + ' ' + word) : word;
+        if (ctx.measureText(test).width <= maxWidth) {
+          current = test;
+        } else {
+          if (current) lines.push(current);
+          if (ctx.measureText(word).width > maxWidth) {
+            let chunk = '';
+            for (const ch of word) {
+              if (ctx.measureText(chunk + ch).width <= maxWidth) {
+                chunk += ch;
+              } else {
+                if (chunk) lines.push(chunk);
+                chunk = ch;
+              }
+            }
+            current = chunk;
+          } else {
+            current = word;
+          }
+        }
+      }
+      if (current) lines.push(current);
+      return lines;
+    }
+
+    function drawPlumBlossom(ctx, x, y, r, petalColor) {
+      ctx.save();
+      ctx.fillStyle = petalColor;
+      for (let i = 0; i < 5; i++) {
+        const ang = (i * Math.PI * 2) / 5 - Math.PI / 2;
+        ctx.beginPath();
+        ctx.arc(x + Math.cos(ang) * r * 0.85, y + Math.sin(ang) * r * 0.85, r * 0.65, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.fillStyle = '#f5d284';
+      ctx.beginPath();
+      ctx.arc(x, y, r * 0.36, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawFourPointStar(ctx, cx, cy, outerR, innerR, color) {
+      ctx.save();
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      for (let i = 0; i < 8; i++) {
+        const r = i % 2 === 0 ? outerR : innerR;
+        const ang = (i * Math.PI) / 4 - Math.PI / 2;
+        const x = cx + Math.cos(ang) * r;
+        const y = cy + Math.sin(ang) * r;
+        if (i === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    async function generatePhoneCardDataUrl(verse, themeId) {
+      try {
+        if (document.fonts && document.fonts.ready) {
+          await Promise.race([
+            document.fonts.ready,
+            new Promise(resolve => setTimeout(resolve, 1500))
+          ]);
+        }
+      } catch (e) {}
+
+      const tid = CARD_THEMES.some(t => t.id === themeId) ? themeId : 'hanji';
+      const W = 1080;
+      const H = 1920;
+      const canvas = document.createElement('canvas');
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext('2d');
+
+      function roundRectPath(x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      }
+
+      let outerStroke = '#c99d66';
+      let innerStroke = 'rgba(214, 138, 132, 0.52)';
+      let innerFill = 'rgba(255, 253, 250, 0.72)';
+      let topSmallColor = '#9c624d';
+      let topMainColor = '#3d2c24';
+      let bodyColor = '#2d1f18';
+      let refColor = '#a6544e';
+      let verColor = '#a48e7f';
+      let dividerColor = '#c99d66';
+
+      if (tid === 'meadow') {
+        ctx.fillStyle = '#f2f7e4';
+        ctx.fillRect(0, 0, W, H);
+        ctx.save();
+        ctx.fillStyle = '#d3e5b3';
+        ctx.beginPath();
+        ctx.moveTo(-100, 1250); ctx.lineTo(950, 120); ctx.lineTo(1180, 320); ctx.lineTo(-100, 1560);
+        ctx.closePath(); ctx.fill();
+
+        ctx.fillStyle = '#c4dc9c';
+        ctx.beginPath();
+        ctx.moveTo(-100, 1650); ctx.lineTo(1180, 340); ctx.lineTo(1180, 660); ctx.lineTo(60, 1980);
+        ctx.closePath(); ctx.fill();
+
+        ctx.fillStyle = '#dfecc6';
+        ctx.beginPath();
+        ctx.moveTo(220, 1980); ctx.lineTo(1180, 960); ctx.lineTo(1180, 1280); ctx.lineTo(540, 1980);
+        ctx.closePath(); ctx.fill();
+        ctx.restore();
+
+        outerStroke = '#8ea86d';
+        innerStroke = 'rgba(118, 148, 84, 0.45)';
+        innerFill = 'rgba(255, 255, 255, 0.56)';
+        topSmallColor = '#5a783b';
+        topMainColor = '#354d1f';
+        bodyColor = '#2f451c';
+        refColor = '#4a6b29';
+        verColor = '#738f57';
+        dividerColor = '#8ea86d';
+      } else if (tid === 'starlight') {
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, '#fcfaf4');
+        bg.addColorStop(0.55, '#f5efe2');
+        bg.addColorStop(1, '#ede3d1');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        drawFourPointStar(ctx, 210, 250, 48, 11, '#d9b066');
+        drawFourPointStar(ctx, 875, 290, 32, 8, '#dfb973');
+        drawFourPointStar(ctx, 200, 1640, 30, 7, '#dfb973');
+        drawFourPointStar(ctx, 860, 1610, 42, 10, '#d9b066');
+        ctx.fillStyle = '#d9b066';
+        [[275, 210], [160, 305], [820, 245], [910, 1550], [165, 1580]].forEach(([sx, sy]) => {
+          ctx.beginPath(); ctx.arc(sx, sy, 4.5, 0, Math.PI * 2); ctx.fill();
+        });
+
+        outerStroke = '#c8a25e';
+        innerStroke = 'rgba(185, 148, 86, 0.48)';
+        innerFill = 'rgba(255, 254, 249, 0.78)';
+        topSmallColor = '#946e34';
+        topMainColor = '#3a2e22';
+        bodyColor = '#2c231b';
+        refColor = '#9c6e2b';
+        verColor = '#9b8b75';
+        dividerColor = '#c8a25e';
+      } else if (tid === 'bible') {
+        ctx.fillStyle = '#faf8f5';
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.fillStyle = 'rgba(160, 145, 130, 0.045)';
+        for (let y = 20; y < H; y += 14) {
+          ctx.fillRect(0, y, W, 2);
+        }
+
+        ctx.save();
+        ctx.translate(W / 2 - 150, 1690);
+        ctx.fillStyle = '#c8766e';
+        ctx.beginPath();
+        ctx.moveTo(0, 68);
+        ctx.quadraticCurveTo(75, 46, 150, 68);
+        ctx.quadraticCurveTo(225, 46, 300, 68);
+        ctx.lineTo(286, 88);
+        ctx.quadraticCurveTo(220, 70, 150, 88);
+        ctx.quadraticCurveTo(80, 70, 14, 88);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = '#ffffff';
+        ctx.strokeStyle = '#8c7563';
+        ctx.lineWidth = 3.5;
+        ctx.beginPath();
+        ctx.moveTo(14, 62);
+        ctx.quadraticCurveTo(80, 42, 150, 62);
+        ctx.lineTo(150, 16);
+        ctx.quadraticCurveTo(80, -2, 14, 20);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+
+        ctx.fillStyle = '#fbf7f1';
+        ctx.beginPath();
+        ctx.moveTo(286, 62);
+        ctx.quadraticCurveTo(220, 42, 150, 62);
+        ctx.lineTo(150, 16);
+        ctx.quadraticCurveTo(220, -2, 286, 20);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+        ctx.restore();
+
+        outerStroke = '#b59d84';
+        innerStroke = 'rgba(168, 142, 118, 0.42)';
+        innerFill = 'rgba(255, 255, 255, 0.86)';
+        topSmallColor = '#7d624c';
+        topMainColor = '#2b221c';
+        bodyColor = '#211a15';
+        refColor = '#9e473e';
+        verColor = '#8c7c6e';
+        dividerColor = '#b59d84';
+      } else if (tid === 'olive') {
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, '#566b40');
+        bg.addColorStop(0.68, '#455832');
+        bg.addColorStop(1, '#314022');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.fillStyle = 'rgba(36, 48, 24, 0.58)';
+        ctx.beginPath();
+        ctx.moveTo(0, 1660);
+        ctx.quadraticCurveTo(320, 1580, 640, 1650);
+        ctx.quadraticCurveTo(880, 1695, W, 1630);
+        ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.closePath(); ctx.fill();
+
+        ctx.fillStyle = 'rgba(54, 70, 34, 0.65)';
+        ctx.beginPath();
+        ctx.moveTo(0, 1735);
+        ctx.quadraticCurveTo(420, 1670, 820, 1745);
+        ctx.quadraticCurveTo(960, 1765, W, 1725);
+        ctx.lineTo(W, H); ctx.lineTo(0, H); ctx.closePath(); ctx.fill();
+
+        ctx.fillStyle = '#fff8d6';
+        [[180, 1680], [260, 1715], [390, 1665], [520, 1705], [680, 1675], [810, 1710], [920, 1665]].forEach(([bx, by]) => {
+          ctx.beginPath(); ctx.arc(bx, by, 4.5, 0, Math.PI * 2); ctx.fill();
+        });
+
+        outerStroke = 'rgba(255, 252, 240, 0.78)';
+        innerStroke = 'rgba(255, 252, 240, 0.44)';
+        innerFill = 'rgba(255, 255, 255, 0.14)';
+        topSmallColor = '#f4f7e8';
+        topMainColor = '#ffffff';
+        bodyColor = '#ffffff';
+        refColor = '#fff6d6';
+        verColor = 'rgba(255, 252, 240, 0.88)';
+        dividerColor = '#fff6d6';
+      } else if (tid === 'blossom') {
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, '#fffdf7');
+        bg.addColorStop(0.65, '#fdf6e0');
+        bg.addColorStop(1, '#fbeef0');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        const flowers = [
+          [170, 1670, '#f3b2bc'], [255, 1635, '#f7c6ce'], [340, 1685, '#f2a9b4'],
+          [430, 1645, '#f8d0d6'], [650, 1645, '#f8d0d6'], [740, 1685, '#f2a9b4'],
+          [825, 1635, '#f7c6ce'], [910, 1670, '#f3b2bc']
+        ];
+        flowers.forEach(([fx, fy, col]) => {
+          ctx.strokeStyle = '#96b384';
+          ctx.lineWidth = 4.5;
+          ctx.beginPath();
+          ctx.moveTo(fx, 1810);
+          ctx.lineTo(fx, fy);
+          ctx.stroke();
+
+          ctx.fillStyle = col;
+          ctx.beginPath();
+          ctx.ellipse(fx, fy, 20, 26, 0, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        outerStroke = '#e2b86b';
+        innerStroke = 'rgba(224, 152, 162, 0.5)';
+        innerFill = 'rgba(255, 255, 255, 0.78)';
+        topSmallColor = '#b86875';
+        topMainColor = '#364559';
+        bodyColor = '#2e3c4f';
+        refColor = '#c45d6d';
+        verColor = '#9c8a8e';
+        dividerColor = '#e2b86b';
+      } else {
+        const bg = ctx.createRadialGradient(W * 0.25, H * 0.16, 40, W * 0.5, H * 0.5, H * 0.82);
+        bg.addColorStop(0, '#fff9f2');
+        bg.addColorStop(0.5, '#fdf4ea');
+        bg.addColorStop(1, '#f7e8dc');
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.fillStyle = 'rgba(201, 157, 102, 0.06)';
+        for (let y = 30; y < H; y += 54) {
+          for (let x = 30; x < W; x += 54) {
+            ctx.beginPath(); ctx.arc(x, y, 2, 0, Math.PI * 2); ctx.fill();
+          }
+        }
+
+        ctx.save();
+        ctx.globalAlpha = 0.42;
+        ctx.strokeStyle = '#b9967e';
+        ctx.lineCap = 'round';
+        ctx.lineWidth = 7;
+        ctx.beginPath(); ctx.moveTo(40, 150); ctx.bezierCurveTo(180, 185, 290, 260, 420, 340); ctx.stroke();
+        ctx.lineWidth = 4.5;
+        ctx.beginPath(); ctx.moveTo(210, 215); ctx.bezierCurveTo(280, 175, 360, 165, 455, 178); ctx.stroke();
+        drawPlumBlossom(ctx, 212, 214, 22, '#f2b8b5');
+        drawPlumBlossom(ctx, 378, 174, 18, '#f6cbc7');
+        drawPlumBlossom(ctx, 345, 296, 24, '#f3beb9');
+        drawPlumBlossom(ctx, 130, 172, 16, '#f8d5d0');
+        ctx.restore();
+
+        ctx.save();
+        ctx.translate(W, H);
+        ctx.rotate(Math.PI);
+        ctx.globalAlpha = 0.36;
+        ctx.strokeStyle = '#b9967e';
+        ctx.lineCap = 'round';
+        ctx.lineWidth = 7;
+        ctx.beginPath(); ctx.moveTo(40, 150); ctx.bezierCurveTo(180, 185, 290, 260, 410, 330); ctx.stroke();
+        ctx.lineWidth = 4.5;
+        ctx.beginPath(); ctx.moveTo(210, 215); ctx.bezierCurveTo(280, 175, 355, 168, 440, 180); ctx.stroke();
+        drawPlumBlossom(ctx, 212, 214, 22, '#f2b8b5');
+        drawPlumBlossom(ctx, 372, 176, 18, '#f6cbc7');
+        drawPlumBlossom(ctx, 340, 292, 23, '#f3beb9');
+        ctx.restore();
+      }
+
+      roundRectPath(76, 110, W - 152, H - 220, 46);
+      ctx.fillStyle = innerFill;
+      ctx.fill();
+
+      roundRectPath(64, 98, W - 128, H - 196, 52);
+      ctx.strokeStyle = outerStroke;
+      ctx.lineWidth = 5;
+      ctx.stroke();
+
+      roundRectPath(86, 120, W - 172, H - 240, 38);
+      ctx.strokeStyle = innerStroke;
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      const cs = 32;
+      const ox = 114, oy = 148, ox2 = W - 114, oy2 = H - 148;
+      ctx.strokeStyle = outerStroke;
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.moveTo(ox, oy + cs); ctx.lineTo(ox, oy); ctx.lineTo(ox + cs, oy);
+      ctx.moveTo(ox2 - cs, oy); ctx.lineTo(ox2, oy); ctx.lineTo(ox2, oy + cs);
+      ctx.moveTo(ox, oy2 - cs); ctx.lineTo(ox, oy2); ctx.lineTo(ox + cs, oy2);
+      ctx.moveTo(ox2 - cs, oy2); ctx.lineTo(ox2, oy2); ctx.lineTo(ox2, oy2 - cs);
+      ctx.stroke();
+
+      const fontFam = `'GmarketSansBold', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+
+      ctx.fillStyle = topSmallColor;
+      ctx.font = `700 42px ${fontFam}`;
+      ctx.fillText('2027년', W / 2, 285);
+
+      ctx.fillStyle = topMainColor;
+      ctx.font = `700 54px ${fontFam}`;
+      ctx.fillText('하나님이 내게 주신 말씀', W / 2, 360);
+
+      const divY = 438;
+      ctx.strokeStyle = dividerColor;
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 200, divY); ctx.lineTo(W / 2 - 24, divY);
+      ctx.moveTo(W / 2 + 24, divY); ctx.lineTo(W / 2 + 200, divY);
+      ctx.stroke();
+
+      ctx.save();
+      ctx.translate(W / 2, divY);
+      ctx.rotate(Math.PI / 4);
+      ctx.fillStyle = dividerColor;
+      ctx.fillRect(-7, -7, 14, 14);
+      ctx.restore();
+
+      const quoted = `"${verse.text}"`;
+      const maxTextWidth = W - 260;
+      const maxBoxHeight = 900;
+
+      let fontSize = 62;
+      if (verse.text.length > 105) fontSize = 44;
+      else if (verse.text.length > 72) fontSize = 50;
+      else if (verse.text.length > 42) fontSize = 56;
+
+      let lines = [];
+      let lineHeight = fontSize * 1.64;
+      while (fontSize >= 34) {
+        ctx.font = `700 ${fontSize}px ${fontFam}`;
+        lines = wrapKoreanLines(ctx, quoted, maxTextWidth);
+        lineHeight = fontSize * 1.64;
+        if (lines.length * lineHeight <= maxBoxHeight) break;
+        fontSize -= 2;
+      }
+
+      const centerY = 975;
+      const startY = centerY - ((lines.length - 1) * lineHeight) / 2;
+      ctx.fillStyle = bodyColor;
+      ctx.font = `700 ${fontSize}px ${fontFam}`;
+      lines.forEach((line, i) => {
+        ctx.fillText(line, W / 2, startY + i * lineHeight);
+      });
+
+      const footDivY = 1515;
+      ctx.strokeStyle = dividerColor;
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 140, footDivY); ctx.lineTo(W / 2 + 140, footDivY);
+      ctx.stroke();
+
+      ctx.fillStyle = refColor;
+      ctx.font = `700 46px ${fontFam}`;
+      ctx.fillText(verse.ref, W / 2, 1595);
+
+      ctx.fillStyle = verColor;
+      ctx.font = `700 25px ${fontFam}`;
+      ctx.fillText('성경전서 개역개정판 · 대한성서공회', W / 2, 1658);
+
+      return canvas.toDataURL('image/png');
+    }
+
+    // =========================================================================
+    // 5. 스마트 QR 페이로드 (웹 호스팅 시 짧은 모바일 URL / 오프라인 시 텍스트 폴백)
+    // =========================================================================
+    // 공개 배포 시 외부인의 임의 문구 주입(도메인 사칭·DoS)을 차단하기 위해 기본 false 유지
+    const ALLOW_CUSTOM_URL_TEXT = false;
+    const MAX_URL_REF_LEN = 30;
+    const MAX_URL_TEXT_LEN = 220;
+
+    function cleanUrlParam(str, maxLen) {
+      return String(str || '')
+        .replace(/[\u0000-\u001F\u007F]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .slice(0, maxLen);
+    }
+
+    function normalizeValidHttpsUrl(raw) {
+      const trimmed = String(raw || '').trim();
+      if (!trimmed) return '';
+      try {
+        const u = new URL(trimmed);
+        const isLocal = u.hostname === 'localhost' || u.hostname === '127.0.0.1';
+        if (u.protocol !== 'https:' && !(isLocal && u.protocol === 'http:')) return null;
+        return u.origin + u.pathname;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function getActiveQrBaseUrl() {
+      const normalized = normalizeValidHttpsUrl(state.qrBaseUrl);
+      if (normalized) return normalized;
+      const locUrl = normalizeValidHttpsUrl(window.location.href);
+      if (locUrl) return locUrl;
+      return '';
+    }
+
+    function getSafeVerse(num) {
+      const raw = state.verses[num - 1] || {};
+      const fallback = DEFAULT_VERSES_POOL[num - 1] || { ref: '시편 23편 1절', text: '여호와는 나의 목자시니 내게 부족함이 없으리로다' };
+      const ref = (raw.ref || '').trim() || fallback.ref;
+      const text = (raw.text || '').trim() || fallback.text;
+      return { category: normalizeCategory(raw.category), ref, text };
+    }
+
+    function utf8ByteLength(str) {
+      if (typeof TextEncoder !== 'undefined') return new TextEncoder().encode(str).length;
+      return unescape(encodeURIComponent(str)).length;
+    }
+
+    function buildQrPayload(num, verse) {
+      const baseUrl = getActiveQrBaseUrl();
+      if (baseUrl) {
+        if (!ALLOW_CUSTOM_URL_TEXT) {
+          return { mode: 'url', payload: `${baseUrl}?m=1&n=${num}` };
+        }
+        const initVerse = (Array.isArray(window.__INITIAL_VERSES__) && window.__INITIAL_VERSES__[num - 1])
+          ? window.__INITIAL_VERSES__[num - 1]
+          : null;
+        const isUnchanged = initVerse && initVerse.ref === verse.ref && initVerse.text === verse.text;
+        if (isUnchanged) {
+          return { mode: 'url', payload: `${baseUrl}?m=1&n=${num}` };
+        }
+        const customUrl = `${baseUrl}?m=1&r=${encodeURIComponent(cleanUrlParam(verse.ref, MAX_URL_REF_LEN))}&t=${encodeURIComponent(cleanUrlParam(verse.text, MAX_URL_TEXT_LEN))}`;
+        if (utf8ByteLength(customUrl) <= 620) {
+          return { mode: 'url', payload: customUrl };
+        }
+        return { mode: 'url', payload: `${baseUrl}?m=1&n=${num}` };
+      }
+      // 오프라인 텍스트 모드: QR Version 20-M 최대 용량(666바이트) 초과 시 안전하게 축약
+      let bodyText = verse.text;
+      let payload = `2027년 하나님이 내게 주신 말씀\n\n"${bodyText}"\n- ${verse.ref} (개역개정)`;
+      while (utf8ByteLength(payload) > 650 && bodyText.length > 20) {
+        bodyText = bodyText.slice(0, -10);
+        payload = `2027년 하나님이 내게 주신 말씀\n\n"${bodyText}..."\n- ${verse.ref} (개역개정)`;
+      }
+      return { mode: 'text', payload };
+    }
+
+    function drawQrSafely(canvas, payload, targetDim) {
+      const ctx = canvas.getContext('2d');
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      try {
+        QRGen.renderToCanvas(canvas, payload, '#2f211a', '#ffffff', targetDim);
+        return true;
+      } catch (e) {
+        console.warn('QR 생성 오류:', e);
+        canvas.width = targetDim;
+        canvas.height = targetDim;
+        ctx.fillStyle = '#fff8f6';
+        ctx.fillRect(0, 0, targetDim, targetDim);
+        ctx.fillStyle = '#b84b42';
+        ctx.font = `700 ${Math.max(13, Math.round(targetDim * 0.055))}px sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('QR 용량 초과', targetDim / 2, targetDim / 2 - 12);
+        ctx.fillText('웹 호스팅 권장', targetDim / 2, targetDim / 2 + 14);
+        return false;
+      }
+    }
+
+    // =========================================================================
+    // 6. 한국적 5음계(펜타토닉) Web Audio API 사운드
+    // =========================================================================
+    let audioCtx = null;
+
+    function ensureAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playChime() {
+      if (!state.soundOn) return;
+      const ctx = ensureAudioCtx();
+      if (!ctx) return;
+
+      const now = ctx.currentTime;
+      const notes = [523.25, 659.25, 783.99, 880.00, 1046.50];
+
+      notes.forEach((freq, idx) => {
+        const osc = ctx.createOscillator();
+        const harmonic = ctx.createOscillator();
+        const gain = ctx.createGain();
+        const hGain = ctx.createGain();
+
+        const start = now + idx * 0.085;
+        const duration = 2.1;
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, start);
+
+        harmonic.type = 'triangle';
+        harmonic.frequency.setValueAtTime(freq * 2, start);
+
+        gain.gain.setValueAtTime(0.0001, start);
+        gain.gain.exponentialRampToValueAtTime(0.075 / (1 + idx * 0.14), start + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+
+        hGain.gain.setValueAtTime(0.0001, start);
+        hGain.gain.exponentialRampToValueAtTime(0.018 / (1 + idx * 0.18), start + 0.02);
+        hGain.gain.exponentialRampToValueAtTime(0.0001, start + duration * 0.65);
+
+        osc.connect(gain);
+        harmonic.connect(hGain);
+        gain.connect(ctx.destination);
+        hGain.connect(ctx.destination);
+
+        osc.start(start);
+        harmonic.start(start);
+        osc.stop(start + duration + 0.05);
+        harmonic.stop(start + duration + 0.05);
+      });
+    }
+
+    function playSoftTick() {
+      if (!state.soundOn) return;
+      const ctx = ensureAudioCtx();
+      if (!ctx) return;
+
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(660, now);
+      osc.frequency.exponentialRampToValueAtTime(440, now + 0.09);
+
+      gain.gain.setValueAtTime(0.04, now);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.1);
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.11);
+    }
+
+    function playRouletteTick(step, totalSteps) {
+      if (!state.soundOn) return;
+      const ctx = ensureAudioCtx();
+      if (!ctx) return;
+
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      const pitch = 520 + (step / Math.max(1, totalSteps)) * 360;
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(pitch, now);
+
+      gain.gain.setValueAtTime(0.045, now);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.065);
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.07);
+    }
+
+    // =========================================================================
+    // 7. DOM 요소 및 메인 번호판 렌더링
+    // =========================================================================
+    const numberGrid = document.getElementById('numberGrid');
+    const statusPill = document.getElementById('statusPill');
+    const animToggleBtn = document.getElementById('animToggleBtn');
+    const soundToggleBtn = document.getElementById('soundToggleBtn');
+    const fullscreenBtn = document.getElementById('fullscreenBtn');
+    const resetBtn = document.getElementById('resetBtn');
+
+    const countOptBtns = document.querySelectorAll('.count-opt-btn');
+    const openQrSettingsBtn = document.getElementById('openQrSettingsBtn');
+    const openManagerBtn = document.getElementById('openManagerBtn');
+    const randomPickBtn = document.getElementById('randomPickBtn');
+
+    const verseModal = document.getElementById('verseModal');
+    const cardFlipper = document.getElementById('cardFlipper');
+    const cardBackNum = document.getElementById('cardBackNum');
+    const modalVerseText = document.getElementById('modalVerseText');
+    const modalVerseRef = document.getElementById('modalVerseRef');
+    const modalQrBox = document.getElementById('modalQrBox');
+    const modalQrCanvas = document.getElementById('modalQrCanvas');
+    const modalQrCaption = document.getElementById('modalQrCaption');
+    const previewPhoneCardBtn = document.getElementById('previewPhoneCardBtn');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const undoCurrentBtn = document.getElementById('undoCurrentBtn');
+
+    // QR 1/3 확대 오버레이 요소
+    const qrZoomOverlay = document.getElementById('qrZoomOverlay');
+    const zoomQrRef = document.getElementById('zoomQrRef');
+    const closeQrZoomBtn = document.getElementById('closeQrZoomBtn');
+    const qrZoomCanvasWrap = document.getElementById('qrZoomCanvasWrap');
+    const zoomQrCanvas = document.getElementById('zoomQrCanvas');
+
+    // 휴대폰 카드 저장 화면 요소
+    const phoneCardScreen = document.getElementById('phoneCardScreen');
+    const phoneTopBar = document.getElementById('phoneTopBar');
+    const closePhoneCardBtn = document.getElementById('closePhoneCardBtn');
+    const phoneImgLoading = document.getElementById('phoneImgLoading');
+    const phoneCardImg = document.getElementById('phoneCardImg');
+    const phoneThemeGrid = document.getElementById('phoneThemeGrid');
+    const downloadPhoneImgBtn = document.getElementById('downloadPhoneImgBtn');
+    const sharePhoneImgBtn = document.getElementById('sharePhoneImgBtn');
+    const copyVerseTextBtn = document.getElementById('copyVerseTextBtn');
+
+    // QR 설정 모달 요소
+    const qrSettingsModal = document.getElementById('qrSettingsModal');
+    const closeQrSettingsBtn = document.getElementById('closeQrSettingsBtn');
+    const qrStatusBox = document.getElementById('qrStatusBox');
+    const qrBaseUrlInput = document.getElementById('qrBaseUrlInput');
+    const clearQrUrlBtn = document.getElementById('clearQrUrlBtn');
+    const saveQrUrlBtn = document.getElementById('saveQrUrlBtn');
+
+    const confirmDialog = document.getElementById('confirmDialog');
+    const dialogTitle = document.getElementById('dialogTitle');
+    const dialogMsg = document.getElementById('dialogMsg');
+    const dialogCancelBtn = document.getElementById('dialogCancelBtn');
+    const dialogConfirmBtn = document.getElementById('dialogConfirmBtn');
+    const toastEl = document.getElementById('toast');
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+    }
+
+    let pendingConfirmAction = null;
+    function openConfirm(title, message, onConfirm) {
+      dialogTitle.textContent = title;
+      dialogMsg.textContent = message;
+      pendingConfirmAction = onConfirm;
+      confirmDialog.classList.add('open');
+    }
+
+    function closeConfirm() {
+      confirmDialog.classList.remove('open');
+      pendingConfirmAction = null;
+    }
+
+    dialogCancelBtn.addEventListener('click', closeConfirm);
+    dialogConfirmBtn.addEventListener('click', () => {
+      const fn = pendingConfirmAction;
+      closeConfirm();
+      if (fn) fn();
+    });
+    confirmDialog.addEventListener('click', (e) => {
+      if (e.target === confirmDialog) closeConfirm();
+    });
+
+    // 새로고침·탭 종료 직전 디바운스 미저장 데이터 강제 저장
+    window.addEventListener('beforeunload', () => {
+      if (saveDebounceTimer) saveState();
+    });
+
+    // 브라우저/안드로이드 뒤로가기 버튼으로 열린 모달 자연스럽게 닫기
+    let hasModalHistoryEntry = false;
+    let closingFromPopstate = false;
+
+    function hasAnyOpenOverlay() {
+      return isModalOpen ||
+        qrZoomOverlay.classList.contains('open') ||
+        (!isStandaloneMobileMode && phoneCardScreen.classList.contains('open')) ||
+        qrSettingsModal.classList.contains('open') ||
+        verseManagerModal.classList.contains('open') ||
+        versePickerModal.classList.contains('open') ||
+        confirmDialog.classList.contains('open');
+    }
+
+    function ensureModalHistory() {
+      if (isStandaloneMobileMode || hasModalHistoryEntry) return;
+      try {
+        history.pushState({ modalOpen: true }, '');
+        hasModalHistoryEntry = true;
+      } catch (e) {}
+    }
+
+    function syncModalHistoryOnClose() {
+      if (isStandaloneMobileMode || closingFromPopstate) return;
+      if (!hasAnyOpenOverlay() && hasModalHistoryEntry) {
+        hasModalHistoryEntry = false;
+        try { history.back(); } catch (e) {}
+      }
+    }
+
+    window.addEventListener('popstate', () => {
+      if (isStandaloneMobileMode || !hasAnyOpenOverlay()) {
+        hasModalHistoryEntry = false;
+        return;
+      }
+      closingFromPopstate = true;
+      hasModalHistoryEntry = false;
+      if (confirmDialog.classList.contains('open')) closeConfirm();
+      else if (qrSettingsModal.classList.contains('open')) closeQrSettingsModal();
+      else if (phoneCardScreen.classList.contains('open')) closePhoneCardView();
+      else if (qrZoomOverlay.classList.contains('open')) closeQrZoomOverlay();
+      else if (versePickerModal.classList.contains('open')) closePickerModal();
+      else if (verseManagerModal.classList.contains('open')) closeManagerModal();
+      else if (isModalOpen) closeVerseModal();
+      closingFromPopstate = false;
+      // 상위 모달이 아직 열려 있다면 다음 뒤로가기도 가로챌 수 있도록 히스토리 유지
+      if (hasAnyOpenOverlay()) ensureModalHistory();
+    });
+
+    function getVisiblePickedCount() {
+      return state.picked.filter(n => n <= state.totalCount).length;
+    }
+
+    function updateControlUI() {
+      statusPill.textContent = `${getVisiblePickedCount()} / ${state.totalCount}`;
+      animToggleBtn.textContent = state.animMode === 'glow' ? '✨ 빛 번짐' : '🃏 카드 뒤집기';
+      soundToggleBtn.textContent = state.soundOn ? '🔊 소리 켜짐' : '🔇 무음';
+      verseModal.classList.toggle('anim-glow', state.animMode === 'glow');
+      verseModal.classList.toggle('anim-flip', state.animMode === 'flip');
+
+      countOptBtns.forEach(btn => {
+        const c = Number(btn.dataset.count);
+        btn.classList.toggle('active', c === state.totalCount);
+      });
+      openManagerBtn.textContent = `📖 말씀 목록 · 수정 (1~${state.totalCount})`;
+    }
+
+    function renderGrid() {
+      numberGrid.innerHTML = '';
+      numberGrid.classList.remove('grid-50', 'grid-100', 'grid-200');
+      numberGrid.classList.add(`grid-${state.totalCount}`);
+
+      const pickedSet = new Set(state.picked);
+
+      for (let num = 1; num <= state.totalCount; num++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'num-cell' + (pickedSet.has(num) ? ' picked' : '');
+        btn.dataset.num = num;
+        btn.textContent = num;
+        btn.setAttribute('aria-label', `${num}번 말씀${pickedSet.has(num) ? ' (선택 완료)' : ''}`);
+
+        btn.addEventListener('click', () => handleNumberClick(num, btn));
+
+        btn.addEventListener('contextmenu', (e) => {
+          e.preventDefault();
+          if (state.picked.includes(num)) {
+            openConfirm(
+              `${num}번 선택 취소`,
+              `${num}번 말씀을 다시 뽑을 수 있도록 복구하시겠습니까?`,
+              () => {
+                state.picked = state.picked.filter(n => n !== num);
+                saveState();
+                updateControlUI();
+                renderGrid();
+                playSoftTick();
+                showToast(`${num}번이 다시 선택 가능하도록 복구되었습니다.`);
+              }
+            );
+          }
+        });
+
+        numberGrid.appendChild(btn);
+      }
+    }
+
+    countOptBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (isRandomizing) return;
+        const nextCount = Number(btn.dataset.count);
+        if (nextCount === state.totalCount) return;
+        state.totalCount = nextCount;
+        saveState();
+        updateControlUI();
+        renderGrid();
+        playSoftTick();
+        showToast(`말씀 번호판이 1~${nextCount}번으로 변경되었습니다.`);
+      });
+    });
+
+    function handleNumberClick(num, btnEl) {
+      if (isModalOpen || isRandomizing) return;
+
+      if (state.picked.includes(num)) {
+        btnEl.classList.remove('shake');
+        void btnEl.offsetWidth;
+        btnEl.classList.add('shake');
+        showToast(`${num}번은 이미 뽑힌 말씀입니다. (우클릭으로 복구 가능)`);
+        return;
+      }
+
+      state.picked.push(num);
+      saveState();
+      updateControlUI();
+      btnEl.classList.add('picked');
+      btnEl.setAttribute('aria-label', `${num}번 말씀 (선택 완료)`);
+
+      openVerseModal(num);
+    }
+
+    function runRandomPick() {
+      if (isModalOpen || isRandomizing) return;
+      if (verseManagerModal.classList.contains('open') ||
+          versePickerModal.classList.contains('open') ||
+          qrSettingsModal.classList.contains('open') ||
+          qrZoomOverlay.classList.contains('open') ||
+          phoneCardScreen.classList.contains('open') ||
+          confirmDialog.classList.contains('open')) return;
+
+      const pickedSet = new Set(state.picked);
+      const available = [];
+      for (let num = 1; num <= state.totalCount; num++) {
+        if (!pickedSet.has(num)) available.push(num);
+      }
+
+      if (available.length === 0) {
+        showToast('모든 말씀이 이미 뽑혔습니다! (우측 상단 초기화로 다시 시작할 수 있어요)');
+        return;
+      }
+
+      const targetNum = available[Math.floor(Math.random() * available.length)];
+      const cellsMap = new Map();
+      numberGrid.querySelectorAll('.num-cell').forEach(el => {
+        cellsMap.set(Number(el.dataset.num), el);
+      });
+
+      isRandomizing = true;
+      randomPickBtn.disabled = true;
+      randomPickBtn.textContent = '🎲 뽑는 중...';
+
+      const totalSteps = available.length === 1 ? 1 : Math.min(14, Math.max(8, available.length));
+      let step = 0;
+      let prevEl = null;
+
+      function nextStep() {
+        if (prevEl) prevEl.classList.remove('roulette-active');
+
+        if (step < totalSteps) {
+          let candidateNum = available[Math.floor(Math.random() * available.length)];
+          if (available.length > 1 && prevEl && Number(prevEl.dataset.num) === candidateNum) {
+            candidateNum = available[(available.indexOf(candidateNum) + 1) % available.length];
+          }
+          const el = cellsMap.get(candidateNum);
+          if (el) {
+            el.classList.add('roulette-active');
+            prevEl = el;
+          }
+          playRouletteTick(step, totalSteps);
+          step++;
+          const delay = 45 + Math.floor((step / totalSteps) * (step / totalSteps) * 115);
+          setTimeout(nextStep, delay);
+        } else {
+          const winnerEl = cellsMap.get(targetNum);
+          if (winnerEl) {
+            winnerEl.classList.add('roulette-winner');
+            winnerEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+          playRouletteTick(totalSteps, totalSteps);
+
+          setTimeout(() => {
+            if (winnerEl) winnerEl.classList.remove('roulette-winner');
+            isRandomizing = false;
+            randomPickBtn.disabled = false;
+            randomPickBtn.textContent = '🎲 랜덤 번호 뽑기';
+
+            state.picked.push(targetNum);
+            saveState();
+            updateControlUI();
+            if (winnerEl) {
+              winnerEl.classList.add('picked');
+              winnerEl.setAttribute('aria-label', `${targetNum}번 말씀 (선택 완료)`);
+            }
+            openVerseModal(targetNum);
+          }, 360);
+        }
+      }
+
+      nextStep();
+    }
+
+    randomPickBtn.addEventListener('click', runRandomPick);
+
+    function renderModalQr(num, verse) {
+      const qrInfo = buildQrPayload(num, verse);
+      const ok = drawQrSafely(modalQrCanvas, qrInfo.payload, 260);
+      modalQrCaption.textContent = ok ? '🔍 클릭하여 QR 확대' : '⚠️ QR 생성 불가';
+    }
+
+    function openVerseModal(num) {
+      const verse = getSafeVerse(num);
+      lastFocusedBeforeModal = document.activeElement;
+
+      currentOpenNum = num;
+      isModalOpen = true;
+
+      cardBackNum.textContent = num;
+      modalVerseText.textContent = `"${verse.text}"`;
+      modalVerseRef.textContent = verse.ref;
+
+      modalVerseText.classList.remove('len-short', 'len-med', 'len-long', 'len-xlong');
+      const len = verse.text.length;
+      if (len <= 38) {
+        modalVerseText.classList.add('len-short');
+      } else if (len <= 70) {
+        modalVerseText.classList.add('len-med');
+      } else if (len <= 115) {
+        modalVerseText.classList.add('len-long');
+      } else {
+        modalVerseText.classList.add('len-xlong');
+      }
+
+      renderModalQr(num, verse);
+
+      clearTimeout(flipTimer);
+      cardFlipper.classList.remove('flipped');
+      verseModal.setAttribute('aria-hidden', 'false');
+      verseModal.classList.add('active');
+      ensureModalHistory();
+      setTimeout(() => { try { closeModalBtn.focus(); } catch (e) {} }, 60);
+
+      if (state.animMode === 'flip') {
+        playSoftTick();
+        flipTimer = setTimeout(() => {
+          cardFlipper.classList.add('flipped');
+          playChime();
+        }, 220);
+      } else {
+        playChime();
+      }
+    }
+
+    function closeVerseModal() {
+      if (!isModalOpen) return;
+      closeQrZoomOverlay();
+      clearTimeout(flipTimer);
+      verseModal.classList.remove('active');
+      verseModal.setAttribute('aria-hidden', 'true');
+      cardFlipper.classList.remove('flipped');
+      isModalOpen = false;
+      currentOpenNum = null;
+      if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === 'function') {
+        try { lastFocusedBeforeModal.focus(); } catch (e) {}
+      }
+      lastFocusedBeforeModal = null;
+      syncModalHistoryOnClose();
+    }
+
+    verseModal.addEventListener('click', (e) => {
+      if (e.target === verseModal || e.target === document.getElementById('cardScene')) {
+        closeVerseModal();
+      }
+    });
+
+    closeModalBtn.addEventListener('click', closeVerseModal);
+
+    undoCurrentBtn.addEventListener('click', () => {
+      if (currentOpenNum === null) return;
+      const targetNum = currentOpenNum;
+      state.picked = state.picked.filter(n => n !== targetNum);
+      saveState();
+      updateControlUI();
+      renderGrid();
+      closeVerseModal();
+      playSoftTick();
+      showToast(`${targetNum}번 선택이 취소되었습니다.`);
+    });
+
+    // =========================================================================
+    // 8. QR 1차 클릭 → 화면 1/3 크기로 확대 / 확대 상태에서 QR 클릭 → 저장 화면 이동
+    // =========================================================================
+    function openQrZoomOverlay() {
+      if (currentOpenNum === null) return;
+      const verse = getSafeVerse(currentOpenNum);
+      lastFocusedBeforeSubModal = document.activeElement;
+
+      const qrInfo = buildQrPayload(currentOpenNum, verse);
+      zoomQrRef.textContent = verse.ref;
+      drawQrSafely(zoomQrCanvas, qrInfo.payload, 520);
+
+      qrZoomOverlay.classList.add('open');
+      qrZoomOverlay.setAttribute('aria-hidden', 'false');
+      ensureModalHistory();
+      setTimeout(() => { try { closeQrZoomBtn.focus(); } catch (e) {} }, 40);
+      playSoftTick();
+    }
+
+    function closeQrZoomOverlay() {
+      const wasOpen = qrZoomOverlay.classList.contains('open');
+      qrZoomOverlay.classList.remove('open');
+      qrZoomOverlay.setAttribute('aria-hidden', 'true');
+      if (wasOpen && lastFocusedBeforeSubModal && typeof lastFocusedBeforeSubModal.focus === 'function') {
+        try { lastFocusedBeforeSubModal.focus(); } catch (e) {}
+      }
+      lastFocusedBeforeSubModal = null;
+      syncModalHistoryOnClose();
+    }
+
+    // 1차 클릭: QR 확대
+    modalQrBox.addEventListener('click', (e) => {
+      e.stopPropagation();
+      openQrZoomOverlay();
+    });
+
+    // 확대 상태에서 QR 클릭: 원래대로 저장 화면으로 이동
+    qrZoomCanvasWrap.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (currentOpenNum === null) return;
+      const verse = getSafeVerse(currentOpenNum);
+      closeQrZoomOverlay();
+      openPhoneCardView(verse, false);
+    });
+
+    closeQrZoomBtn.addEventListener('click', closeQrZoomOverlay);
+    qrZoomOverlay.addEventListener('click', (e) => {
+      if (e.target === qrZoomOverlay) closeQrZoomOverlay();
+    });
+
+    // =========================================================================
+    // 9. 휴대폰 전용 말씀 카드 저장 화면 (+ 사용자가 6종 디자인 직접 선택)
+    // =========================================================================
+    let activePhoneVerse = null;
+    let activePhoneTheme = 'hanji';
+    let activePhoneDataUrl = '';
+    let isStandaloneMobileMode = false;
+    let phoneRenderSeq = 0;
+
+    function isIOSDevice() {
+      return /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    }
+
+    function isInAppBrowser() {
+      return /KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line|DaumApps/i.test(navigator.userAgent || '');
+    }
+
+    async function updatePhoneCardImage(verse, themeId, toastLabel = null) {
+      const seq = ++phoneRenderSeq;
+      if (!activePhoneDataUrl) {
+        phoneImgLoading.classList.remove('hidden');
+      } else {
+        phoneCardImg.style.opacity = '0.52';
+      }
+      const dataUrl = await generatePhoneCardDataUrl(verse, themeId);
+      // 연타 시 최신 디자인 선택 결과만 반영하여 경쟁 상태 방지
+      if (seq !== phoneRenderSeq) return;
+      activePhoneDataUrl = dataUrl;
+      phoneCardImg.src = dataUrl;
+      phoneCardImg.style.opacity = '1';
+      phoneImgLoading.classList.add('hidden');
+      if (toastLabel) showToast(`「${toastLabel}」 디자인으로 변경되었습니다.`);
+    }
+
+    function renderPhoneThemeButtons() {
+      phoneThemeGrid.innerHTML = '';
+      CARD_THEMES.forEach(t => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'phone-theme-btn' + (t.id === activePhoneTheme ? ' selected' : '');
+
+        const swatch = document.createElement('div');
+        swatch.className = 'phone-theme-swatch';
+        swatch.innerHTML = t.thumbSvg;
+
+        const name = document.createElement('div');
+        name.className = 'phone-theme-name';
+        name.textContent = t.name;
+
+        btn.appendChild(swatch);
+        btn.appendChild(name);
+
+        btn.addEventListener('click', () => {
+          if (activePhoneTheme === t.id || !activePhoneVerse) return;
+          activePhoneTheme = t.id;
+          renderPhoneThemeButtons();
+          updatePhoneCardImage(activePhoneVerse, activePhoneTheme, t.name);
+        });
+
+        phoneThemeGrid.appendChild(btn);
+      });
+    }
+
+    async function openPhoneCardView(verse, standalone = false) {
+      activePhoneVerse = verse;
+      activePhoneTheme = 'hanji';
+      activePhoneDataUrl = '';
+      phoneCardImg.removeAttribute('src');
+      phoneImgLoading.classList.remove('hidden');
+      isStandaloneMobileMode = standalone;
+      phoneTopBar.style.display = standalone ? 'none' : 'flex';
+      renderPhoneThemeButtons();
+
+      phoneCardScreen.classList.add('open');
+      phoneCardScreen.setAttribute('aria-hidden', 'false');
+      if (!standalone) {
+        ensureModalHistory();
+        setTimeout(() => { try { closePhoneCardBtn.focus(); } catch (e) {} }, 40);
+      }
+
+      await updatePhoneCardImage(verse, activePhoneTheme);
+    }
+
+    function closePhoneCardView() {
+      if (isStandaloneMobileMode) return;
+      phoneCardScreen.classList.remove('open');
+      phoneCardScreen.setAttribute('aria-hidden', 'true');
+      syncModalHistoryOnClose();
+    }
+
+    previewPhoneCardBtn.addEventListener('click', () => {
+      if (currentOpenNum === null) return;
+      openPhoneCardView(getSafeVerse(currentOpenNum), false);
+    });
+
+    closePhoneCardBtn.addEventListener('click', closePhoneCardView);
+    phoneCardScreen.addEventListener('click', (e) => {
+      if (!isStandaloneMobileMode && e.target === phoneCardScreen) closePhoneCardView();
+    });
+
+    function dataUrlToBlob(dataUrl) {
+      const parts = dataUrl.split(',');
+      const mime = parts[0].match(/:(.*?);/)[1];
+      const bin = atob(parts[1]);
+      const arr = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      return new Blob([arr], { type: mime });
+    }
+
+    async function tryNativeShareImage() {
+      if (!activePhoneDataUrl || !activePhoneVerse) return 'unavailable';
+      try {
+        const blob = dataUrlToBlob(activePhoneDataUrl);
+        const safeRef = activePhoneVerse.ref.replace(/[^\w가-힣\- ]/g, '').replace(/\s+/g, '_');
+        const file = new File([blob], `2027_새해말씀_${safeRef}.png`, { type: 'image/png' });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({
+            files: [file],
+            title: '2027년 하나님이 내게 주신 말씀',
+            text: `"${activePhoneVerse.text}" - ${activePhoneVerse.ref} (개역개정)`
+          });
+          return 'shared';
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') return 'aborted';
+      }
+      return 'unavailable';
+    }
+
+    function triggerDirectDownload() {
+      const blob = dataUrlToBlob(activePhoneDataUrl);
+      const blobUrl = URL.createObjectURL(blob);
+      const safeRef = activePhoneVerse.ref.replace(/[^\w가-힣\- ]/g, '').replace(/\s+/g, '_');
+      const a = document.createElement('a');
+      a.href = blobUrl;
+      a.download = `2027_새해말씀_${safeRef}.png`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 3000);
+    }
+
+    downloadPhoneImgBtn.addEventListener('click', async () => {
+      if (!activePhoneDataUrl || !activePhoneVerse) return;
+      // 아이폰 및 카카오톡·네이버 등 인앱 브라우저는 data/blob 다운로드가 제한되므로 네이티브 공유 시트 우선 호출 후 정확 안내
+      if (isIOSDevice() || isInAppBrowser()) {
+        const res = await tryNativeShareImage();
+        if (res === 'shared' || res === 'aborted') return;
+        showToast("위 말씀 이미지를 꾹 눌러 '이미지 저장'하거나, 메뉴에서 '다른 브라우저로 열기'를 이용해 주세요!");
+        return;
+      }
+      triggerDirectDownload();
+      showToast('말씀 카드 이미지를 저장했습니다! 갤러리(다운로드 폴더)를 확인해 주세요.');
+    });
+
+    sharePhoneImgBtn.addEventListener('click', async () => {
+      if (!activePhoneDataUrl || !activePhoneVerse) return;
+      const res = await tryNativeShareImage();
+      if (res === 'shared' || res === 'aborted') return;
+      if (isIOSDevice() || isInAppBrowser()) {
+        showToast("이 브라우저에서는 공유 기능을 지원하지 않습니다. 위 이미지를 꾹 눌러 저장해 주세요!");
+        return;
+      }
+      triggerDirectDownload();
+      showToast('말씀 카드 이미지를 저장했습니다!');
+    });
+
+    copyVerseTextBtn.addEventListener('click', async () => {
+      if (!activePhoneVerse) return;
+      const txt = `2027년 하나님이 내게 주신 말씀\n\n"${activePhoneVerse.text}"\n- ${activePhoneVerse.ref} (성경전서 개역개정판 · 대한성서공회)`;
+      try {
+        await navigator.clipboard.writeText(txt);
+        showToast('말씀 글자가 클립보드에 복사되었습니다!');
+      } catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        ta.readOnly = true;
+        ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px;pointer-events:none;';
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, txt.length);
+        document.execCommand('copy');
+        ta.remove();
+        showToast('말씀 글자가 복사되었습니다!');
+      }
+    });
+
+    // =========================================================================
+    // 10. QR 설정 모달
+    // =========================================================================
+    function updateQrStatusBox() {
+      const activeUrl = getActiveQrBaseUrl();
+      qrStatusBox.textContent = '';
+      if (activeUrl) {
+        qrStatusBox.className = 'qr-status-box ok';
+        const titleEl = document.createElement('strong');
+        titleEl.textContent = '✅ 휴대폰 사진 저장 QR 활성화됨';
+        const urlEl = document.createElement('strong');
+        urlEl.textContent = activeUrl;
+        qrStatusBox.append(
+          titleEl,
+          document.createElement('br'),
+          document.createTextNode('성도가 QR을 스캔하면 '),
+          urlEl,
+          document.createTextNode(' 의 모바일 카드 페이지가 열려 6가지 디자인 중 원하는 배경을 골라 갤러리에 저장할 수 있습니다.')
+        );
+      } else {
+        qrStatusBox.className = 'qr-status-box local';
+        const titleEl = document.createElement('strong');
+        titleEl.textContent = 'ℹ️ 현재 PC 로컬 오프라인 모드입니다.';
+        const subEl = document.createElement('strong');
+        subEl.textContent = '휴대폰 디자인 선택 & 갤러리 저장 페이지';
+        qrStatusBox.append(
+          titleEl,
+          document.createElement('br'),
+          document.createTextNode('지금 상태에서도 QR 스캔 시 말씀 전문 글자가 폰에 뜨며, 아래에 무료 정적 호스팅 웹 주소를 연결하면 '),
+          subEl,
+          document.createTextNode('로 바로 열립니다.')
+        );
+      }
+    }
+
+    function openQrSettingsModal() {
+      if (isRandomizing) return;
+      qrBaseUrlInput.value = state.qrBaseUrl || '';
+      updateQrStatusBox();
+      qrSettingsModal.classList.add('open');
+      qrSettingsModal.setAttribute('aria-hidden', 'false');
+      ensureModalHistory();
+    }
+
+    function closeQrSettingsModal() {
+      qrSettingsModal.classList.remove('open');
+      qrSettingsModal.setAttribute('aria-hidden', 'true');
+      syncModalHistoryOnClose();
+    }
+
+    openQrSettingsBtn.addEventListener('click', openQrSettingsModal);
+    closeQrSettingsBtn.addEventListener('click', closeQrSettingsModal);
+    qrSettingsModal.addEventListener('click', (e) => {
+      if (e.target === qrSettingsModal) closeQrSettingsModal();
+    });
+
+    saveQrUrlBtn.addEventListener('click', () => {
+      const rawVal = qrBaseUrlInput.value.trim();
+      const normalized = normalizeValidHttpsUrl(rawVal);
+      if (rawVal && normalized === null) {
+        showToast('올바른 https:// 웹 주소 형식으로 입력해 주세요.');
+        return;
+      }
+      state.qrBaseUrl = normalized || '';
+      saveState();
+      updateQrStatusBox();
+      if (isModalOpen && currentOpenNum !== null) {
+        renderModalQr(currentOpenNum, getSafeVerse(currentOpenNum));
+      }
+      playSoftTick();
+      showToast(state.qrBaseUrl ? 'QR 모바일 사진 저장 주소가 적용되었습니다!' : 'QR 주소가 초기화되었습니다.');
+      closeQrSettingsModal();
+    });
+
+    clearQrUrlBtn.addEventListener('click', () => {
+      qrBaseUrlInput.value = '';
+      state.qrBaseUrl = '';
+      saveState();
+      updateQrStatusBox();
+      playSoftTick();
+      showToast('입력된 QR 웹 주소를 지웠습니다.');
+    });
+
+    // =========================================================================
+    // 11. 말씀 목록 보기 · 주제 필터 · 직접 수정 · 추천 말씀 선택 · 수정본 HTML 저장
+    // =========================================================================
+    const verseManagerModal = document.getElementById('verseManagerModal');
+    const managerRangeBadge = document.getElementById('managerRangeBadge');
+    const saveIndicator = document.getElementById('saveIndicator');
+    const closeManagerBtn = document.getElementById('closeManagerBtn');
+    const managerSearchInput = document.getElementById('managerSearchInput');
+    const managerCatTabs = document.querySelectorAll('#managerCatTabs .cat-filter-tab');
+    const verseListContainer = document.getElementById('verseListContainer');
+    const shuffleVersesBtn = document.getElementById('shuffleVersesBtn');
+    const restoreVersesBtn = document.getElementById('restoreVersesBtn');
+    const exportHtmlBtn = document.getElementById('exportHtmlBtn');
+
+    const versePickerModal = document.getElementById('versePickerModal');
+    const pickerTitle = document.getElementById('pickerTitle');
+    const closePickerBtn = document.getElementById('closePickerBtn');
+    const pickerSearchInput = document.getElementById('pickerSearchInput');
+    const pickerTabs = document.querySelectorAll('.picker-tab');
+    const pickerListContainer = document.getElementById('pickerListContainer');
+
+    let managerCategoryFilter = '전체';
+    let saveIndicatorTimer = null;
+
+    function flashSaveIndicator() {
+      saveIndicator.classList.add('visible');
+      clearTimeout(saveIndicatorTimer);
+      saveIndicatorTimer = setTimeout(() => saveIndicator.classList.remove('visible'), 1600);
+    }
+
+    function updateManagerTabCounts() {
+      const counts = { 전체: state.totalCount, 은혜: 0, 믿음: 0, 소망: 0, 사랑: 0 };
+      for (let i = 0; i < state.totalCount; i++) {
+        const c = normalizeCategory(state.verses[i].category);
+        counts[c]++;
+      }
+      managerCatTabs.forEach(tab => {
+        const cat = tab.dataset.cat;
+        tab.textContent = `${cat} (${counts[cat]})`;
+        tab.classList.toggle('active', cat === managerCategoryFilter);
+      });
+    }
+
+    function openManagerModal() {
+      if (isRandomizing) return;
+      managerCategoryFilter = '전체';
+      managerRangeBadge.textContent = `1번 ~ ${state.totalCount}번 (총 ${state.totalCount}개)`;
+      managerSearchInput.value = '';
+      updateManagerTabCounts();
+      renderManagerList();
+      verseManagerModal.classList.add('open');
+      verseManagerModal.setAttribute('aria-hidden', 'false');
+      ensureModalHistory();
+    }
+
+    function closeManagerModal() {
+      saveState();
+      verseManagerModal.classList.remove('open');
+      verseManagerModal.setAttribute('aria-hidden', 'true');
+      syncModalHistoryOnClose();
+    }
+
+    function renderManagerList() {
+      verseListContainer.innerHTML = '';
+      const q = (managerSearchInput.value || '').trim().toLowerCase();
+      const pickedSet = new Set(state.picked);
+      let shownCount = 0;
+
+      const frag = document.createDocumentFragment();
+
+      for (let i = 0; i < state.totalCount; i++) {
+        const num = i + 1;
+        const v = state.verses[i];
+        const cat = normalizeCategory(v.category);
+
+        if (managerCategoryFilter !== '전체' && cat !== managerCategoryFilter) continue;
+
+        if (q) {
+          const matchNum = String(num) === q || `${num}번`.includes(q);
+          const matchCat = cat.includes(q);
+          const matchRef = v.ref.toLowerCase().includes(q);
+          const matchText = v.text.toLowerCase().includes(q);
+          if (!matchNum && !matchCat && !matchRef && !matchText) continue;
+        }
+
+        shownCount++;
+        const row = document.createElement('div');
+        row.className = 'verse-row';
+
+        const numCol = document.createElement('div');
+        numCol.className = 'verse-row-num';
+        const numBadge = document.createElement('div');
+        numBadge.className = 'row-num-badge';
+        numBadge.textContent = `${num}번`;
+        numCol.appendChild(numBadge);
+        if (pickedSet.has(num)) {
+          const pickedTag = document.createElement('span');
+          pickedTag.className = 'row-picked-tag';
+          pickedTag.textContent = '뽑힘';
+          numCol.appendChild(pickedTag);
+        }
+
+        const catSelect = document.createElement('select');
+        catSelect.className = `row-cat-select cat-${cat}`;
+        CATEGORIES.forEach(c => {
+          const opt = document.createElement('option');
+          opt.value = c;
+          opt.textContent = c;
+          if (c === cat) opt.selected = true;
+          catSelect.appendChild(opt);
+        });
+        catSelect.addEventListener('change', () => {
+          state.verses[i].category = normalizeCategory(catSelect.value);
+          catSelect.className = `row-cat-select cat-${state.verses[i].category}`;
+          saveState();
+          updateManagerTabCounts();
+          flashSaveIndicator();
+        });
+
+        const refInput = document.createElement('input');
+        refInput.type = 'text';
+        refInput.className = 'row-ref-input';
+        refInput.value = v.ref;
+        refInput.placeholder = '예: 시편 23편 1절';
+        refInput.addEventListener('input', () => {
+          state.verses[i].ref = refInput.value;
+          debouncedSaveState();
+          flashSaveIndicator();
+        });
+        refInput.addEventListener('blur', () => {
+          if (!refInput.value.trim()) {
+            const fallbackRef = (DEFAULT_VERSES_POOL[i] && DEFAULT_VERSES_POOL[i].ref) || '시편 23편 1절';
+            refInput.value = fallbackRef;
+            state.verses[i].ref = fallbackRef;
+            showToast(`${num}번 장절이 비어 있어 기본 장절로 복구했습니다.`);
+          }
+          saveState();
+        });
+
+        const textInput = document.createElement('textarea');
+        textInput.className = 'row-text-input';
+        textInput.rows = v.text.length > 64 ? 2 : 1;
+        textInput.value = v.text;
+        textInput.placeholder = '말씀 내용을 입력하세요';
+        textInput.addEventListener('input', () => {
+          state.verses[i].text = textInput.value;
+          debouncedSaveState();
+          flashSaveIndicator();
+        });
+        textInput.addEventListener('blur', () => {
+          if (!textInput.value.trim()) {
+            const fallbackText = (DEFAULT_VERSES_POOL[i] && DEFAULT_VERSES_POOL[i].text) || '여호와는 나의 목자시니 내게 부족함이 없으리로다';
+            textInput.value = fallbackText;
+            state.verses[i].text = fallbackText;
+            showToast(`${num}번 말씀이 비어 있어 기본 말씀으로 복구했습니다.`);
+          }
+          saveState();
+        });
+
+        const pickBtn = document.createElement('button');
+        pickBtn.type = 'button';
+        pickBtn.className = 'row-pick-btn';
+        pickBtn.textContent = '📚 말씀 선택';
+        pickBtn.title = '내장된 200개 추천 성경 말씀 중에서 선택해 교체합니다';
+        pickBtn.addEventListener('click', () => openPickerModal(i));
+
+        row.appendChild(numCol);
+        row.appendChild(catSelect);
+        row.appendChild(refInput);
+        row.appendChild(textInput);
+        row.appendChild(pickBtn);
+        frag.appendChild(row);
+      }
+
+      if (shownCount === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'empty-search-msg';
+        empty.textContent = '검색 결과가 없습니다. 다른 번호나 키워드로 검색해 보세요.';
+        verseListContainer.appendChild(empty);
+      } else {
+        verseListContainer.appendChild(frag);
+      }
+    }
+
+    openManagerBtn.addEventListener('click', openManagerModal);
+    closeManagerBtn.addEventListener('click', closeManagerModal);
+    verseManagerModal.addEventListener('click', (e) => {
+      if (e.target === verseManagerModal) closeManagerModal();
+    });
+    managerSearchInput.addEventListener('input', renderManagerList);
+    managerCatTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        managerCategoryFilter = tab.dataset.cat;
+        updateManagerTabCounts();
+        renderManagerList();
+      });
+    });
+
+    shuffleVersesBtn.addEventListener('click', () => {
+      openConfirm(
+        '말씀 순서 섞기',
+        `1번부터 ${state.totalCount}번까지의 말씀 배치를 무작위로 섞으시겠습니까?`,
+        () => {
+          for (let i = state.totalCount - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            const tmp = state.verses[i];
+            state.verses[i] = state.verses[j];
+            state.verses[j] = tmp;
+          }
+          saveState();
+          updateManagerTabCounts();
+          renderManagerList();
+          playSoftTick();
+          showToast(`1~${state.totalCount}번 말씀 순서가 새롭게 섞였습니다.`);
+        }
+      );
+    });
+
+    restoreVersesBtn.addEventListener('click', () => {
+      openConfirm(
+        '기본 말씀으로 복원',
+        '직접 수정하신 모든 말씀을 은혜·믿음·소망·사랑 기본 200구절로 되돌리시겠습니까?',
+        () => {
+          state.verses = cloneVerses(DEFAULT_VERSES_POOL);
+          saveState();
+          updateManagerTabCounts();
+          renderManagerList();
+          playSoftTick();
+          showToast('은혜·믿음·소망·사랑 기본 200개 말씀으로 복원되었습니다.');
+        }
+      );
+    });
+
+    exportHtmlBtn.addEventListener('click', () => {
+      try {
+        const docClone = document.documentElement.cloneNode(true);
+
+        const cloneGrid = docClone.querySelector('#numberGrid');
+        if (cloneGrid) cloneGrid.innerHTML = '';
+
+        const cloneList = docClone.querySelector('#verseListContainer');
+        if (cloneList) cloneList.innerHTML = '';
+
+        const clonePickerList = docClone.querySelector('#pickerListContainer');
+        if (clonePickerList) clonePickerList.innerHTML = '';
+
+        const clonePhoneThemes = docClone.querySelector('#phoneThemeGrid');
+        if (clonePhoneThemes) clonePhoneThemes.innerHTML = '';
+
+        const cloneVerseModal = docClone.querySelector('#verseModal');
+        if (cloneVerseModal) {
+          cloneVerseModal.classList.remove('active');
+          cloneVerseModal.setAttribute('aria-hidden', 'true');
+        }
+        const cloneQrZoom = docClone.querySelector('#qrZoomOverlay');
+        if (cloneQrZoom) {
+          cloneQrZoom.classList.remove('open');
+          cloneQrZoom.setAttribute('aria-hidden', 'true');
+        }
+        const clonePhone = docClone.querySelector('#phoneCardScreen');
+        if (clonePhone) {
+          clonePhone.classList.remove('open');
+          clonePhone.setAttribute('aria-hidden', 'true');
+        }
+        const clonePhoneImg = docClone.querySelector('#phoneCardImg');
+        if (clonePhoneImg) clonePhoneImg.removeAttribute('src');
+        const clonePhoneLoading = docClone.querySelector('#phoneImgLoading');
+        if (clonePhoneLoading) clonePhoneLoading.classList.remove('hidden');
+
+        const cloneQrSettings = docClone.querySelector('#qrSettingsModal');
+        if (cloneQrSettings) {
+          cloneQrSettings.classList.remove('open');
+          cloneQrSettings.setAttribute('aria-hidden', 'true');
+        }
+        const cloneManager = docClone.querySelector('#verseManagerModal');
+        if (cloneManager) {
+          cloneManager.classList.remove('open');
+          cloneManager.setAttribute('aria-hidden', 'true');
+        }
+        const clonePicker = docClone.querySelector('#versePickerModal');
+        if (clonePicker) {
+          clonePicker.classList.remove('open');
+          clonePicker.setAttribute('aria-hidden', 'true');
+        }
+        const cloneConfirm = docClone.querySelector('#confirmDialog');
+        if (cloneConfirm) cloneConfirm.classList.remove('open');
+
+        const cloneRandomBtn = docClone.querySelector('#randomPickBtn');
+        if (cloneRandomBtn) { cloneRandomBtn.disabled = false; cloneRandomBtn.textContent = '🎲 랜덤 번호 뽑기'; }
+
+        const cloneToast = docClone.querySelector('#toast');
+        if (cloneToast) {
+          cloneToast.classList.remove('show');
+          cloneToast.textContent = '';
+        }
+
+        saveState();
+        const dataScript = docClone.querySelector('#verseDataScript');
+        if (dataScript) {
+          const newDataVer = JSON.stringify(new Date().toISOString());
+          const safeJson = JSON.stringify(state.verses, null, 2).replace(/<\/script/gi, '<\\/script');
+          const safeQrUrl = JSON.stringify(state.qrBaseUrl || '');
+          dataScript.textContent = `\nwindow.__DATA_VERSION__ = ${newDataVer};\nwindow.__INITIAL_COUNT__ = ${state.totalCount};\nwindow.__INITIAL_QR_BASE_URL__ = ${safeQrUrl};\nwindow.__INITIAL_VERSES__ = ${safeJson};\n  `;
+        }
+
+        const htmlContent = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `index.html`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+        playSoftTick();
+        showToast('수정본이 index.html 파일로 저장되었습니다! (호스팅에 바로 올릴 수 있어요)');
+      } catch (err) {
+        console.error(err);
+        showToast('HTML 내보내기 중 오류가 발생했습니다.');
+      }
+    });
+
+    // =========================================================================
+    // 12. 추천 성경 말씀 선택 피커
+    // =========================================================================
+    let pickerTargetIndex = null;
+    let pickerCatFilter = '전체';
+
+    function openPickerModal(targetIndex) {
+      pickerTargetIndex = targetIndex;
+      pickerCatFilter = '전체';
+      pickerTitle.textContent = `📚 추천 성경 말씀 선택 (${targetIndex + 1}번 교체)`;
+      pickerSearchInput.value = '';
+      pickerTabs.forEach(t => t.classList.toggle('active', t.dataset.cat === '전체'));
+      renderPickerList();
+      versePickerModal.classList.add('open');
+      versePickerModal.setAttribute('aria-hidden', 'false');
+    }
+
+    function closePickerModal() {
+      versePickerModal.classList.remove('open');
+      versePickerModal.setAttribute('aria-hidden', 'true');
+      pickerTargetIndex = null;
+    }
+
+    function renderPickerList() {
+      pickerListContainer.innerHTML = '';
+      const q = pickerSearchInput.value.trim().toLowerCase();
+
+      const usedMap = new Map();
+      for (let i = 0; i < state.totalCount; i++) {
+        const key = state.verses[i].ref.trim();
+        if (key && !usedMap.has(key)) usedMap.set(key, i + 1);
+      }
+
+      const frag = document.createDocumentFragment();
+      let count = 0;
+
+      DEFAULT_VERSES_POOL.forEach((v) => {
+        const cat = normalizeCategory(v.category);
+        if (pickerCatFilter !== '전체' && cat !== pickerCatFilter) return;
+
+        if (q) {
+          if (
+            !cat.includes(q) &&
+            !v.ref.toLowerCase().includes(q) &&
+            !v.text.toLowerCase().includes(q)
+          ) return;
+        }
+
+        count++;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'picker-item';
+
+        const top = document.createElement('div');
+        top.className = 'picker-item-top';
+
+        const left = document.createElement('div');
+        left.className = 'picker-item-left';
+
+        const catBadge = document.createElement('span');
+        catBadge.className = `cat-tag cat-${cat}`;
+        catBadge.textContent = cat;
+
+        const refSpan = document.createElement('span');
+        refSpan.className = 'picker-item-ref';
+        refSpan.textContent = v.ref;
+
+        left.appendChild(catBadge);
+        left.appendChild(refSpan);
+        top.appendChild(left);
+
+        const usedNum = usedMap.get(v.ref.trim());
+        if (usedNum) {
+          const usedTag = document.createElement('span');
+          usedTag.className = 'picker-used-tag';
+          usedTag.textContent = `현재 ${usedNum}번에 배치됨`;
+          top.appendChild(usedTag);
+        }
+
+        const textDiv = document.createElement('div');
+        textDiv.className = 'picker-item-text';
+        textDiv.textContent = v.text;
+
+        btn.appendChild(top);
+        btn.appendChild(textDiv);
+
+        btn.addEventListener('click', () => {
+          if (pickerTargetIndex === null) return;
+          state.verses[pickerTargetIndex] = { category: cat, ref: v.ref, text: v.text };
+          saveState();
+          flashSaveIndicator();
+          updateManagerTabCounts();
+          renderManagerList();
+          playSoftTick();
+          showToast(`${pickerTargetIndex + 1}번이 「${v.ref}」 말씀으로 변경되었습니다.`);
+          closePickerModal();
+        });
+
+        frag.appendChild(btn);
+      });
+
+      if (count === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'empty-search-msg';
+        empty.textContent = '일치하는 성경 말씀이 없습니다.';
+        pickerListContainer.appendChild(empty);
+      } else {
+        pickerListContainer.appendChild(frag);
+      }
+    }
+
+    closePickerBtn.addEventListener('click', closePickerModal);
+    versePickerModal.addEventListener('click', (e) => {
+      if (e.target === versePickerModal) closePickerModal();
+    });
+    pickerSearchInput.addEventListener('input', renderPickerList);
+    pickerTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        pickerCatFilter = tab.dataset.cat;
+        pickerTabs.forEach(t => t.classList.toggle('active', t === tab));
+        renderPickerList();
+      });
+    });
+
+    // =========================================================================
+    // 13. 키보드 단축키 및 우측 상단 컨트롤
+    // =========================================================================
+    document.addEventListener('keydown', (e) => {
+      if (isStandaloneMobileMode) return;
+      if (confirmDialog.classList.contains('open')) {
+        if (e.key === 'Escape') closeConfirm();
+        return;
+      }
+      if (qrSettingsModal.classList.contains('open')) {
+        if (e.key === 'Escape') closeQrSettingsModal();
+        return;
+      }
+      if (phoneCardScreen.classList.contains('open')) {
+        if (e.key === 'Escape') closePhoneCardView();
+        return;
+      }
+      if (qrZoomOverlay.classList.contains('open')) {
+        if (e.key === 'Escape' || e.key === ' ') {
+          e.preventDefault();
+          closeQrZoomOverlay();
+        }
+        return;
+      }
+      if (versePickerModal.classList.contains('open')) {
+        if (e.key === 'Escape') closePickerModal();
+        return;
+      }
+      if (verseManagerModal.classList.contains('open')) {
+        if (e.key === 'Escape') closeManagerModal();
+        return;
+      }
+      if (isModalOpen) {
+        if (e.key === 'Escape' || e.key === ' ' || e.key === 'Enter') {
+          e.preventDefault();
+          closeVerseModal();
+        }
+        return;
+      }
+      const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+      if ((e.key === 'r' || e.key === 'R') && tag !== 'input' && tag !== 'textarea' && tag !== 'select') {
+        e.preventDefault();
+        runRandomPick();
+      }
+    });
+
+    animToggleBtn.addEventListener('click', () => {
+      state.animMode = state.animMode === 'glow' ? 'flip' : 'glow';
+      saveState();
+      updateControlUI();
+      playSoftTick();
+      showToast(state.animMode === 'glow' ? '연출: 은은한 빛 번짐' : '연출: 3D 카드 뒤집기');
+    });
+
+    soundToggleBtn.addEventListener('click', () => {
+      state.soundOn = !state.soundOn;
+      saveState();
+      updateControlUI();
+      if (state.soundOn) playSoftTick();
+      showToast(state.soundOn ? '효과음이 켜졌습니다.' : '무음 모드로 전환되었습니다.');
+    });
+
+    fullscreenBtn.addEventListener('click', () => {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {
+          showToast('브라우저에서 F11 키를 눌러 전체화면으로 전환해 주세요.');
+        });
+      } else {
+        document.exitFullscreen().catch(() => {});
+      }
+    });
+
+    document.addEventListener('fullscreenchange', () => {
+      fullscreenBtn.textContent = document.fullscreenElement ? '✕ 전체화면 종료' : '⛶ 전체화면';
+    });
+
+    resetBtn.addEventListener('click', () => {
+      if (isRandomizing) return;
+      if (state.picked.length === 0) {
+        showToast('초기화할 뽑힌 기록이 없습니다.');
+        return;
+      }
+      const visiblePicked = getVisiblePickedCount();
+      const countText = visiblePicked === state.picked.length
+        ? `${visiblePicked}개`
+        : `현재 화면 ${visiblePicked}개 (전체 기록 ${state.picked.length}개 포함)`;
+      openConfirm(
+        '전체 기록 초기화',
+        `현재까지 뽑힌 번호 기록 ${countText}를 모두 초기화하시겠습니까? (수정한 말씀 내용은 유지됩니다)`,
+        () => {
+          state.picked = [];
+          saveState();
+          updateControlUI();
+          renderGrid();
+          playSoftTick();
+          showToast('뽑힌 번호 기록이 모두 초기화되었습니다.');
+        }
+      );
+    });
+
+    // =========================================================================
+    // 14. 파스텔 새해 입자 배경 애니메이션
+    // =========================================================================
+    function startParticles() {
+      const canvas = document.getElementById('particleCanvas');
+      const ctx = canvas.getContext('2d');
+      let width = canvas.width = window.innerWidth;
+      let height = canvas.height = window.innerHeight;
+
+      const colors = [
+        'rgba(243, 184, 181, 0.35)',
+        'rgba(247, 217, 156, 0.35)',
+        'rgba(184, 220, 197, 0.32)',
+        'rgba(232, 200, 170, 0.32)'
+      ];
+
+      const particles = Array.from({ length: 28 }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        r: 2.5 + Math.random() * 4.5,
+        dx: (Math.random() - 0.5) * 0.25,
+        dy: -0.15 - Math.random() * 0.28,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        phase: Math.random() * Math.PI * 2
+      }));
+
+      window.addEventListener('resize', () => {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      });
+
+      let rafId = null;
+      function tick() {
+        if (document.visibilityState === 'hidden') {
+          rafId = null;
+          return;
+        }
+        ctx.clearRect(0, 0, width, height);
+        for (const p of particles) {
+          p.phase += 0.015;
+          p.x += p.dx + Math.sin(p.phase) * 0.18;
+          p.y += p.dy;
+
+          if (p.y < -12) {
+            p.y = height + 12;
+            p.x = Math.random() * width;
+          }
+          if (p.x < -12) p.x = width + 12;
+          if (p.x > width + 12) p.x = -12;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = p.color;
+          ctx.fill();
+        }
+        rafId = requestAnimationFrame(tick);
+      }
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible' && rafId === null) {
+          tick();
+        }
+      });
+      tick();
+    }
+
+    // =========================================================================
+    // 15. 초기화 (QR로 휴대폰 접속 시 모바일 전용 카드 저장 + 디자인 선택 모드로 즉시 분기)
+    // =========================================================================
+    (function bootstrap() {
+      const params = new URLSearchParams(window.location.search);
+      const isMobileCardParam = params.get('m') === '1';
+
+      if (isMobileCardParam) {
+        document.body.classList.add('mobile-card-mode');
+        document.getElementById('controlBar').style.display = 'none';
+        document.getElementById('mainAppContainer').style.display = 'none';
+        document.getElementById('bottomLeftBar').style.display = 'none';
+        document.getElementById('bottomRightBar').style.display = 'none';
+
+        let targetVerse = null;
+        const customRef = ALLOW_CUSTOM_URL_TEXT ? cleanUrlParam(params.get('r'), MAX_URL_REF_LEN) : '';
+        const customText = ALLOW_CUSTOM_URL_TEXT ? cleanUrlParam(params.get('t'), MAX_URL_TEXT_LEN) : '';
+        const numParam = parseInt(params.get('n'), 10);
+
+        if (customRef && customText) {
+          targetVerse = { ref: customRef, text: customText };
+        } else if (Number.isInteger(numParam) && numParam >= 1 && numParam <= state.verses.length) {
+          targetVerse = getSafeVerse(numParam);
+        } else {
+          targetVerse = getSafeVerse(1);
+        }
+
+        openPhoneCardView(targetVerse, true);
+        return;
+      }
+
+      loadState();
+      updateControlUI();
+      renderGrid();
+      startParticles();
+    })();
+  </script>
+</body>
+</html>
