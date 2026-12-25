@@ -1267,12 +1267,10 @@
     .phone-theme-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 9px 7px;
-      padding-top: 5px;
+      gap: 7px;
     }
 
     .phone-theme-btn {
-      position: relative;
       background: #fff;
       border: 2px solid #eadcd0;
       border-radius: 11px;
@@ -1283,22 +1281,6 @@
       align-items: center;
       gap: 3px;
       transition: all 0.16s ease;
-    }
-
-    .phone-theme-rec-badge {
-      position: absolute;
-      top: -8px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: linear-gradient(135deg, #df938c 0%, #c97a63 100%);
-      color: #fff;
-      font-size: 0.6rem;
-      padding: 1.5px 6px;
-      border-radius: 999px;
-      white-space: nowrap;
-      box-shadow: 0 2px 5px rgba(180, 95, 78, 0.32);
-      z-index: 2;
-      letter-spacing: 0.02em;
     }
 
     .phone-theme-btn:hover {
@@ -2155,7 +2137,7 @@
 
       <!-- 성도가 직접 선택하는 6종 감성 카드 디자인 -->
       <div class="phone-theme-section">
-        <div class="phone-theme-title" id="phoneThemeTitle">✨ 이 말씀의 추천 디자인 · 다른 디자인도 선택 가능</div>
+        <div class="phone-theme-title">🎨 마음에 드는 카드 디자인을 선택하세요</div>
         <div class="phone-theme-grid" id="phoneThemeGrid"></div>
       </div>
 
@@ -2282,9 +2264,9 @@
 
   <!-- 내장 데이터 스크립트 -->
   <script id="verseDataScript">
-window.__DATA_VERSION__ = "2026-12-23T09:55:00Z";
+window.__DATA_VERSION__ = "2026-12-25T02:25:00Z";
 window.__INITIAL_COUNT__ = 200;
-window.__INITIAL_QR_BASE_URL__ = "";
+window.__INITIAL_QR_BASE_URL__ = "https://jooani.github.io/2027-word/";
 window.__INITIAL_VERSES__ = [
   {
     "category": "은혜",
@@ -3662,6 +3644,20 @@ window.__INITIAL_VERSES__ = [
     // =========================================================================
     const CARD_THEMES = [
       {
+        id: 'peach_sunrise',
+        name: '아침 햇살',
+        palette: ['#FFF5E4', '#FFE3E1', '#FFD1D1', '#FF9494'],
+        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="ch3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF5E4"/><stop offset="55%" stop-color="#FFE3E1"/><stop offset="100%" stop-color="#FFD1D1"/></linearGradient></defs>
+          <rect width="120" height="60" fill="url(#ch3)"/>
+          <circle cx="60" cy="40" r="15" fill="#FFF5E4" opacity="0.9"/>
+          <path d="M0 42 Q 36 33 76 41 T 120 38 L 120 60 L 0 60 Z" fill="#FFD1D1"/>
+          <path d="M0 47 Q 58 37 120 48 L 120 60 L 0 60 Z" fill="#FF9494"/>
+          <path d="M36 22 Q 40 19 43 22 Q 46 19 50 22" stroke="#C96464" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+          <path d="M74 18 Q 77 15.5 80 18 Q 83 15.5 86 18" stroke="#C96464" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        </svg>`
+      },
+      {
         id: 'aqua_stream',
         name: '맑은 시냇가',
         palette: ['#E3FDFD', '#CBF1F5', '#A6E3E9', '#71C9CE'],
@@ -3691,20 +3687,6 @@ window.__INITIAL_VERSES__ = [
           <path d="M0 49 Q 55 41 120 49 L 120 60 L 0 60 Z" fill="#F9F7F7"/>
           <polygon points="82,42 86,25 90,42" fill="#112D4E"/>
           <circle cx="86" cy="24" r="3" fill="#FFF3B0"/>
-        </svg>`
-      },
-      {
-        id: 'peach_sunrise',
-        name: '아침 햇살',
-        palette: ['#FFF5E4', '#FFE3E1', '#FFD1D1', '#FF9494'],
-        thumbSvg: `<svg viewBox="0 0 120 60" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-          <defs><linearGradient id="ch3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF5E4"/><stop offset="55%" stop-color="#FFE3E1"/><stop offset="100%" stop-color="#FFD1D1"/></linearGradient></defs>
-          <rect width="120" height="60" fill="url(#ch3)"/>
-          <circle cx="60" cy="40" r="15" fill="#FFF5E4" opacity="0.9"/>
-          <path d="M0 42 Q 36 33 76 41 T 120 38 L 120 60 L 0 60 Z" fill="#FFD1D1"/>
-          <path d="M0 47 Q 58 37 120 48 L 120 60 L 0 60 Z" fill="#FF9494"/>
-          <path d="M36 22 Q 40 19 43 22 Q 46 19 50 22" stroke="#C96464" stroke-width="1.3" fill="none" stroke-linecap="round"/>
-          <path d="M74 18 Q 77 15.5 80 18 Q 83 15.5 86 18" stroke="#C96464" stroke-width="1.2" fill="none" stroke-linecap="round"/>
         </svg>`
       },
       {
@@ -3750,91 +3732,6 @@ window.__INITIAL_VERSES__ = [
         </svg>`
       }
     ];
-
-    // 말씀의 성경적 이미지·분위기·주제를 분석해 가장 잘 어울리는 디자인을 자동 추천
-    const THEME_MATCH_RULES = {
-      aqua_stream: [
-        ['시냇가', 7], ['물 가', 7], ['물가', 7], ['물 댄', 7], ['샘', 7], ['강물', 7], ['강변', 7], ['사막에 강', 7],
-        ['소낙비', 7], ['늦은 비', 6], ['비를 내리', 6], ['푸른 풀밭', 7], ['목자', 6], ['소생', 6],
-        ['청결', 6], ['정한 마음', 6], ['생명의 원천', 7], ['생명의 근원', 6], ['생명을 얻', 5], ['생명', 3],
-        ['강건', 5], ['치유', 6], ['치료', 5], ['새롭게 하', 5], ['동산', 6], ['심은 나무', 6], ['심어진 나무', 6],
-        ['잎사귀', 6], ['잎이 청청', 6], ['청청하', 5], ['부족함이 없', 5], ['영혼이 잘', 5], ['풍족', 4], ['풍성', 3]
-      ],
-      navy_starlight: [
-        ['별과 같이', 7], ['별빛', 7], ['밤', 6], ['반석', 7], ['요새', 7], ['산성', 7], ['망대', 7], ['피난처', 7], ['방패', 5],
-        ['산을 향하여', 7], ['높은 곳', 5], ['두려워하지', 4], ['놀라지', 4], ['흔들리지', 6], ['요동', 6],
-        ['강하고 담대', 5], ['견고', 5], ['닻', 7], ['천사', 6], ['지키시', 4], ['안전', 5],
-        ['등이요', 6], ['빛이니', 6], ['어디로 가든지', 4], ['권능', 5], ['능력 주시는', 5], ['전능자', 5],
-        ['그늘 아래', 6], ['날개 아래', 5], ['출입을', 5], ['보호를 받', 5], ['할 수 있느니라', 4]
-      ],
-      peach_sunrise: [
-        ['아침', 7], ['새벽', 7], ['햇살', 7], ['해가 떠올', 7], ['해요 방패', 7], ['광명', 7], ['광선', 7],
-        ['일어나라', 7], ['빛을 발', 7], ['새 일을', 6], ['새 힘을', 7], ['새 것이', 6], ['독수리', 7], ['사슴', 6],
-        ['창대', 6], ['번성', 6], ['번창', 6], ['송아지', 6], ['달려가', 6], ['푯대', 6], ['장래', 6],
-        ['소망이 넘치', 6], ['기뻐하', 4], ['충만한 기쁨', 5], ['즐거워', 5], ['즐거움', 5], ['노래', 4], ['손뼉', 6],
-        ['형통', 5], ['복을 주어', 5], ['복이 될', 5], ['결실', 5], ['종려나무', 5], ['큰 일을 행', 5]
-      ],
-      pink_garden: [
-        ['사랑', 5], ['어여쁜', 7], ['아름답', 6], ['아름다운', 6], ['보배롭', 7], ['존귀', 6],
-        ['기묘', 6], ['자녀', 6], ['형제', 6], ['서로', 4], ['우애', 6], ['존경', 6],
-        ['인자하심', 4], ['인애', 5], ['긍휼', 4], ['자비', 5], ['온유', 4], ['꿀송이', 7],
-        ['선물', 6], ['은사', 6], ['은총', 4], ['품을', 6], ['품고', 6], ['기쁨을 이기지', 7],
-        ['손바닥에 새겼', 7], ['네 것이라', 6], ['연합', 5], ['양선', 6], ['얼굴 빛', 5]
-      ],
-      latte_word: [
-        ['말씀', 5], ['율법', 7], ['묵상', 7], ['지혜', 7], ['총명', 6], ['진리', 5], ['교훈', 7],
-        ['가르치', 6], ['들음에서', 6], ['입의 말', 6], ['마음판', 7], ['기도', 5], ['간구', 5], ['부르짖', 6],
-        ['구하라', 6], ['찾으라', 6], ['두드리라', 6], ['창고', 6], ['수고한 대로', 7], ['손이 행한', 6],
-        ['경영', 7], ['계획', 6], ['상급', 6], ['보답', 6], ['보상', 6], ['겸손', 5], ['경외', 4],
-        ['성실', 4], ['신실', 4], ['언약', 4], ['기업이', 6], ['분깃', 6], ['처소', 6], ['여호와의 집', 5], ['섬기', 5],
-        ['중심을 보', 6], ['마음을 지키', 6], ['단련', 6], ['순금', 6], ['보고를 여', 6], ['분별', 5], ['행사를', 5], ['쓸 것을 채우', 5]
-      ],
-      lavender_peace: [
-        ['평안', 7], ['평강', 7], ['화평', 7], ['쉬게 하', 7], ['눕고 자', 7], ['잠잠히', 7],
-        ['가만히 있어', 7], ['기다릴지어다', 6], ['기다리고', 6], ['염려하지', 7], ['근심하지', 7], ['무거운 짐', 7], ['네 짐을', 7],
-        ['오래 참음', 6], ['용납', 6], ['구속하', 6], ['그리스도 예수', 4], ['은혜에 의하여', 6], ['은혜의 보좌', 6],
-        ['감사함으로', 5], ['범사에 감사', 5], ['송축', 5], ['노년', 7], ['백발', 7],
-        ['떠나지 아니', 4], ['버리지 아니', 4], ['붙드시고', 5], ['붙들리라', 5], ['오른손을 붙들', 6],
-        ['도우셨다', 6], ['에벤에셀', 6], ['합력하여', 6], ['선한 일을 시작', 5], ['세상 끝날까지', 5]
-      ]
-    };
-
-    const THEME_CAT_BONUS = {
-      '은혜': { aqua_stream: 1.5, latte_word: 1.2, lavender_peace: 1.0 },
-      '믿음': { navy_starlight: 1.6, latte_word: 1.3 },
-      '소망': { peach_sunrise: 1.6, aqua_stream: 1.0, lavender_peace: 0.8 },
-      '사랑': { pink_garden: 1.8, lavender_peace: 1.0 }
-    };
-
-    function recommendThemeForVerse(verse) {
-      const fullText = `${(verse && verse.text) || ''} ${(verse && verse.ref) || ''}`;
-      const cat = normalizeCategory(verse && verse.category);
-      const bonus = THEME_CAT_BONUS[cat] || {};
-      const order = CARD_THEMES.map(t => t.id);
-
-      let hash = 0;
-      for (let i = 0; i < fullText.length; i++) hash = (hash + fullText.charCodeAt(i)) % 997;
-
-      let bestId = order[0];
-      let bestScore = -1;
-      let bestTie = 999;
-
-      order.forEach((tid, idx) => {
-        let score = bonus[tid] || 0;
-        const rules = THEME_MATCH_RULES[tid] || [];
-        for (let i = 0; i < rules.length; i++) {
-          if (fullText.includes(rules[i][0])) score += rules[i][1];
-        }
-        const tie = (hash + idx) % order.length;
-        if (score > bestScore || (score === bestScore && tie < bestTie)) {
-          bestScore = score;
-          bestTie = tie;
-          bestId = tid;
-        }
-      });
-
-      return bestId;
-    }
 
     // =========================================================================
     // 2. 기본 말씀 풀 (은혜·믿음·소망·사랑 200개, 랜덤 배치)
@@ -4126,7 +4023,7 @@ window.__INITIAL_VERSES__ = [
         }
       } catch (e) {}
 
-      const tid = CARD_THEMES.some(t => t.id === themeId) ? themeId : 'aqua_stream';
+      const tid = CARD_THEMES.some(t => t.id === themeId) ? themeId : 'peach_sunrise';
       const isLockscreen = layoutMode !== 'standard';
       const textZoneTop = isLockscreen ? 550 : 420;
       const textZoneBot = isLockscreen ? 1310 : 1160;
@@ -5069,7 +4966,6 @@ window.__INITIAL_VERSES__ = [
     const phoneImgZoomOverlay = document.getElementById('phoneImgZoomOverlay');
     const closePhoneImgZoomBtn = document.getElementById('closePhoneImgZoomBtn');
     const phoneZoomImg = document.getElementById('phoneZoomImg');
-    const phoneThemeTitle = document.getElementById('phoneThemeTitle');
     const phoneThemeGrid = document.getElementById('phoneThemeGrid');
     const downloadPhoneImgBtn = document.getElementById('downloadPhoneImgBtn');
     const sharePhoneImgBtn = document.getElementById('sharePhoneImgBtn');
@@ -5494,8 +5390,7 @@ window.__INITIAL_VERSES__ = [
     // =========================================================================
     let activePhoneVerse = null;
     let activePhoneVerseNum = null;
-    let recommendedPhoneTheme = 'aqua_stream';
-    let activePhoneTheme = 'aqua_stream';
+    let activePhoneTheme = 'peach_sunrise';
     let activePhoneLayout = 'lockscreen';
     let activePhoneDataUrl = '';
     let isStandaloneMobileMode = false;
@@ -5588,25 +5483,11 @@ window.__INITIAL_VERSES__ = [
 
     function renderPhoneThemeButtons() {
       phoneThemeGrid.innerHTML = '';
-      // 추천 디자인을 맨 앞에 고정 배치하고, 나머지 5개 디자인을 이어서 표시
-      const orderedThemes = [
-        ...CARD_THEMES.filter(t => t.id === recommendedPhoneTheme),
-        ...CARD_THEMES.filter(t => t.id !== recommendedPhoneTheme)
-      ];
-
-      orderedThemes.forEach(t => {
-        const isRec = t.id === recommendedPhoneTheme;
+      CARD_THEMES.forEach(t => {
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'phone-theme-btn' + (t.id === activePhoneTheme ? ' selected' : '');
-        btn.setAttribute('aria-label', isRec ? `${t.name} (이 말씀 추천 디자인)` : t.name);
-
-        if (isRec) {
-          const badge = document.createElement('span');
-          badge.className = 'phone-theme-rec-badge';
-          badge.textContent = '✨ 추천';
-          btn.appendChild(badge);
-        }
+        btn.setAttribute('aria-label', t.name);
 
         const swatch = document.createElement('div');
         swatch.className = 'phone-theme-swatch';
@@ -5661,8 +5542,7 @@ window.__INITIAL_VERSES__ = [
     async function openPhoneCardView(verse, standalone = false, verseNum = null) {
       activePhoneVerse = verse;
       activePhoneVerseNum = Number.isInteger(verseNum) && verseNum >= 1 ? verseNum : null;
-      recommendedPhoneTheme = recommendThemeForVerse(verse);
-      activePhoneTheme = recommendedPhoneTheme;
+      activePhoneTheme = 'peach_sunrise';
       activePhoneLayout = 'lockscreen';
       activePhoneDataUrl = '';
       phoneCardImg.removeAttribute('src');
@@ -5678,13 +5558,6 @@ window.__INITIAL_VERSES__ = [
           : '✨ 2027 새해 말씀';
       }
       updatePhoneLayoutToggleUI();
-
-      const recObj = CARD_THEMES.find(t => t.id === recommendedPhoneTheme);
-      if (phoneThemeTitle) {
-        phoneThemeTitle.textContent = recObj
-          ? `✨ 추천 디자인 「${recObj.name}」 · 다른 디자인 선택`
-          : '🎨 마음에 드는 카드 디자인을 선택하세요';
-      }
       renderPhoneThemeButtons();
 
       phoneCardScreen.classList.add('open');
